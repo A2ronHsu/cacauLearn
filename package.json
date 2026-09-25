@@ -10,7 +10,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "ingest": "tsx scripts/ingest-enem.ts"
   },
   "keywords": [],
   "author": "",
@@ -37,6 +38,7 @@
     "postcss": "^8.5.28",
     "prisma": "7.10.0",
     "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3"
   }
 }
