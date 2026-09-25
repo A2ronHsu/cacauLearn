@@ -110,6 +110,8 @@ model Question {
   competencyCode String?          // e.g. "C3"
   skillCode      String?          // e.g. "H15"
   difficulty     DifficultyLevel? @default(MEDIUM)
+  figureUrls     String[]         @default([]) // Local paths: /figures/2022/questao_01_fig_0.png
+  figureDescriptions String[]     @default([]) // Accessible text descriptions (ledor/audiodescrição)
   createdAt      DateTime         @default(now())
   updatedAt      DateTime         @updatedAt
 

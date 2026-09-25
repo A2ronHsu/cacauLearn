@@ -158,6 +158,15 @@ export async function ingestEnemFile(filePath: string, options?: { maxQuestions?
         };
       });
 
+      // Map downloaded local figure paths: /figures/<year>/<id>_fig_<idx>.png
+      const rawFigures = record.figures ?? [];
+      const localFigureUrls = rawFigures.map((url, idx) => {
+        const ext = path.extname(url.split("?")[0]) || ".png";
+        return `/figures/${year}/${record.id}_fig_${idx}${ext}`;
+      });
+
+      const figureDescriptions = record.description ?? [];
+
       const primaryTopicId = topicMap[area];
 
       const questionDTO: CreateQuestionDTO = {
@@ -167,6 +176,8 @@ export async function ingestEnemFile(filePath: string, options?: { maxQuestions?
         discipline,
         originalNumber,
         statement: record.question,
+        figureUrls: localFigureUrls,
+        figureDescriptions,
         alternatives,
         topicIds: primaryTopicId ? [{ topicId: primaryTopicId, isPrimary: true }] : [],
       };

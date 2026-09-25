@@ -109,6 +109,8 @@ export class PrismaQuestionRepository implements IQuestionRepository {
         competencyCode: dto.competencyCode,
         skillCode: dto.skillCode,
         difficulty: dto.difficulty ?? "MEDIUM",
+        figureUrls: dto.figureUrls ?? [],
+        figureDescriptions: dto.figureDescriptions ?? [],
         alternatives: {
           create: dto.alternatives.map((alt) => ({
             letter: alt.letter,

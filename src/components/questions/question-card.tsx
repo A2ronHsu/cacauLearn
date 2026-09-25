@@ -84,9 +84,43 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
         </div>
       )}
 
-      {/* Main Statement (Enunciado) */}
-      <div className="text-slate-900 text-base leading-relaxed mb-6 font-normal">
-        <FormattedText content={question.statement} />
+      {/* Main Statement (Enunciado) & Figures */}
+      <div className="text-slate-900 text-base leading-relaxed mb-6 font-normal space-y-4">
+        {/* Render question text, splitting on [[placeholder]] to insert local images */}
+        {(() => {
+          const parts = question.statement.split("[[placeholder]]");
+          return parts.map((part, pIdx) => {
+            const figureUrl = question.figureUrls?.[pIdx];
+            const figureDesc = question.figureDescriptions?.[pIdx];
+
+            return (
+              <React.Fragment key={pIdx}>
+                {part.trim() && <FormattedText content={part} />}
+                {figureUrl && (
+                  <div className="my-4 p-2 bg-slate-50 border border-slate-200 rounded-lg flex flex-col items-center">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={figureUrl}
+                      alt={figureDesc || `Figura de apoio da questão ${question.originalNumber ?? ""}`}
+                      className="max-h-96 object-contain rounded-md"
+                      loading="lazy"
+                    />
+                    {figureDesc && (
+                      <details className="w-full mt-2 text-xs text-slate-500 cursor-pointer">
+                        <summary className="font-medium text-amber-800 hover:text-amber-900 select-none">
+                          Ver audiodescrição da imagem
+                        </summary>
+                        <p className="mt-1 p-2 bg-white rounded border border-slate-100 text-slate-600 leading-normal">
+                          {figureDesc}
+                        </p>
+                      </details>
+                    )}
+                  </div>
+                )}
+              </React.Fragment>
+            );
+          });
+        })()}
       </div>
 
       {/* Alternatives */}

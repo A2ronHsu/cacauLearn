@@ -88,6 +88,8 @@ export interface Question {
   competencyCode: string | null;
   skillCode: string | null;
   difficulty: DifficultyLevel | null;
+  figureUrls: string[];
+  figureDescriptions: string[];
   createdAt: Date;
   updatedAt: Date;
   alternatives: Alternative[];
@@ -125,6 +127,8 @@ export interface CreateQuestionDTO {
   competencyCode?: string;
   skillCode?: string;
   difficulty?: DifficultyLevel;
+  figureUrls?: string[];
+  figureDescriptions?: string[];
   alternatives: CreateAlternativeDTO[];
   topicIds?: { topicId: string; isPrimary?: boolean }[];
 }
