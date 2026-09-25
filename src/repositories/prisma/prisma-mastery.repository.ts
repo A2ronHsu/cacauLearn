@@ -1,4 +1,4 @@
-import { prisma } from "../../lib/prisma.js";
+import { prisma } from "@/lib/prisma";
 import type { IMasteryRepository, RecordAttemptDTO } from "../interfaces/mastery.repository.interface.js";
 import type { QuestionAttempt, TopicMastery } from "../../types/domain.js";
 

@@ -1,4 +1,4 @@
-import { prisma } from "../../lib/prisma.js";
+import { prisma } from "@/lib/prisma";
 import type { IGraphRepository } from "../interfaces/graph.repository.interface.js";
 import type {
   TopicNode,

@@ -22,8 +22,16 @@ export default function Home() {
             Resolução de questões com suporte a fórmulas matemáticas e científicas via LaTeX,
             comentários pedagógicos passo a passo e gabaritos comentados.
           </p>
-          <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-md w-fit">
-            <CheckCircle2 className="w-4 h-4" /> Pronto para desenvolvimento
+          <div className="flex items-center justify-between mt-4">
+            <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-md w-fit">
+              <CheckCircle2 className="w-4 h-4" /> Pronto para uso
+            </div>
+            <a
+              href="/questoes"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-amber-800 hover:bg-amber-900 px-4 py-2 rounded-lg transition-colors"
+            >
+              Acessar Questões →
+            </a>
           </div>
         </div>
 
