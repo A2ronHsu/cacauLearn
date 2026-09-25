@@ -1,8 +1,3 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Get a free hosted Postgres database in seconds: `npx create-db`
-
 generator client {
   provider = "prisma-client"
   output   = "../src/generated/prisma"
@@ -10,4 +5,210 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+}
+
+// -----------------------------------------------------------------------------
+// Enums
+// -----------------------------------------------------------------------------
+
+enum ExamArea {
+  CN // Ciências da Natureza e suas Tecnologias
+  CH // Ciências Humanas e suas Tecnologias
+  LC // Linguagens, Códigos e suas Tecnologias
+  MT // Matemática e suas Tecnologias
+}
+
+enum ExamEdition {
+  REGULAR
+  PPL // Pessoas Privadas de Liberdade (Segunda Aplicação)
+  DIGITAL
+  REAPLICATION
+}
+
+enum AlternativeLetter {
+  A
+  B
+  C
+  D
+  E
+}
+
+enum DifficultyLevel {
+  VERY_EASY
+  EASY
+  MEDIUM
+  HARD
+  VERY_HARD
+}
+
+enum RelationType {
+  PREREQUISITE_OF // Source concept is required before target concept
+  SUBCONCEPT_OF   // Source concept is a subconcept/component of target
+  RELATED_TO      // Thematic or cross-disciplinary relation
+}
+
+// -----------------------------------------------------------------------------
+// 1. Knowledge Graph Domain
+// -----------------------------------------------------------------------------
+
+model TopicNode {
+  id          String   @id @default(uuid())
+  slug        String   @unique
+  name        String   // e.g. "Função Afim", "Leis de Newton"
+  description String?  @db.Text
+  area        ExamArea
+  discipline  String   // e.g. "Física", "Matemática", "Biologia"
+  level       Int      @default(1) // 1: Fundamental, 2: Intermediário, 3: Avançado
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Graph Relationships (Outgoing and Incoming Edges)
+  outgoingEdges TopicEdge[] @relation("SourceTopic")
+  incomingEdges TopicEdge[] @relation("TargetTopic")
+
+  // Questions tagged with this concept
+  questionTopics QuestionTopic[]
+
+  // Student mastery records
+  masteries TopicMastery[]
+
+  @@index([area, discipline])
+  @@map("topic_nodes")
+}
+
+model TopicEdge {
+  id            String       @id @default(uuid())
+  sourceTopicId String
+  targetTopicId String
+  relationType  RelationType
+  weight        Float        @default(1.0)
+  createdAt     DateTime     @default(now())
+
+  sourceTopic TopicNode @relation("SourceTopic", fields: [sourceTopicId], references: [id], onDelete: Cascade)
+  targetTopic TopicNode @relation("TargetTopic", fields: [targetTopicId], references: [id], onDelete: Cascade)
+
+  @@unique([sourceTopicId, targetTopicId, relationType])
+  @@index([sourceTopicId])
+  @@index([targetTopicId])
+  @@map("topic_edges")
+}
+
+// -----------------------------------------------------------------------------
+// 2. Question Bank Domain
+// -----------------------------------------------------------------------------
+
+model Question {
+  id             String           @id @default(uuid())
+  year           Int              // e.g. 2023
+  edition        ExamEdition      @default(REGULAR)
+  area           ExamArea
+  discipline     String           // e.g. "Física"
+  originalNumber Int?             // e.g. 95 (from blue test booklet)
+  context        String?          @db.Text // Texts, tables, or charts support
+  statement      String           @db.Text // Enunciado / prompt
+  explanation    String?          @db.Text // Comprehensive step-by-step resolution
+  competencyCode String?          // e.g. "C3"
+  skillCode      String?          // e.g. "H15"
+  difficulty     DifficultyLevel? @default(MEDIUM)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  // Alternatives: exactly 5 options (A, B, C, D, E)
+  alternatives Alternative[]
+
+  // Concept links
+  topics QuestionTopic[]
+
+  // Student practice attempts
+  attempts QuestionAttempt[]
+
+  @@index([area, discipline])
+  @@index([year, edition])
+  @@map("questions")
+}
+
+model Alternative {
+  id          String            @id @default(uuid())
+  questionId  String
+  letter      AlternativeLetter // A, B, C, D, E
+  text        String            @db.Text // Option text with LaTeX support
+  isCorrect   Boolean           @default(false)
+  explanation String?           @db.Text // Distractor explanation (why it's right/wrong)
+
+  question Question          @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  attempts QuestionAttempt[]
+
+  @@unique([questionId, letter])
+  @@index([questionId])
+  @@map("alternatives")
+}
+
+model QuestionTopic {
+  id         String   @id @default(uuid())
+  questionId String
+  topicId    String
+  isPrimary  Boolean  @default(false)
+  createdAt  DateTime @default(now())
+
+  question Question  @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  topic    TopicNode @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([questionId, topicId])
+  @@index([topicId])
+  @@index([questionId])
+  @@map("question_topics")
+}
+
+// -----------------------------------------------------------------------------
+// 3. User & Mastery Tracking Domain
+// -----------------------------------------------------------------------------
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  attempts  QuestionAttempt[]
+  masteries TopicMastery[]
+
+  @@map("users")
+}
+
+model QuestionAttempt {
+  id                    String   @id @default(uuid())
+  userId                String
+  questionId            String
+  selectedAlternativeId String
+  isCorrect             Boolean
+  timeSpentSeconds      Int?
+  createdAt             DateTime @default(now())
+
+  user                User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question            Question    @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  selectedAlternative Alternative @relation(fields: [selectedAlternativeId], references: [id], onDelete: Cascade)
+
+  @@index([userId, questionId])
+  @@index([questionId])
+  @@map("question_attempts")
+}
+
+model TopicMastery {
+  id              String   @id @default(uuid())
+  userId          String
+  topicId         String
+  masteryScore    Float    @default(0.0) // 0.0 to 1.0 (0% to 100%)
+  totalAttempts   Int      @default(0)
+  correctAttempts Int      @default(0)
+  lastPracticedAt DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  user  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  topic TopicNode @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, topicId])
+  @@index([userId])
+  @@index([topicId])
+  @@map("topic_masteries")
 }
