@@ -1,3 +1,29 @@
+/**
+ * @file scripts/ingest-enem.ts
+ * @description Command-line script to ingest ENEM questions from raw JSONL files into PostgreSQL.
+ *
+ * Requirements:
+ * - Docker PostgreSQL container must be running: `docker compose up -d`
+ * - Database schema must be migrated: `npx prisma migrate dev`
+ *
+ * Manual CLI Usage:
+ *
+ * 1. Ingest default exam (2023, all 180 questions):
+ *    npm run ingest
+ *
+ * 2. Ingest a specific exam year:
+ *    npx tsx scripts/ingest-enem.ts 2022
+ *    npx tsx scripts/ingest-enem.ts 2023
+ *    npx tsx scripts/ingest-enem.ts 2024
+ *
+ * 3. Ingest a limited batch (e.g., first 10 questions for testing):
+ *    npx tsx scripts/ingest-enem.ts 2024 10
+ *
+ * Arguments:
+ * - [year]  (optional, default: "2023"): The exam year corresponding to data/raw/<year>.jsonl
+ * - [limit] (optional, default: all): Max number of questions to process from the file
+ */
+
 import fs from "node:fs";
 import readline from "node:readline";
 import path from "node:path";
