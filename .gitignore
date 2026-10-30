@@ -31,3 +31,9 @@ next-env.d.ts
 # Prisma generated files & temp
 /src/generated/prisma
 /temp/
+
+# Editor / AI assistant directories
+.claude/
+.cursor/
+.devin/
+.windsurf/
