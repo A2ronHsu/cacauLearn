@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { FormattedText } from "@/components/math/formatted-text";
+import { RichContent } from "@/components/questions/rich-content";
 import type { Question, AlternativeLetter } from "@/types/domain";
 import { CheckCircle2, XCircle, HelpCircle, Loader2 } from "lucide-react";
 
@@ -85,42 +86,8 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
       )}
 
       {/* Main Statement (Enunciado) & Figures */}
-      <div className="text-slate-900 text-base leading-relaxed mb-6 font-normal space-y-4">
-        {/* Render question text, splitting on [[placeholder]] to insert local images */}
-        {(() => {
-          const parts = question.statement.split("[[placeholder]]");
-          return parts.map((part, pIdx) => {
-            const figureUrl = question.figureUrls?.[pIdx];
-            const figureDesc = question.figureDescriptions?.[pIdx];
-
-            return (
-              <React.Fragment key={pIdx}>
-                {part.trim() && <FormattedText content={part} />}
-                {figureUrl && (
-                  <div className="my-4 p-2 bg-slate-50 border border-slate-200 rounded-lg flex flex-col items-center">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={figureUrl}
-                      alt={figureDesc || `Figura de apoio da questão ${question.originalNumber ?? ""}`}
-                      className="max-h-96 object-contain rounded-md"
-                      loading="lazy"
-                    />
-                    {figureDesc && (
-                      <details className="w-full mt-2 text-xs text-slate-500 cursor-pointer">
-                        <summary className="font-medium text-amber-800 hover:text-amber-900 select-none">
-                          Ver audiodescrição da imagem
-                        </summary>
-                        <p className="mt-1 p-2 bg-white rounded border border-slate-100 text-slate-600 leading-normal">
-                          {figureDesc}
-                        </p>
-                      </details>
-                    )}
-                  </div>
-                )}
-              </React.Fragment>
-            );
-          });
-        })()}
+      <div className="text-slate-900 text-base leading-relaxed mb-6 font-normal">
+        <RichContent content={question.statement} images={question.images} />
       </div>
 
       {/* Alternatives */}
@@ -164,11 +131,41 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
                 {alt.letter}
               </span>
               <div className="flex-1 pt-0.5 text-sm">
-                <FormattedText content={alt.text} />
+                <RichContent
+                  content={alt.text}
+                  images={alt.images}
+                  allowInteractiveDisclosure={false}
+                />
               </div>
             </button>
           );
         })}
+
+        {/* Sighted-user audiodescription disclosure when alternatives contain images */}
+        {question.alternatives.some((alt) =>
+          alt.images?.some((img) => Boolean(img.description))
+        ) && (
+          <details className="mt-2 p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-600 cursor-pointer">
+            <summary className="font-medium text-amber-800 hover:text-amber-900 select-none">
+              Ver audiodescrição das alternativas
+            </summary>
+            <ul aria-hidden="true" className="mt-2 space-y-2">
+              {question.alternatives.map((alt) =>
+                alt.images
+                  ?.filter((img) => Boolean(img.description))
+                  .map((img) => (
+                    <li
+                      key={img.id}
+                      className="p-2 bg-white rounded border border-slate-100 leading-normal"
+                    >
+                      <strong className="text-slate-800">Alternativa {alt.letter}:</strong>{" "}
+                      {img.description}
+                    </li>
+                  ))
+              )}
+            </ul>
+          </details>
+        )}
       </div>
 
       {/* Submission Action & Feedback */}

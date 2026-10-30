@@ -19,9 +19,13 @@
  * 3. Ingest a limited batch (e.g., first 10 questions for testing):
  *    npx tsx scripts/ingest-enem.ts 2024 10
  *
+ * 4. Replace existing questions for a given year before re-ingesting:
+ *    npx tsx scripts/ingest-enem.ts 2022 --replace
+ *
  * Arguments:
- * - [year]  (optional, default: "2023"): The exam year corresponding to data/raw/<year>.jsonl
- * - [limit] (optional, default: all): Max number of questions to process from the file
+ * - [year]      (optional, default: "2023"): The exam year corresponding to data/raw/<year>.jsonl
+ * - [limit]     (optional, default: all): Max number of questions to process from the file
+ * - [--replace] (optional flag): Delete existing REGULAR questions for [year] before importing
  */
 
 import fs from "node:fs";
@@ -32,6 +36,7 @@ import { PrismaGraphRepository } from "../src/repositories/prisma/prisma-graph.r
 import type {
   ExamArea,
   AlternativeLetter,
+  CreateImageDTO,
   CreateQuestionDTO,
   CreateTopicNodeDTO,
 } from "../src/types/domain.js";
@@ -87,7 +92,32 @@ function resolveAreaAndDiscipline(questionNum: number): {
 
 const LETTERS: AlternativeLetter[] = ["A", "B", "C", "D", "E"];
 
-export async function ingestEnemFile(filePath: string, options?: { maxQuestions?: number }) {
+/**
+ * Extracts a concise, screen-reader-friendly alt text from INEP's audiodescription
+ * prefix (e.g. "Descrição da tirinha: ..." -> "Tirinha (Questão 1)"), falling back
+ * to the provided positional context label.
+ */
+function buildConciseAltText(description: string | undefined, contextLabel: string): string {
+  if (!description) return contextLabel;
+
+  const prefixMatch = description.match(/^Descriç(?:ão|ões)\s+d(?:a|o|as|os|e)\s+([^:]{1,60}):/i);
+  if (prefixMatch?.[1]) {
+    const rawSubject = prefixMatch[1].trim();
+    const capitalized = rawSubject.charAt(0).toUpperCase() + rawSubject.slice(1);
+    return `${capitalized} (${contextLabel})`;
+  }
+
+  if (description.length <= 120) {
+    return `${contextLabel}: ${description}`;
+  }
+
+  return contextLabel;
+}
+
+export async function ingestEnemFile(
+  filePath: string,
+  options?: { maxQuestions?: number; replaceYear?: number }
+) {
   const questionRepo = new PrismaQuestionRepository();
   const graphRepo = new PrismaGraphRepository();
 
@@ -95,6 +125,11 @@ export async function ingestEnemFile(filePath: string, options?: { maxQuestions?
 
   if (!fs.existsSync(filePath)) {
     throw new Error(`File not found: ${filePath}`);
+  }
+
+  if (options?.replaceYear) {
+    const removed = await questionRepo.deleteByYear(options.replaceYear, "REGULAR");
+    console.log(`🧹 Removed ${removed} existing questions for ENEM ${options.replaceYear}.`);
   }
 
   // Ensure default area concepts exist in the graph so questions can attach to them
@@ -147,25 +182,66 @@ export async function ingestEnemFile(filePath: string, options?: { maxQuestions?
         ? resolveAreaAndDiscipline(originalNumber)
         : { area: "MT" as ExamArea, discipline: "Matemática" };
 
-      // Map alternatives
-      const alternatives = record.alternatives.map((altText, index) => {
-        const letter = LETTERS[index];
-        const isCorrect = record.label?.trim().toUpperCase() === letter;
-        return {
-          letter,
-          text: altText,
-          isCorrect,
-        };
-      });
-
       // Map downloaded local figure paths: /figures/<year>/<id>_fig_<idx>.png
       const rawFigures = record.figures ?? [];
       const localFigureUrls = rawFigures.map((url, idx) => {
         const ext = path.extname(url.split("?")[0]) || ".png";
         return `/figures/${year}/${record.id}_fig_${idx}${ext}`;
       });
+      const rawDescriptions = record.description ?? [];
 
-      const figureDescriptions = record.description ?? [];
+      // Single sequential cursor across statement + alternatives (A -> E)
+      let figureCursor = 0;
+      const questionLabel = originalNumber ? `Questão ${originalNumber}` : record.id;
+
+      const extractImagesFromText = (
+        rawText: string,
+        parentLabel: string
+      ): { text: string; images: CreateImageDTO[] } => {
+        const images: CreateImageDTO[] = [];
+        let localIdx = 0;
+
+        const text = rawText.replace(/\[\[placeholder\]\]/g, () => {
+          const globalIdx = figureCursor++;
+          const url = localFigureUrls[globalIdx];
+          if (!url) return "";
+
+          const description = rawDescriptions[globalIdx];
+          const orderIndex = localIdx++;
+          const contextLabel =
+            orderIndex > 0 ? `${parentLabel}, figura ${orderIndex + 1}` : parentLabel;
+
+          images.push({
+            url,
+            altText: buildConciseAltText(description, contextLabel),
+            description,
+            orderIndex,
+          });
+
+          return `[[image:${orderIndex}]]`;
+        });
+
+        return { text, images };
+      };
+
+      const parsedStatement = extractImagesFromText(record.question, questionLabel);
+
+      // Map alternatives (consuming remaining figures in A -> E reading order)
+      const alternatives = record.alternatives.map((altText, index) => {
+        const letter = LETTERS[index];
+        const isCorrect = record.label?.trim().toUpperCase() === letter;
+        const parsedAlt = extractImagesFromText(
+          altText,
+          `Alternativa ${letter} — ${questionLabel}`
+        );
+
+        return {
+          letter,
+          text: parsedAlt.text,
+          isCorrect,
+          images: parsedAlt.images,
+        };
+      });
 
       const primaryTopicId = topicMap[area];
 
@@ -175,9 +251,8 @@ export async function ingestEnemFile(filePath: string, options?: { maxQuestions?
         area,
         discipline,
         originalNumber,
-        statement: record.question,
-        figureUrls: localFigureUrls,
-        figureDescriptions,
+        statement: parsedStatement.text,
+        images: parsedStatement.images,
         alternatives,
         topicIds: primaryTopicId ? [{ topicId: primaryTopicId, isPrimary: true }] : [],
       };
@@ -200,12 +275,19 @@ export async function ingestEnemFile(filePath: string, options?: { maxQuestions?
 }
 
 async function main() {
-  const args = process.argv.slice(2);
-  const targetYear = args[0] || "2023";
-  const limitArg = args[1] ? parseInt(args[1], 10) : undefined;
+  const rawArgs = process.argv.slice(2);
+  const shouldReplace = rawArgs.includes("--replace");
+  const positionalArgs = rawArgs.filter((arg) => !arg.startsWith("--"));
+
+  const targetYear = positionalArgs[0] || "2023";
+  const limitArg = positionalArgs[1] ? parseInt(positionalArgs[1], 10) : undefined;
+  const parsedYear = parseInt(targetYear, 10);
 
   const targetPath = path.resolve(`data/raw/${targetYear}.jsonl`);
-  await ingestEnemFile(targetPath, { maxQuestions: limitArg });
+  await ingestEnemFile(targetPath, {
+    maxQuestions: limitArg,
+    replaceYear: shouldReplace && !Number.isNaN(parsedYear) ? parsedYear : undefined,
+  });
 }
 
 // Only auto-run if executed directly via CLI

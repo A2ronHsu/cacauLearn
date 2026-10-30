@@ -60,6 +60,24 @@ export interface CreateTopicEdgeDTO {
 // Question Bank Domain Entities
 // -----------------------------------------------------------------------------
 
+export interface Image {
+  id: string;
+  url: string;
+  altText: string;
+  description: string | null;
+  orderIndex: number;
+  questionId: string | null;
+  alternativeId: string | null;
+  createdAt: Date;
+}
+
+export interface CreateImageDTO {
+  url: string;
+  altText: string;
+  description?: string;
+  orderIndex: number;
+}
+
 export interface Alternative {
   id: string;
   questionId: string;
@@ -67,6 +85,7 @@ export interface Alternative {
   text: string;
   isCorrect: boolean;
   explanation: string | null;
+  images: Image[];
 }
 
 export interface QuestionTopicLink {
@@ -88,10 +107,9 @@ export interface Question {
   competencyCode: string | null;
   skillCode: string | null;
   difficulty: DifficultyLevel | null;
-  figureUrls: string[];
-  figureDescriptions: string[];
   createdAt: Date;
   updatedAt: Date;
+  images: Image[];
   alternatives: Alternative[];
   topics?: QuestionTopicLink[];
 }
@@ -113,6 +131,7 @@ export interface CreateAlternativeDTO {
   text: string;
   isCorrect: boolean;
   explanation?: string;
+  images?: CreateImageDTO[];
 }
 
 export interface CreateQuestionDTO {
@@ -127,8 +146,7 @@ export interface CreateQuestionDTO {
   competencyCode?: string;
   skillCode?: string;
   difficulty?: DifficultyLevel;
-  figureUrls?: string[];
-  figureDescriptions?: string[];
+  images?: CreateImageDTO[];
   alternatives: CreateAlternativeDTO[];
   topicIds?: { topicId: string; isPrimary?: boolean }[];
 }

@@ -16,9 +16,10 @@ Current downloaded files:
 Each line in the JSONL contains:
 - `id`: Question identifier (e.g., `"questao_01"`).
 - `exam`: Exam year (e.g., `"2022"`).
-- `question`: Full statement (*enunciado*) and contextual excerpts.
-- `alternatives`: Array of 5 strings for alternatives A through E.
+- `question`: Full statement (*enunciado*) and contextual excerpts (may contain `[[placeholder]]` tokens).
+- `alternatives`: Array of 5 strings for alternatives A through E (may also contain `[[placeholder]]` tokens).
 - `label`: The official correct answer letter (`"A"`, `"B"`, `"C"`, `"D"`, `"E"`).
+- `figures` & `description`: Parallel arrays of figure URLs and INEP accessible descriptions (*audiodescrições*), mapped sequentially across `question` and `alternatives` into `Image` records (`[[image:0]]`, `[[image:1]]`, ...).
 
 ---
 
@@ -61,6 +62,12 @@ npx tsx scripts/ingest-enem.ts 2024 10
 
 # Ingest only the first 45 questions (Linguagens area) from 2023
 npx tsx scripts/ingest-enem.ts 2023 45
+```
+
+### Option D: Replace an Already-Ingested Year
+Use `--replace` to cleanly remove existing `REGULAR` questions for that year (cascading alternatives and `Image` rows) before re-importing:
+```bash
+npx tsx scripts/ingest-enem.ts 2022 --replace
 ```
 
 ---

@@ -110,13 +110,14 @@ model Question {
   competencyCode String?          // e.g. "C3"
   skillCode      String?          // e.g. "H15"
   difficulty     DifficultyLevel? @default(MEDIUM)
-  figureUrls     String[]         @default([]) // Local paths: /figures/2022/questao_01_fig_0.png
-  figureDescriptions String[]     @default([]) // Accessible text descriptions (ledor/audiodescrição)
   createdAt      DateTime         @default(now())
   updatedAt      DateTime         @updatedAt
 
   // Alternatives: exactly 5 options (A, B, C, D, E)
   alternatives Alternative[]
+
+  // Attached visual figures (statement / context)
+  images Image[]
 
   // Concept links
   topics QuestionTopic[]
@@ -138,11 +139,30 @@ model Alternative {
   explanation String?           @db.Text // Distractor explanation (why it's right/wrong)
 
   question Question          @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  images   Image[]
   attempts QuestionAttempt[]
 
   @@unique([questionId, letter])
   @@index([questionId])
   @@map("alternatives")
+}
+
+model Image {
+  id            String   @id @default(uuid())
+  url           String   // Local asset path, e.g. "/figures/2022/questao_01_fig_0.png"
+  altText       String   // Concise A11y label, e.g. "Tirinha (Questão 1)"
+  description   String?  @db.Text // Full INEP accessible description (audiodescrição)
+  orderIndex    Int      @default(0) // 0-based position matching [[image:N]] in parent text
+  questionId    String?
+  alternativeId String?
+  createdAt     DateTime @default(now())
+
+  question    Question?    @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  alternative Alternative? @relation(fields: [alternativeId], references: [id], onDelete: Cascade)
+
+  @@index([questionId, orderIndex])
+  @@index([alternativeId, orderIndex])
+  @@map("images")
 }
 
 model QuestionTopic {

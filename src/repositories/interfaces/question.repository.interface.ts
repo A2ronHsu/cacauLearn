@@ -3,6 +3,7 @@ import type {
   QuestionFilters,
   CreateQuestionDTO,
   Alternative,
+  ExamEdition,
 } from "../../types/domain.js";
 
 export interface IQuestionRepository {
@@ -35,4 +36,9 @@ export interface IQuestionRepository {
    * Count total questions matching filters.
    */
   count(filters: QuestionFilters): Promise<number>;
+
+  /**
+   * Delete existing questions for a given year (and optional edition) prior to re-ingestion.
+   */
+  deleteByYear(year: number, edition?: ExamEdition): Promise<number>;
 }

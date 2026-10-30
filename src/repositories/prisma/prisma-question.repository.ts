@@ -5,23 +5,34 @@ import type {
   QuestionFilters,
   CreateQuestionDTO,
   Alternative,
+  ExamEdition,
 } from "../../types/domain.js";
 import type { Prisma } from "../../generated/prisma/client.js";
+
+const questionInclude = {
+  images: {
+    orderBy: { orderIndex: "asc" as const },
+  },
+  alternatives: {
+    orderBy: { letter: "asc" as const },
+    include: {
+      images: {
+        orderBy: { orderIndex: "asc" as const },
+      },
+    },
+  },
+  topics: {
+    include: {
+      topic: true,
+    },
+  },
+} satisfies Prisma.QuestionInclude;
 
 export class PrismaQuestionRepository implements IQuestionRepository {
   async findById(id: string): Promise<Question | null> {
     const raw = await prisma.question.findUnique({
       where: { id },
-      include: {
-        alternatives: {
-          orderBy: { letter: "asc" },
-        },
-        topics: {
-          include: {
-            topic: true,
-          },
-        },
-      },
+      include: questionInclude,
     });
 
     if (!raw) return null;
@@ -63,16 +74,7 @@ export class PrismaQuestionRepository implements IQuestionRepository {
         take: filters.limit ?? 20,
         skip: filters.offset ?? 0,
         orderBy: [{ year: "desc" }, { originalNumber: "asc" }],
-        include: {
-          alternatives: {
-            orderBy: { letter: "asc" },
-          },
-          topics: {
-            include: {
-              topic: true,
-            },
-          },
-        },
+        include: questionInclude,
       }),
     ]);
 
@@ -109,14 +111,32 @@ export class PrismaQuestionRepository implements IQuestionRepository {
         competencyCode: dto.competencyCode,
         skillCode: dto.skillCode,
         difficulty: dto.difficulty ?? "MEDIUM",
-        figureUrls: dto.figureUrls ?? [],
-        figureDescriptions: dto.figureDescriptions ?? [],
+        images: dto.images?.length
+          ? {
+              create: dto.images.map((img) => ({
+                url: img.url,
+                altText: img.altText,
+                description: img.description,
+                orderIndex: img.orderIndex,
+              })),
+            }
+          : undefined,
         alternatives: {
           create: dto.alternatives.map((alt) => ({
             letter: alt.letter,
             text: alt.text,
             isCorrect: alt.isCorrect,
             explanation: alt.explanation,
+            images: alt.images?.length
+              ? {
+                  create: alt.images.map((img) => ({
+                    url: img.url,
+                    altText: img.altText,
+                    description: img.description,
+                    orderIndex: img.orderIndex,
+                  })),
+                }
+              : undefined,
           })),
         },
         topics: dto.topicIds?.length
@@ -128,16 +148,7 @@ export class PrismaQuestionRepository implements IQuestionRepository {
             }
           : undefined,
       },
-      include: {
-        alternatives: {
-          orderBy: { letter: "asc" },
-        },
-        topics: {
-          include: {
-            topic: true,
-          },
-        },
-      },
+      include: questionInclude,
     });
 
     return {
@@ -153,6 +164,11 @@ export class PrismaQuestionRepository implements IQuestionRepository {
   async findAlternativeById(alternativeId: string): Promise<Alternative | null> {
     return prisma.alternative.findUnique({
       where: { id: alternativeId },
+      include: {
+        images: {
+          orderBy: { orderIndex: "asc" },
+        },
+      },
     });
   }
 
@@ -162,5 +178,15 @@ export class PrismaQuestionRepository implements IQuestionRepository {
     if (filters.discipline) where.discipline = filters.discipline;
     if (filters.year) where.year = filters.year;
     return prisma.question.count({ where });
+  }
+
+  async deleteByYear(year: number, edition?: ExamEdition): Promise<number> {
+    const res = await prisma.question.deleteMany({
+      where: {
+        year,
+        ...(edition ? { edition } : {}),
+      },
+    });
+    return res.count;
   }
 }
