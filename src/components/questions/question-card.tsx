@@ -59,10 +59,10 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
   };
 
   return (
-    <article className="bg-white rounded-xl border border-slate-200 shadow-sm p-6 mb-6 transition-all">
-      {/* Question Header / Meta */}
+    <article className="bg-white rounded-xl border border-slate-200 shadow-sm p-6 transition-all">
+      {/* Question Header / Meta (Spoiler-Free) */}
       <header className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 mb-4 text-xs font-medium text-slate-500">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <span className="bg-amber-100 text-amber-900 font-bold px-2.5 py-1 rounded">
             ENEM {question.year}
           </span>
@@ -73,6 +73,7 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
             {AREA_LABELS[question.area] ?? question.area}
           </span>
         </div>
+
         {question.discipline && (
           <span className="text-amber-800 font-semibold">{question.discipline}</span>
         )}

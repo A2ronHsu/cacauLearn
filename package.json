@@ -11,7 +11,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "ingest": "tsx scripts/ingest-enem.ts"
+    "ingest": "tsx scripts/ingest-enem.ts",
+    "seed:taxonomy": "tsx scripts/seed-taxonomy.ts",
+    "seed:classifications": "tsx scripts/classify-questions.ts"
   },
   "keywords": [],
   "author": "",

@@ -45,12 +45,54 @@ export class PrismaGraphRepository implements IGraphRepository {
     });
   }
 
+  async upsertTopic(dto: CreateTopicNodeDTO): Promise<TopicNode> {
+    return prisma.topicNode.upsert({
+      where: { slug: dto.slug },
+      create: {
+        slug: dto.slug,
+        name: dto.name,
+        description: dto.description,
+        area: dto.area,
+        discipline: dto.discipline,
+        level: dto.level ?? 1,
+      },
+      update: {
+        name: dto.name,
+        area: dto.area,
+        discipline: dto.discipline,
+        ...(dto.level !== undefined ? { level: dto.level } : {}),
+        ...(dto.description !== undefined ? { description: dto.description } : {}),
+      },
+    });
+  }
+
   async createEdge(dto: CreateTopicEdgeDTO): Promise<TopicEdge> {
     return prisma.topicEdge.create({
       data: {
         sourceTopicId: dto.sourceTopicId,
         targetTopicId: dto.targetTopicId,
         relationType: dto.relationType,
+        weight: dto.weight ?? 1.0,
+      },
+    });
+  }
+
+  async upsertEdge(dto: CreateTopicEdgeDTO): Promise<TopicEdge> {
+    return prisma.topicEdge.upsert({
+      where: {
+        sourceTopicId_targetTopicId_relationType: {
+          sourceTopicId: dto.sourceTopicId,
+          targetTopicId: dto.targetTopicId,
+          relationType: dto.relationType,
+        },
+      },
+      create: {
+        sourceTopicId: dto.sourceTopicId,
+        targetTopicId: dto.targetTopicId,
+        relationType: dto.relationType,
+        weight: dto.weight ?? 1.0,
+      },
+      update: {
         weight: dto.weight ?? 1.0,
       },
     });

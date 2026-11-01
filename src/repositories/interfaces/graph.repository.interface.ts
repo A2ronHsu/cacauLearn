@@ -30,9 +30,19 @@ export interface IGraphRepository {
   createTopic(dto: CreateTopicNodeDTO): Promise<TopicNode>;
 
   /**
+   * Idempotently create or update a concept node matched by its unique slug.
+   */
+  upsertTopic(dto: CreateTopicNodeDTO): Promise<TopicNode>;
+
+  /**
    * Create a directional edge between two concepts (e.g., PREREQUISITE_OF).
    */
   createEdge(dto: CreateTopicEdgeDTO): Promise<TopicEdge>;
+
+  /**
+   * Idempotently create or update a directional edge matched by (source, target, relationType).
+   */
+  upsertEdge(dto: CreateTopicEdgeDTO): Promise<TopicEdge>;
 
   /**
    * Get direct prerequisites for a given concept (nodes that must be mastered first).

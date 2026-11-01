@@ -1,0 +1,413 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "MT",
+  "discipline": "Matemática",
+  "items": [
+    {
+      "originalNumber": 136,
+      "primaryTopicSlug": "mt-medidas-tendencia-central",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos", "mt-sequencias-pa"],
+      "competencyCode": "C7",
+      "skillCode": "H27",
+      "difficulty": "VERY_EASY",
+      "rationale": "Extrapolates 2014 life expectancy from a line chart knowing 2013 is the arithmetic mean of 2012 and 2014 (constant linear increment)."
+    },
+    {
+      "originalNumber": 137,
+      "primaryTopicSlug": "mt-trigonometria-triangulo-retangulo",
+      "secondaryTopicSlugs": ["mt-potenciacao-radiciacao-notacao", "mt-unidades-medida-escalas"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "Uses tangent of an acute angle in right triangle TES together with scientific notation (5 x 10^-6) to convert 10 parsecs into light-minutes."
+    },
+    {
+      "originalNumber": 138,
+      "primaryTopicSlug": "mt-conjuntos-numericos-operacoes",
+      "secondaryTopicSlugs": ["mt-potenciacao-radiciacao-notacao"],
+      "competencyCode": "C1",
+      "skillCode": "H1",
+      "difficulty": "VERY_EASY",
+      "rationale": "Tests positional decimal representation (classes and orders) by expanding 1.35 billion reais into 1 350 000 000,00."
+    },
+    {
+      "originalNumber": 139,
+      "primaryTopicSlug": "mt-simetrias-projecoes-vistas",
+      "secondaryTopicSlugs": ["mt-plano-cartesiano-ponto", "mt-triangulos-semelhanca-tales"],
+      "competencyCode": "C2",
+      "skillCode": "H7",
+      "difficulty": "HARD",
+      "rationale": "Minimizes total road distance A -> P -> B on the x-axis via reflection symmetry of B across the x-axis and collinearity/triangle similarity."
+    },
+    {
+      "originalNumber": 140,
+      "primaryTopicSlug": "mt-leitura-tabelas-graficos",
+      "secondaryTopicSlugs": ["mt-conjuntos-numericos-operacoes"],
+      "competencyCode": "C6",
+      "skillCode": "H25",
+      "difficulty": "VERY_EASY",
+      "rationale": "Compares total hiring cost across 5 workers from a table combining hourly rate, hours worked, and transport cost."
+    },
+    {
+      "originalNumber": 141,
+      "primaryTopicSlug": "mt-geometria-espacial-corpos-redondos",
+      "secondaryTopicSlugs": ["mt-razoes-proporcoes-regra-de-tres", "mt-unidades-medida-escalas"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "Doubling sphere diameter scales each sweet's volume by 2^3 = 8, combined with 3x quantity (150/50) for 24 recipe batches."
+    },
+    {
+      "originalNumber": 142,
+      "primaryTopicSlug": "mt-medidas-tendencia-central",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos", "mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C7",
+      "skillCode": "H27",
+      "difficulty": "EASY",
+      "rationale": "Determines which basketball player needs the fewest Game 5 points to reach a 5-game arithmetic mean of 18 points (total 90)."
+    },
+    {
+      "originalNumber": 143,
+      "primaryTopicSlug": "mt-geometria-espacial-poliedros",
+      "secondaryTopicSlugs": ["mt-areas-figuras-planas", "mt-unidades-medida-escalas"],
+      "competencyCode": "C2",
+      "skillCode": "H9",
+      "difficulty": "EASY",
+      "rationale": "Computes internal surface area (bottom + 4 lateral walls, excluding top) of rectangular prism pool designs holding 90 000 L (90 m^3)."
+    },
+    {
+      "originalNumber": 144,
+      "primaryTopicSlug": "mt-razoes-proporcoes-regra-de-tres",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos"],
+      "competencyCode": "C6",
+      "skillCode": "H25",
+      "difficulty": "VERY_EASY",
+      "rationale": "Sums total applicants across university courses by multiplying offered seats by the candidate-per-seat ratio in the table."
+    },
+    {
+      "originalNumber": 145,
+      "primaryTopicSlug": "mt-geometria-espacial-corpos-redondos",
+      "secondaryTopicSlugs": ["mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "Equates the volume of a melted solid cylinder (r = 4 cm, h = 50 cm) to N solid spheres of diameter 1 cm (r = 0.5 cm)."
+    },
+    {
+      "originalNumber": 146,
+      "primaryTopicSlug": "mt-plano-cartesiano-ponto",
+      "secondaryTopicSlugs": ["mt-angulos-retas-poligonos"],
+      "competencyCode": "C2",
+      "skillCode": "H6",
+      "difficulty": "EASY",
+      "rationale": "Tracks relative directional turns (left E, forward F, right D) along a polygonal path on a rectangular street grid."
+    },
+    {
+      "originalNumber": 147,
+      "primaryTopicSlug": "mt-geometria-espacial-corpos-redondos",
+      "secondaryTopicSlugs": ["mt-razoes-proporcoes-regra-de-tres"],
+      "competencyCode": "C3",
+      "skillCode": "H12",
+      "difficulty": "EASY",
+      "rationale": "Compares cylinder volume V = pi * R^2 * P when doubling/halving depth P, base area Ab, or base radius R (quadratic dependence on R)."
+    },
+    {
+      "originalNumber": 148,
+      "primaryTopicSlug": "mt-razoes-proporcoes-regra-de-tres",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos"],
+      "competencyCode": "C6",
+      "skillCode": "H26",
+      "difficulty": "EASY",
+      "rationale": "Reads paired column charts and maximizes rental yield defined as the ratio of monthly rent to property market value."
+    },
+    {
+      "originalNumber": 149,
+      "primaryTopicSlug": "mt-medidas-tendencia-central",
+      "secondaryTopicSlugs": ["mt-porcentagem", "mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C7",
+      "skillCode": "H27",
+      "difficulty": "MEDIUM",
+      "rationale": "Combines weighted arithmetic mean (60 masters, 40 doctors) with percentage salary raises under a maximum average cap."
+    },
+    {
+      "originalNumber": 150,
+      "primaryTopicSlug": "mt-razoes-proporcoes-regra-de-tres",
+      "secondaryTopicSlugs": ["mt-unidades-medida-escalas"],
+      "competencyCode": "C3",
+      "skillCode": "H12",
+      "difficulty": "EASY",
+      "rationale": "Converts 60 days into 48-minute intervals to find total spray activations and divides 360 mL equally per activation."
+    },
+    {
+      "originalNumber": 151,
+      "primaryTopicSlug": "mt-razoes-proporcoes-regra-de-tres",
+      "secondaryTopicSlugs": ["mt-unidades-medida-escalas"],
+      "competencyCode": "C4",
+      "skillCode": "H16",
+      "difficulty": "EASY",
+      "rationale": "Uses proportional unit conversion between Earth days/years and Planet Z's rotation and orbital periods."
+    },
+    {
+      "originalNumber": 152,
+      "primaryTopicSlug": "mt-circunferencia-circulo",
+      "secondaryTopicSlugs": ["mt-unidades-medida-escalas", "mt-razoes-proporcoes-regra-de-tres"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "Computes circumference C = 2*pi*R of a 2.2 m circular flowerbed in centimeters and divides by 40 equally spaced seedlings."
+    },
+    {
+      "originalNumber": 153,
+      "primaryTopicSlug": "mt-porcentagem",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "Contrasts successive percentage factors (1000 * 1.10 * 0.98 = 1078) against the common misconception of adding/subtracting rates (1000 * 1.08 = 1080)."
+    },
+    {
+      "originalNumber": 154,
+      "primaryTopicSlug": "mt-porcentagem",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos", "mt-razoes-proporcoes-regra-de-tres"],
+      "competencyCode": "C6",
+      "skillCode": "H25",
+      "difficulty": "EASY",
+      "rationale": "Selects relevant financial row (R$ 0.28 net profit per share) from a summary table and computes 25% dividend across 1 400 shares."
+    },
+    {
+      "originalNumber": 155,
+      "primaryTopicSlug": "mt-unidades-medida-escalas",
+      "secondaryTopicSlugs": ["mt-areas-figuras-planas"],
+      "competencyCode": "C3",
+      "skillCode": "H11",
+      "difficulty": "MEDIUM",
+      "rationale": "Decomposes an L-shaped balcony floor plan into rectangles and converts dimensions from cm at 1:50 scale to real area in m^2."
+    },
+    {
+      "originalNumber": 156,
+      "primaryTopicSlug": "mt-funcao-afim",
+      "secondaryTopicSlugs": ["mt-sequencias-pa", "mt-leitura-tabelas-graficos"],
+      "competencyCode": "C6",
+      "skillCode": "H24",
+      "difficulty": "EASY",
+      "rationale": "Extrapolates linear sales trends across three 10-day periods for two store sectors and sums cumulative 30-day revenue against a target."
+    },
+    {
+      "originalNumber": 157,
+      "primaryTopicSlug": "mt-funcao-afim",
+      "secondaryTopicSlugs": ["mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C5",
+      "skillCode": "H19",
+      "difficulty": "MEDIUM",
+      "rationale": "Models a piecewise linear monthly salary function S(q) with a threshold change in commission per piece after q = 50."
+    },
+    {
+      "originalNumber": 158,
+      "primaryTopicSlug": "mt-funcao-quadratica",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C5",
+      "skillCode": "H22",
+      "difficulty": "EASY",
+      "rationale": "Finds the vertex abscissa t_v = -b/(2a) = 5 of quadratic model p(t) = -t^2 + 10t + 24 to locate peak epidemic infections."
+    },
+    {
+      "originalNumber": 159,
+      "primaryTopicSlug": "mt-sequencias-pa",
+      "secondaryTopicSlugs": ["mt-divisibilidade-mmc-mdc"],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "MEDIUM",
+      "rationale": "Uses Euclidean division remainder modulo 13 to identify which slice of a 13-day cyclic training sequence falls on days 162–168 (week 24)."
+    },
+    {
+      "originalNumber": 160,
+      "primaryTopicSlug": "mt-analise-combinatoria",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "MEDIUM",
+      "rationale": "Counts ways to select 2 non-consecutive days out of a 7-day week via C(7,2) minus the 6 adjacent day pairs."
+    },
+    {
+      "originalNumber": 161,
+      "primaryTopicSlug": "mt-geometria-espacial-corpos-redondos",
+      "secondaryTopicSlugs": ["mt-porcentagem", "mt-potenciacao-radiciacao-notacao"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "Reduces a right circular cone's volume by 19% (factor 0.81) at fixed height, requiring r_new = r * sqrt(0.81) = 0.9 * r."
+    },
+    {
+      "originalNumber": 162,
+      "primaryTopicSlug": "mt-porcentagem",
+      "secondaryTopicSlugs": ["mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "Recovers the original baseline value before a 75% percentage drop (0.25 * x = 28 900 -> x = 115 600)."
+    },
+    {
+      "originalNumber": 163,
+      "primaryTopicSlug": "mt-analise-combinatoria",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "MEDIUM",
+      "rationale": "Applies the multiplication principle across 9 floors and combination C(6,2) to pick 2 morning-sun apartments on the same floor."
+    },
+    {
+      "originalNumber": 164,
+      "primaryTopicSlug": "mt-razoes-proporcoes-regra-de-tres",
+      "secondaryTopicSlugs": ["mt-porcentagem", "mt-unidades-medida-escalas"],
+      "competencyCode": "C4",
+      "skillCode": "H16",
+      "difficulty": "MEDIUM",
+      "rationale": "Relates exercise duration, sweat loss rate (1.5 kg/h), and 140% water replacement (1.7 L) converted to minutes."
+    },
+    {
+      "originalNumber": 165,
+      "primaryTopicSlug": "mt-sequencias-pa",
+      "secondaryTopicSlugs": ["mt-porcentagem", "mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C3",
+      "skillCode": "H14",
+      "difficulty": "HARD",
+      "rationale": "Determines the maximum integer number of rows spaced 1 m apart inside [0.6 L, 2.9 L] while preserving existing row positions (endpoint/fencepost counting)."
+    },
+    {
+      "originalNumber": 166,
+      "primaryTopicSlug": "mt-potenciacao-radiciacao-notacao",
+      "secondaryTopicSlugs": ["mt-razoes-proporcoes-regra-de-tres", "mt-funcoes-polinomiais-racionais"],
+      "competencyCode": "C4",
+      "skillCode": "H17",
+      "difficulty": "EASY",
+      "rationale": "Evaluates multivariable power scaling in L = c * R^2 * T^4 when R is halved ((1/2)^2 = 1/4) and T is doubled (2^4 = 16)."
+    },
+    {
+      "originalNumber": 167,
+      "primaryTopicSlug": "mt-medidas-tendencia-central",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos"],
+      "competencyCode": "C7",
+      "skillCode": "H27",
+      "difficulty": "MEDIUM",
+      "rationale": "Computes the median of an even-sized sample (N = 1 000 families) from a grouped frequency table (average of 500th and 501st observations)."
+    },
+    {
+      "originalNumber": 168,
+      "primaryTopicSlug": "mt-funcao-quadratica",
+      "secondaryTopicSlugs": ["mt-plano-cartesiano-ponto"],
+      "competencyCode": "C5",
+      "skillCode": "H21",
+      "difficulty": "MEDIUM",
+      "rationale": "Finds maximum parabola height y_v above a translated horizontal axis located 1.5 m above the gymnasium floor."
+    },
+    {
+      "originalNumber": 169,
+      "primaryTopicSlug": "mt-razoes-proporcoes-regra-de-tres",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C4",
+      "skillCode": "H16",
+      "difficulty": "EASY",
+      "rationale": "Preserves the gem-to-gold ratio (2 000 : 100 000 = 1 : 50) when adding bonus gems to a special bundle."
+    },
+    {
+      "originalNumber": 170,
+      "primaryTopicSlug": "mt-sistemas-equacoes-lineares",
+      "secondaryTopicSlugs": ["mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C5",
+      "skillCode": "H21",
+      "difficulty": "MEDIUM",
+      "rationale": "Solves a 2x2 linear system for the lengths of two running tracks, then maximizes total integer laps summing to 5 000 m."
+    },
+    {
+      "originalNumber": 171,
+      "primaryTopicSlug": "mt-porcentagem",
+      "secondaryTopicSlugs": ["mt-razoes-proporcoes-regra-de-tres"],
+      "competencyCode": "C4",
+      "skillCode": "H18",
+      "difficulty": "MEDIUM",
+      "rationale": "Applies sequential conversion percentages and direct proportionality to ad spend across two social networks, then classifies relative buyer growth."
+    },
+    {
+      "originalNumber": 172,
+      "primaryTopicSlug": "mt-analise-combinatoria",
+      "secondaryTopicSlugs": ["mt-potenciacao-radiciacao-notacao", "mt-equacoes-inequacoes-1-grau"],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "MEDIUM",
+      "rationale": "Combines the multiplication principle with 2^3 = 8 optional subsets (including choosing none) and solves 7 * 2 * 8 * C > 1 000."
+    },
+    {
+      "originalNumber": 173,
+      "primaryTopicSlug": "mt-porcentagem",
+      "secondaryTopicSlugs": ["mt-razoes-proporcoes-regra-de-tres", "mt-funcao-afim"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "Converts currency via exchange rate, adds a 3% proportional tax, and adds a fixed 40-zed transaction fee."
+    },
+    {
+      "originalNumber": 174,
+      "primaryTopicSlug": "mt-divisibilidade-mmc-mdc",
+      "secondaryTopicSlugs": ["mt-conjuntos-numericos-operacoes"],
+      "competencyCode": "C1",
+      "skillCode": "H4",
+      "difficulty": "EASY",
+      "rationale": "Executes a modulo-11 check-digit algorithm using weighted digit sums and the remainder of integer division by 11."
+    },
+    {
+      "originalNumber": 175,
+      "primaryTopicSlug": "mt-unidades-medida-escalas",
+      "secondaryTopicSlugs": ["mt-conjuntos-numericos-operacoes"],
+      "competencyCode": "C3",
+      "skillCode": "H11",
+      "difficulty": "EASY",
+      "rationale": "Converts 1:50 kitchen plan dimensions to meters and subtracts mandatory 10 cm clearances on the top and on both lateral sides."
+    },
+    {
+      "originalNumber": 176,
+      "primaryTopicSlug": "mt-sequencias-pa",
+      "secondaryTopicSlugs": ["mt-analise-combinatoria"],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "HARD",
+      "rationale": "Counts matches played by a finalist (3 group games + 4 knockout rounds = 7 dates) spaced by at least 3 rest days (4-day step PA)."
+    },
+    {
+      "originalNumber": 177,
+      "primaryTopicSlug": "mt-probabilidade",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C7",
+      "skillCode": "H28",
+      "difficulty": "HARD",
+      "rationale": "Calculates union of mutually exclusive bingo wins on round 5 (drawing 12 out of 46 remaining balls) or round 6 (completing row 1, col 4, or main diagonal)."
+    },
+    {
+      "originalNumber": 178,
+      "primaryTopicSlug": "mt-conceito-graficos-funcoes",
+      "secondaryTopicSlugs": ["mt-equacoes-2-grau"],
+      "competencyCode": "C5",
+      "skillCode": "H20",
+      "difficulty": "MEDIUM",
+      "rationale": "Solves V = T^2 - 4 = 0 -> T = +-2 and counts how many times the continuous temperature curve T(t) intersects horizontal lines T = 2 and T = -2."
+    },
+    {
+      "originalNumber": 179,
+      "primaryTopicSlug": "mt-probabilidade",
+      "secondaryTopicSlugs": ["mt-analise-combinatoria"],
+      "competencyCode": "C7",
+      "skillCode": "H28",
+      "difficulty": "HARD",
+      "rationale": "Computes binomial/negative-binomial probability that the Game 1 winner reaches 4 total wins across the remaining up to 6 independent fair games."
+    },
+    {
+      "originalNumber": 180,
+      "primaryTopicSlug": "mt-medidas-tendencia-central",
+      "secondaryTopicSlugs": ["mt-leitura-tabelas-graficos", "mt-conjuntos-numericos-operacoes"],
+      "competencyCode": "C7",
+      "skillCode": "H27",
+      "difficulty": "MEDIUM",
+      "rationale": "Filters a 12-month revenue/expense bar chart to keep only profitable months (revenue > expense), sorts those positive differences, and finds the median."
+    }
+  ]
+}

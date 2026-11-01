@@ -4,13 +4,30 @@ import type {
   CreateQuestionDTO,
   Alternative,
   ExamEdition,
+  DifficultyLevel,
 } from "../../types/domain.js";
+
+export interface QuestionClassificationUpdate {
+  topics: Array<{ topicId: string; isPrimary: boolean }>;
+  competencyCode?: string;
+  skillCode?: string;
+  difficulty?: DifficultyLevel;
+}
 
 export interface IQuestionRepository {
   /**
    * Find a question by its unique ID, including its alternatives and tagged topics.
    */
   findById(id: string): Promise<Question | null>;
+
+  /**
+   * Find a question by its official exam slot (year + edition + originalNumber).
+   */
+  findByExamSlot(
+    year: number,
+    edition: ExamEdition,
+    originalNumber: number
+  ): Promise<Question | null>;
 
   /**
    * Search and filter questions by area, discipline, year, topic, or skill.
@@ -41,4 +58,12 @@ export interface IQuestionRepository {
    * Delete existing questions for a given year (and optional edition) prior to re-ingestion.
    */
   deleteByYear(year: number, edition?: ExamEdition): Promise<number>;
+
+  /**
+   * Atomically replace a question's concept links (QuestionTopic) and optional skill/difficulty metadata.
+   */
+  replaceQuestionTopics(
+    questionId: string,
+    update: QuestionClassificationUpdate
+  ): Promise<void>;
 }

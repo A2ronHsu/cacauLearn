@@ -1,5 +1,8 @@
 import { prisma } from "@/lib/prisma";
-import type { IQuestionRepository } from "../interfaces/question.repository.interface.js";
+import type {
+  IQuestionRepository,
+  QuestionClassificationUpdate,
+} from "../interfaces/question.repository.interface.js";
 import type {
   Question,
   QuestionFilters,
@@ -22,6 +25,7 @@ const questionInclude = {
     },
   },
   topics: {
+    orderBy: { isPrimary: "desc" as const },
     include: {
       topic: true,
     },
@@ -32,6 +36,28 @@ export class PrismaQuestionRepository implements IQuestionRepository {
   async findById(id: string): Promise<Question | null> {
     const raw = await prisma.question.findUnique({
       where: { id },
+      include: questionInclude,
+    });
+
+    if (!raw) return null;
+
+    return {
+      ...raw,
+      topics: raw.topics.map((t) => ({
+        topicId: t.topicId,
+        isPrimary: t.isPrimary,
+        topic: t.topic,
+      })),
+    };
+  }
+
+  async findByExamSlot(
+    year: number,
+    edition: ExamEdition,
+    originalNumber: number
+  ): Promise<Question | null> {
+    const raw = await prisma.question.findFirst({
+      where: { year, edition, originalNumber },
       include: questionInclude,
     });
 
@@ -188,5 +214,43 @@ export class PrismaQuestionRepository implements IQuestionRepository {
       },
     });
     return res.count;
+  }
+
+  async replaceQuestionTopics(
+    questionId: string,
+    update: QuestionClassificationUpdate
+  ): Promise<void> {
+    await prisma.$transaction(async (tx) => {
+      await tx.questionTopic.deleteMany({
+        where: { questionId },
+      });
+
+      if (update.topics.length > 0) {
+        await tx.questionTopic.createMany({
+          data: update.topics.map((t) => ({
+            questionId,
+            topicId: t.topicId,
+            isPrimary: t.isPrimary,
+          })),
+        });
+      }
+
+      if (
+        update.competencyCode !== undefined ||
+        update.skillCode !== undefined ||
+        update.difficulty !== undefined
+      ) {
+        await tx.question.update({
+          where: { id: questionId },
+          data: {
+            ...(update.competencyCode !== undefined
+              ? { competencyCode: update.competencyCode }
+              : {}),
+            ...(update.skillCode !== undefined ? { skillCode: update.skillCode } : {}),
+            ...(update.difficulty !== undefined ? { difficulty: update.difficulty } : {}),
+          },
+        });
+      }
+    });
   }
 }

@@ -1,0 +1,414 @@
+{
+  "area": "MT",
+  "discipline": "Matemática",
+  "source": "INEP — Matriz de Referência do ENEM (Anexo: Objetos de Conhecimento associados às Matrizes de Referência — Matemática e suas Tecnologias)",
+  "rootNode": {
+    "slug": "matematica-geral",
+    "name": "Matemática (Geral)",
+    "level": 1,
+    "description": "Área de Matemática e suas Tecnologias conforme a Matriz de Referência oficial do ENEM, estruturada em cinco eixos de objetos de conhecimento."
+  },
+  "axes": [
+    {
+      "slug": "mt-conhecimentos-numericos",
+      "name": "Conhecimentos Numéricos",
+      "level": 1,
+      "inepReference": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais), desigualdades, divisibilidade, fatoração, razões e proporções, porcentagem e juros, relações de dependência entre grandezas, sequências e progressões, princípios de contagem.",
+      "description": "Base aritmética, proporcionalidade, matemática financeira, progressões e combinatória cobradas em situações-problema do cotidiano."
+    },
+    {
+      "slug": "mt-conhecimentos-geometricos",
+      "name": "Conhecimentos Geométricos",
+      "level": 1,
+      "inepReference": "características das figuras geométricas planas e espaciais; grandezas, unidades de medida e escalas; comprimentos, áreas e volumes; ângulos; posições de retas; simetrias de figuras planas ou espaciais; congruência e semelhança de triângulos; teorema de Tales; relações métricas nos triângulos; circunferências; trigonometria do ângulo agudo.",
+      "description": "Geometria plana e espacial, escalas, projeções ortogonais, semelhança e trigonometria aplicadas à visualização e ao cálculo de medidas."
+    },
+    {
+      "slug": "mt-estatistica-probabilidade",
+      "name": "Conhecimentos de Estatística e Probabilidade",
+      "level": 1,
+      "inepReference": "representação e análise de dados; medidas de tendência central (médias, moda e mediana); desvios e variância; noções de probabilidade.",
+      "description": "Leitura crítica de tabelas e gráficos, indicadores estatísticos de tendência central e dispersão, e tomada de decisão sob incerteza."
+    },
+    {
+      "slug": "mt-conhecimentos-algebricos",
+      "name": "Conhecimentos Algébricos",
+      "level": 1,
+      "inepReference": "gráficos e funções; funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas; equações e inequações; relações no ciclo trigonométrico e funções trigonométricas.",
+      "description": "Modelagem de fenômenos reais por meio de equações, inequações e funções algébricas, exponenciais, logarítmicas e periódicas."
+    },
+    {
+      "slug": "mt-conhecimentos-algebricos-geometricos",
+      "name": "Conhecimentos Algébricos/Geométricos",
+      "level": 1,
+      "inepReference": "plano cartesiano; retas; circunferências; paralelismo e perpendicularidade, sistemas de equações.",
+      "description": "Integração entre álgebra e geometria no plano cartesiano: localização por coordenadas, sistemas lineares, retas e circunferências."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "mt-conjuntos-numericos-operacoes",
+      "name": "Conjuntos Numéricos e Operações",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 1,
+      "inepSlice": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais), desigualdades",
+      "description": "Sistema de numeração decimal (classes, ordens e valor posicional), operações em $\\mathbb{N}, \\mathbb{Z}, \\mathbb{Q}$ e $\\mathbb{R}$, frações, decimais, comparação na reta real e desigualdades.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "mt-divisibilidade-mmc-mdc",
+      "name": "Divisibilidade, Fatoração, MMC e MDC",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 1,
+      "inepSlice": "divisibilidade, fatoração",
+      "description": "Critérios de divisibilidade, decomposição em fatores primos, problemas de encontros periódicos ($\\text{MMC}$) e divisão em partes iguais máximas ($\\text{MDC}$).",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes"],
+      "related": []
+    },
+    {
+      "slug": "mt-potenciacao-radiciacao-notacao",
+      "name": "Potenciação, Radiciação e Notação Científica",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 1,
+      "inepSlice": "operações em conjuntos numéricos (reais)",
+      "description": "Propriedades de potências ($a^m \\cdot a^n = a^{m+n}$) e raízes, racionalização e representação de ordens de grandeza em notação científica ($a \\cdot 10^n$).",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes"],
+      "related": ["mt-unidades-medida-escalas"]
+    },
+    {
+      "slug": "mt-razoes-proporcoes-regra-de-tres",
+      "name": "Razões, Proporções e Regra de Três",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 1,
+      "inepSlice": "razões e proporções, relações de dependência entre grandezas",
+      "description": "Grandezas diretamente ($\\frac{y}{x} = k$) e inversamente proporcionais ($x \\cdot y = k$), divisão proporcional e regra de três simples e composta.",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes"],
+      "related": ["mt-unidades-medida-escalas", "mt-funcoes-polinomiais-racionais"]
+    },
+    {
+      "slug": "mt-porcentagem",
+      "name": "Porcentagem e Variação Percentual",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 1,
+      "inepSlice": "porcentagem",
+      "description": "Cálculo de taxas percentuais, fatores multiplicativos de acréscimo ($1 + i$) e desconto ($1 - i$), aumentos e descontos sucessivos.",
+      "prerequisites": ["mt-razoes-proporcoes-regra-de-tres"],
+      "related": ["mt-leitura-tabelas-graficos"]
+    },
+    {
+      "slug": "mt-juros-matematica-financeira",
+      "name": "Juros Simples e Compostos",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 2,
+      "inepSlice": "juros",
+      "description": "Regimes de capitalização simples ($M = C(1 + it)$) e composta ($M = C(1 + i)^t$), equivalência de taxas e análise de financiamentos.",
+      "prerequisites": ["mt-porcentagem", "mt-potenciacao-radiciacao-notacao"],
+      "related": ["mt-sequencias-pa", "mt-progressao-geometrica", "mt-funcao-exponencial"]
+    },
+    {
+      "slug": "mt-sequencias-pa",
+      "name": "Sequências e Progressão Aritmética (PA)",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 2,
+      "inepSlice": "sequências e progressões",
+      "description": "Reconhecimento de padrões cíclicos e sequenciais, termo geral ($a_n = a_1 + (n - 1)r$) e soma dos termos ($S_n = \\frac{(a_1 + a_n)n}{2}$) de uma PA.",
+      "prerequisites": ["mt-equacoes-inequacoes-1-grau"],
+      "related": ["mt-funcao-afim", "mt-divisibilidade-mmc-mdc"]
+    },
+    {
+      "slug": "mt-progressao-geometrica",
+      "name": "Progressão Geométrica (PG)",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 2,
+      "inepSlice": "sequências e progressões",
+      "description": "Crescimento multiplicativo constante, termo geral ($a_n = a_1 \\cdot q^{n-1}$), soma finita e série geométrica convergente.",
+      "prerequisites": ["mt-sequencias-pa", "mt-potenciacao-radiciacao-notacao"],
+      "related": ["mt-funcao-exponencial", "mt-juros-matematica-financeira"]
+    },
+    {
+      "slug": "mt-analise-combinatoria",
+      "name": "Princípios de Contagem e Análise Combinatória",
+      "axisSlug": "mt-conhecimentos-numericos",
+      "level": 2,
+      "inepSlice": "princípios de contagem",
+      "description": "Princípio Fundamental da Contagem (PFC), permutações simples e com repetição, arranjos e combinações ($C_{n,p} = \\frac{n!}{p!(n-p)!}$).",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes", "mt-divisibilidade-mmc-mdc"],
+      "related": ["mt-probabilidade"]
+    },
+
+    {
+      "slug": "mt-angulos-retas-poligonos",
+      "name": "Ângulos, Posições de Retas e Polígonos",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 1,
+      "inepSlice": "características das figuras geométricas planas; ângulos; posições de retas",
+      "description": "Retas paralelas cortadas por transversal, soma dos ângulos internos ($S_i = (n - 2)\\cdot 180^\\circ$), ângulos externos e diagonais de polígonos.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "mt-unidades-medida-escalas",
+      "name": "Grandezas, Unidades de Medida e Escalas",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 1,
+      "inepSlice": "grandezas, unidades de medida e escalas",
+      "description": "Conversão no SI (comprimento, área, volume, massa e capacidade: $1\\text{ m}^3 = 1000\\text{ L}$) e escalas lineares ($E = \\frac{d}{D}$), superficiais ($E^2$) e volumétricas ($E^3$).",
+      "prerequisites": ["mt-razoes-proporcoes-regra-de-tres", "mt-potenciacao-radiciacao-notacao"],
+      "related": ["mt-areas-figuras-planas", "mt-geometria-espacial-poliedros"]
+    },
+    {
+      "slug": "mt-simetrias-projecoes-vistas",
+      "name": "Simetrias e Projeções Ortogonais",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 2,
+      "inepSlice": "características das figuras espaciais; simetrias de figuras planas ou espaciais",
+      "description": "Isometrias no plano (reflexão, translação e rotação), vistas superiores/frontais e projeção ortogonal de objetos e trajetórias 3D sobre um plano.",
+      "prerequisites": ["mt-angulos-retas-poligonos"],
+      "related": ["mt-geometria-espacial-poliedros", "mt-plano-cartesiano-ponto"]
+    },
+    {
+      "slug": "mt-areas-figuras-planas",
+      "name": "Perímetros e Áreas de Figuras Planas",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 1,
+      "inepSlice": "comprimentos, áreas",
+      "description": "Cálculo de perímetros e áreas de triângulos, quadriláteros notáveis (retângulo, quadrado, paralelogramo, trapézio, losango) e polígonos compostos.",
+      "prerequisites": ["mt-angulos-retas-poligonos", "mt-conjuntos-numericos-operacoes"],
+      "related": ["mt-unidades-medida-escalas"]
+    },
+    {
+      "slug": "mt-triangulos-semelhanca-tales",
+      "name": "Semelhança de Triângulos e Teorema de Tales",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 1,
+      "inepSlice": "congruência e semelhança de triângulos; teorema de Tales",
+      "description": "Feixe de paralelas (Teorema de Tales), casos de congruência e semelhança de triângulos, e razão entre comprimentos ($k$) e áreas ($k^2$).",
+      "prerequisites": ["mt-angulos-retas-poligonos", "mt-razoes-proporcoes-regra-de-tres"],
+      "related": ["mt-unidades-medida-escalas"]
+    },
+    {
+      "slug": "mt-triangulo-retangulo-pitagoras",
+      "name": "Teorema de Pitágoras e Relações Métricas",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 1,
+      "inepSlice": "relações métricas nos triângulos",
+      "description": "Teorema de Pitágoras ($a^2 = b^2 + c^2$), altura e projeções no triângulo retângulo, além da Lei dos Cossenos em triângulos quaisquer.",
+      "prerequisites": ["mt-angulos-retas-poligonos", "mt-potenciacao-radiciacao-notacao", "mt-areas-figuras-planas"],
+      "related": ["mt-plano-cartesiano-ponto"]
+    },
+    {
+      "slug": "mt-trigonometria-triangulo-retangulo",
+      "name": "Trigonometria no Triângulo Retângulo",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 2,
+      "inepSlice": "trigonometria do ângulo agudo",
+      "description": "Razões trigonométricas (seno, cosseno e tangente), ângulos notáveis ($30^\\circ, 45^\\circ, 60^\\circ$) e cálculo de alturas e distâncias inacessíveis.",
+      "prerequisites": ["mt-triangulo-retangulo-pitagoras", "mt-triangulos-semelhanca-tales"],
+      "related": ["mt-geometria-analitica-retas"]
+    },
+    {
+      "slug": "mt-circunferencia-circulo",
+      "name": "Circunferência e Círculo",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 2,
+      "inepSlice": "circunferências",
+      "description": "Comprimento da circunferência ($C = 2\\pi R$), arcos, ângulos central e inscrito, área do círculo ($A = \\pi R^2$), setores e coroas circulares.",
+      "prerequisites": ["mt-areas-figuras-planas", "mt-triangulo-retangulo-pitagoras", "mt-razoes-proporcoes-regra-de-tres"],
+      "related": ["mt-geometria-analitica-circunferencia"]
+    },
+    {
+      "slug": "mt-geometria-espacial-poliedros",
+      "name": "Poliedros, Prismas e Pirâmides",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 2,
+      "inepSlice": "características das figuras espaciais; comprimentos, áreas e volumes",
+      "description": "Vértices, faces e arestas (relação de Euler $V - A + F = 2$), planificações, áreas laterais/totais e volumes de paralelepípedos, prismas e pirâmides.",
+      "prerequisites": ["mt-areas-figuras-planas", "mt-triangulo-retangulo-pitagoras", "mt-unidades-medida-escalas"],
+      "related": ["mt-simetrias-projecoes-vistas"]
+    },
+    {
+      "slug": "mt-geometria-espacial-corpos-redondos",
+      "name": "Cilindros, Cones, Esferas e Troncos",
+      "axisSlug": "mt-conhecimentos-geometricos",
+      "level": 2,
+      "inepSlice": "características das figuras espaciais; comprimentos, áreas e volumes",
+      "description": "Planificação, áreas e volumes de cilindros ($\\pi R^2 h$), cones ($\\frac{1}{3}\\pi R^2 h$), esferas ($\\frac{4}{3}\\pi R^3$) e troncos por semelhança.",
+      "prerequisites": ["mt-geometria-espacial-poliedros", "mt-circunferencia-circulo", "mt-triangulos-semelhanca-tales"],
+      "related": ["mt-unidades-medida-escalas"]
+    },
+
+    {
+      "slug": "mt-leitura-tabelas-graficos",
+      "name": "Representação e Análise de Tabelas e Gráficos",
+      "axisSlug": "mt-estatistica-probabilidade",
+      "level": 1,
+      "inepSlice": "representação e análise de dados",
+      "description": "Extração e cruzamento de informações em tabelas, gráficos de linhas, colunas, barras, setores e histogramas.",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes"],
+      "related": ["mt-porcentagem", "mt-conceito-graficos-funcoes"]
+    },
+    {
+      "slug": "mt-medidas-tendencia-central",
+      "name": "Medidas de Tendência Central (Média, Moda e Mediana)",
+      "axisSlug": "mt-estatistica-probabilidade",
+      "level": 1,
+      "inepSlice": "medidas de tendência central (médias, moda e mediana)",
+      "description": "Cálculo e interpretação de média aritmética simples e ponderada, moda e mediana (com atenção à ordenação prévia do rol de dados).",
+      "prerequisites": ["mt-leitura-tabelas-graficos", "mt-razoes-proporcoes-regra-de-tres"],
+      "related": []
+    },
+    {
+      "slug": "mt-medidas-dispersao",
+      "name": "Medidas de Dispersão (Desvios e Variância)",
+      "axisSlug": "mt-estatistica-probabilidade",
+      "level": 2,
+      "inepSlice": "desvios e variância",
+      "description": "Avaliação de regularidade e homogeneidade de conjuntos de dados usando amplitude, desvio médio, variância ($\\sigma^2$) e desvio padrão ($\\sigma$).",
+      "prerequisites": ["mt-medidas-tendencia-central", "mt-potenciacao-radiciacao-notacao"],
+      "related": []
+    },
+    {
+      "slug": "mt-probabilidade",
+      "name": "Probabilidade",
+      "axisSlug": "mt-estatistica-probabilidade",
+      "level": 2,
+      "inepSlice": "noções de probabilidade",
+      "description": "Espaço amostral equiprovável, probabilidade complementar, união de eventos, eventos independentes e probabilidade condicional.",
+      "prerequisites": ["mt-porcentagem", "mt-analise-combinatoria"],
+      "related": ["mt-leitura-tabelas-graficos"]
+    },
+
+    {
+      "slug": "mt-equacoes-inequacoes-1-grau",
+      "name": "Equações e Inequações do 1º Grau",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 1,
+      "inepSlice": "equações e inequações",
+      "description": "Tradução de enunciados em linguagem algébrica e resolução de equações ($ax + b = 0$) e inequações lineares.",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes"],
+      "related": ["mt-razoes-proporcoes-regra-de-tres"]
+    },
+    {
+      "slug": "mt-equacoes-2-grau",
+      "name": "Equações e Inequações do 2º Grau",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 1,
+      "inepSlice": "equações e inequações",
+      "description": "Produtos notáveis, fatoração algébrica, resolução de $ax^2 + bx + c = 0$ (fórmula de Bhaskara, discriminante $\\Delta$ e relações de Girard).",
+      "prerequisites": ["mt-equacoes-inequacoes-1-grau", "mt-potenciacao-radiciacao-notacao"],
+      "related": ["mt-areas-figuras-planas"]
+    },
+    {
+      "slug": "mt-conceito-graficos-funcoes",
+      "name": "Conceito e Interpretação de Gráficos de Funções",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 1,
+      "inepSlice": "gráficos e funções",
+      "description": "Domínio, imagem, raízes, intervalos de crescimento e decrescimento, taxas de variação e identificação visual de máximos e mínimos.",
+      "prerequisites": ["mt-plano-cartesiano-ponto", "mt-equacoes-inequacoes-1-grau"],
+      "related": ["mt-leitura-tabelas-graficos"]
+    },
+    {
+      "slug": "mt-funcao-afim",
+      "name": "Função Afim (1º Grau)",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 2,
+      "inepSlice": "funções algébricas do 1.º grau",
+      "description": "Modelos lineares $f(x) = ax + b$: interpretação do valor fixo ($b$), da taxa de variação ($a = \\frac{\\Delta y}{\\Delta x}$) e comparação entre planos/tarifas.",
+      "prerequisites": ["mt-conceito-graficos-funcoes", "mt-equacoes-inequacoes-1-grau", "mt-razoes-proporcoes-regra-de-tres"],
+      "related": ["mt-sequencias-pa", "mt-geometria-analitica-retas"]
+    },
+    {
+      "slug": "mt-funcao-quadratica",
+      "name": "Função Quadrática (2º Grau)",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 2,
+      "inepSlice": "funções algébricas do 2.º grau",
+      "description": "Estudo da parábola $f(x) = ax^2 + bx + c$, forma fatorada, simetria e otimização de lucro/área pelo vértice ($x_v = -\\frac{b}{2a}$, $y_v = -\\frac{\\Delta}{4a}$).",
+      "prerequisites": ["mt-conceito-graficos-funcoes", "mt-equacoes-2-grau"],
+      "related": ["mt-areas-figuras-planas"]
+    },
+    {
+      "slug": "mt-funcoes-polinomiais-racionais",
+      "name": "Funções Polinomiais e Racionais",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 3,
+      "inepSlice": "funções polinomiais, racionais",
+      "description": "Comportamento gráfico e raízes de polinômios de grau superior, restrições de domínio e hipérboles associadas a grandezas inversamente proporcionais ($f(x) = \\frac{k}{x}$).",
+      "prerequisites": ["mt-funcao-afim", "mt-funcao-quadratica"],
+      "related": ["mt-razoes-proporcoes-regra-de-tres"]
+    },
+    {
+      "slug": "mt-funcao-exponencial",
+      "name": "Equações e Função Exponencial",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 2,
+      "inepSlice": "funções exponenciais",
+      "description": "Equações exponenciais e modelos do tipo $f(t) = N_0 \\cdot b^{kt}$ aplicados a crescimento populacional, juros compostos e meia-vida.",
+      "prerequisites": ["mt-conceito-graficos-funcoes", "mt-potenciacao-radiciacao-notacao"],
+      "related": ["mt-juros-matematica-financeira", "mt-progressao-geometrica"]
+    },
+    {
+      "slug": "mt-logaritmos-funcao-logaritmica",
+      "name": "Logaritmos e Função Logarítmica",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 3,
+      "inepSlice": "funções logarítmicas",
+      "description": "Definição ($\\log_b a = x \\iff b^x = a$), propriedades operatórias (produto, quociente, potência e mudança de base) e escalas logarítmicas (Richter, decibéis, pH).",
+      "prerequisites": ["mt-funcao-exponencial"],
+      "related": []
+    },
+    {
+      "slug": "mt-ciclo-funcoes-trigonometricas",
+      "name": "Ciclo Trigonométrico e Funções Periódicas",
+      "axisSlug": "mt-conhecimentos-algebricos",
+      "level": 3,
+      "inepSlice": "relações no ciclo trigonométrico e funções trigonométricas",
+      "description": "Medidas em radianos, arcos no ciclo trigonométrico e modelagem de fenômenos periódicos com $f(t) = A + B\\operatorname{sen}(ct + d)$ ou $\\cos$: amplitude, valor médio e período ($T = \\frac{2\\pi}{|c|}$).",
+      "prerequisites": ["mt-trigonometria-triangulo-retangulo", "mt-circunferencia-circulo", "mt-conceito-graficos-funcoes"],
+      "related": []
+    },
+
+    {
+      "slug": "mt-plano-cartesiano-ponto",
+      "name": "Plano Cartesiano e Distância entre Pontos",
+      "axisSlug": "mt-conhecimentos-algebricos-geometricos",
+      "level": 1,
+      "inepSlice": "plano cartesiano",
+      "description": "Coordenadas ortogonais $(x, y)$, deslocamentos em malhas quadriculadas, ponto médio e distância euclidiana entre dois pontos.",
+      "prerequisites": ["mt-conjuntos-numericos-operacoes"],
+      "related": ["mt-triangulo-retangulo-pitagoras", "mt-simetrias-projecoes-vistas"]
+    },
+    {
+      "slug": "mt-sistemas-equacoes-lineares",
+      "name": "Sistemas de Equações Lineares",
+      "axisSlug": "mt-conhecimentos-algebricos-geometricos",
+      "level": 2,
+      "inepSlice": "sistemas de equações",
+      "description": "Modelagem e resolução de sistemas lineares $2 \\times 2$ e $3 \\times 3$ (substituição e escalonamento/adição) e interpretação geométrica de interseções.",
+      "prerequisites": ["mt-equacoes-inequacoes-1-grau"],
+      "related": ["mt-geometria-analitica-retas"]
+    },
+    {
+      "slug": "mt-geometria-analitica-retas",
+      "name": "Geometria Analítica: Retas",
+      "axisSlug": "mt-conhecimentos-algebricos-geometricos",
+      "level": 3,
+      "inepSlice": "retas; paralelismo e perpendicularidade",
+      "description": "Equação reduzida ($y = mx + n$) e geral da reta, coeficiente angular ($m = \\tan\\theta$), condições de paralelismo ($m_1 = m_2$) e perpendicularidade ($m_1 \\cdot m_2 = -1$).",
+      "prerequisites": ["mt-plano-cartesiano-ponto", "mt-funcao-afim", "mt-sistemas-equacoes-lineares", "mt-angulos-retas-poligonos"],
+      "related": ["mt-trigonometria-triangulo-retangulo"]
+    },
+    {
+      "slug": "mt-geometria-analitica-circunferencia",
+      "name": "Geometria Analítica: Circunferência",
+      "axisSlug": "mt-conhecimentos-algebricos-geometricos",
+      "level": 3,
+      "inepSlice": "circunferências (no plano cartesiano)",
+      "description": "Equação reduzida $(x - x_0)^2 + (y - y_0)^2 = R^2$ e geral da circunferência, regiões de alcance/cobertura no plano e posições relativas com pontos e retas.",
+      "prerequisites": ["mt-plano-cartesiano-ponto", "mt-triangulo-retangulo-pitagoras", "mt-circunferencia-circulo", "mt-equacoes-2-grau"],
+      "related": ["mt-circunferencia-circulo"]
+    }
+  ]
+}
