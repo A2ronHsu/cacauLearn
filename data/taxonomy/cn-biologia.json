@@ -1,0 +1,412 @@
+{
+  "area": "CN",
+  "discipline": "Biologia",
+  "source": "INEP — Matriz de Referência do ENEM (Anexo: Objetos de Conhecimento associados às Matrizes de Referência — Ciências da Natureza e suas Tecnologias: Biologia)",
+  "rootNode": {
+    "slug": "biologia-geral",
+    "name": "Biologia (Geral)",
+    "level": 1,
+    "description": "Componente curricular de Biologia da área de Ciências da Natureza e suas Tecnologias, abrangendo os 6 eixos oficiais de objetos de conhecimento da Matriz de Referência do ENEM."
+  },
+  "axes": [
+    {
+      "slug": "bio-moleculas-celulas-tecidos",
+      "name": "Moléculas, Células e Tecidos",
+      "level": 1,
+      "inepReference": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo. Divisão celular (mitose e meiose). Aspectos bioquímicos das estruturas celulares. Aspectos gerais do metabolismo celular. Metabolismo energético: fotossíntese e respiração. Codificação da informação genética. Síntese proteica. Diferenciação celular. Principais tecidos animais e vegetais. Origem e evolução das células. Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante.",
+      "description": "Bioquímica básica, organização celular, bioenergética, ciclo celular, histologia e introdução às tecnologias de engenharia genética e células-tronco."
+    },
+    {
+      "slug": "bio-hereditariedade-diversidade",
+      "name": "Hereditariedade e Diversidade da Vida",
+      "level": 2,
+      "inepReference": "Princípios básicos da transmissão hereditária: leis de Mendel, cruzamentos, heredogramas e probabilidade genética. Concepções pré-mendelianas sobre hereditariedade. Genética humana e médica: sistemas sanguíneos (ABO e Rh), antígenos e anticorpos. Neoplasias e fatores ambientais. Mutações gênicas e cromossômicas. Aconselhamento genético e biotecnologia. Fundamentos genéticos da evolução e especiação.",
+      "description": "Genética clássica e molecular, herança de caracteres, genética de populações, imunogenética e biotecnologia aplicada à saúde e à agricultura."
+    },
+    {
+      "slug": "bio-identidade-seres-vivos",
+      "name": "Identidade dos Seres Vivos",
+      "level": 2,
+      "inepReference": "Níveis de organização dos seres vivos. Organização celular e metabólica de vírus, procariontes e eucariontes; organismos unicelulares e pluricelulares; autótrofos e heterótrofos. Sistemática e filogenia: grandes linhas da evolução e cladogramas. Ciclos de vida de plantas, fungos e animais. Padrões anatômicos, fisiológicos comparados e adaptações evolutivas aos ambientes.",
+      "description": "Classificação biológica, filogenia, vírus, microbiologia, botânica funcional e fisiologia comparada dos sistemas orgânicos."
+    },
+    {
+      "slug": "bio-ecologia-ciencias-ambientais",
+      "name": "Ecologia e Ciências Ambientais",
+      "level": 1,
+      "inepReference": "Dinâmica de populações e interações biológicas (relações ecológicas). Fluxo de energia e matéria: cadeias e teias alimentares, níveis tróficos. Ciclos biogeoquímicos (água, carbono, nitrogênio e fósforo). Sucessão ecológica. Impactos ambientais e conservação: poluição, efeito estufa, mudanças climáticas, perda de biodiversidade e recuperação de áreas degradadas. Fontes de energia e sustentabilidade.",
+      "description": "Ecossistemas, ciclos da matéria, fluxo de energia, interações ecológicas, biomas brasileiros, conservação da biodiversidade e impactos antrópicos."
+    },
+    {
+      "slug": "bio-origem-evolucao-vida",
+      "name": "Origem e Evolução da Vida",
+      "level": 2,
+      "inepReference": "A Biologia como ciência: métodos e refutação da abiogênese. Hipóteses sobre a origem da vida na Terra e atmosfera primitiva. Teorias evolutivas: Lamarckismo, Darwinismo e Teoria Sintética da Evolução (Neodarwinismo). Mecanismos de especiação e variabilidade (mutação, recombinação, seleção natural, deriva genética). Seleção artificial e seus impactos.",
+      "description": "História do pensamento evolutivo, hipóteses de origem da vida, mecanismos de especiação e evidências anatômicas, fósseis e moleculares da evolução."
+    },
+    {
+      "slug": "bio-saude-individual-coletiva",
+      "name": "Saúde Individual e Coletiva",
+      "level": 1,
+      "inepReference": "Doenças e agentes etiológicos: viroses, bacterioses, micoses e parasitoses; transmissão, profilaxia e tratamento. Imunização e saneamento: vacinas, soros e saneamento básico. Fisiologia humana, nutrição e hábitos de vida (sedentarismo, drogas). Saúde pública, SUS, indicadores de saúde e segurança.",
+      "description": "Epidemiologia, profilaxia de endemias e epidemias, imunologia aplicada (vacinas vs soros), saneamento básico e fisiologia da saúde pública."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "bio-bioquimica-celular",
+      "name": "Bioquímica Celular: Água, Sais e Macromoléculas",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 1,
+      "inepSlice": "Aspectos bioquímicos das estruturas celulares",
+      "description": "Funções biológicas da água e sais minerais, carboidratos, lipídios, proteínas (enzimas e desnaturação) e ácidos nucleicos.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "bio-estrutura-membrana-transportes",
+      "name": "Membrana Plasmática e Mecanismos de Transporte",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 1,
+      "inepSlice": "Estrutura e fisiologia celular: membrana",
+      "description": "Modelo do mosaico fluido, permeabilidade seletiva, transporte passivo (difusão simples, facilitada e osmose) e transporte ativo (bomba de Na+/K+).",
+      "prerequisites": ["bio-bioquimica-celular"],
+      "related": ["bio-fisiologia-humana-osmorregulacao"]
+    },
+    {
+      "slug": "bio-organelas-citoplasmaticas",
+      "name": "Organelas Citoplasmáticas e Fisiologia Celular",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 1,
+      "inepSlice": "Estrutura e fisiologia celular: citoplasma",
+      "description": "Funções das organelas em eucariontes: retículo endoplasmático, complexo golgiense, lisossomos, peroxissomos, mitocôndrias e cloroplastos.",
+      "prerequisites": ["bio-estrutura-membrana-transportes"],
+      "related": ["bio-origem-celular-endossimbiose"]
+    },
+    {
+      "slug": "bio-metabolismo-energetico-respiracao-fermentacao",
+      "name": "Metabolismo Energético: Respiração Celular e Fermentação",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 2,
+      "inepSlice": "Metabolismo energético: respiração; aspectos gerais do metabolismo celular",
+      "description": "Glicólise, ciclo de Krebs, cadeia respiratória fosforilativa, saldo de ATP e processos fermentativos (láctica e alcoólica).",
+      "prerequisites": ["bio-bioquimica-celular", "bio-organelas-citoplasmaticas"],
+      "related": ["bio-fluxo-energia-cadeias-alimentares"]
+    },
+    {
+      "slug": "bio-metabolismo-energetico-fotossintese-quimiossintese",
+      "name": "Metabolismo Energético: Fotossíntese e Quimiossíntese",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 2,
+      "inepSlice": "Metabolismo energético: fotossíntese; aspectos gerais do metabolismo celular",
+      "description": "Etapa fotoquímica (fase clara), etapa química (ciclo de Calvin-Benson), fatores limitantes e quimiossíntese autotrófica.",
+      "prerequisites": ["bio-bioquimica-celular", "bio-organelas-citoplasmaticas"],
+      "related": ["bio-ciclos-biogeoquimicos-carbono-nitrogenio", "bio-fluxo-energia-cadeias-alimentares"]
+    },
+    {
+      "slug": "bio-nucleo-dna-sintese-proteica",
+      "name": "Núcleo Celular, Código Genético e Síntese Proteica",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 2,
+      "inepSlice": "Codificação da informação genética. Síntese proteica. Estrutura e fisiologia celular: núcleo",
+      "description": "Replicação semiconservativa do DNA, transcrição em RNA mensageiro, tradução ribossômica e o código genético degenerado.",
+      "prerequisites": ["bio-bioquimica-celular", "bio-organelas-citoplasmaticas"],
+      "related": ["bio-mutacoes-genicas-cromossomicas", "bio-biotecnologia-dna-recombinante"]
+    },
+    {
+      "slug": "bio-divisao-celular-mitose-meiose",
+      "name": "Ciclo Celular: Mitose e Meiose",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 2,
+      "inepSlice": "Divisão celular (mitose e meiose). Diferenciação celular",
+      "description": "Fases da interfase (G1, S, G2), mitose para proliferação somática, meiose para formação de gametas e crossing-over (permutação gênica).",
+      "prerequisites": ["bio-nucleo-dna-sintese-proteica"],
+      "related": ["bio-leis-mendel-heredogramas", "bio-neoplasias-cancer"]
+    },
+    {
+      "slug": "bio-tecidos-animais-vegetais",
+      "name": "Histologia: Tecidos Animais e Vegetais",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 2,
+      "inepSlice": "Diferenciação celular. Principais tecidos animais e vegetais",
+      "description": "Tecidos epitelial, conjuntivos (ósseo, sanguíneo, adiposo), muscular e nervoso; meristemas e tecidos condutores vegetais (xilema e floema).",
+      "prerequisites": ["bio-divisao-celular-mitose-meiose"],
+      "related": ["bio-fisiologia-humana-sistemas", "bio-botanica-fisiologia-vegetal"]
+    },
+    {
+      "slug": "bio-biotecnologia-dna-recombinante",
+      "name": "Biotecnologia: DNA Recombinante, Transgênicos e Células-Tronco",
+      "axisSlug": "bio-moleculas-celulas-tecidos",
+      "level": 3,
+      "inepSlice": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+      "description": "Enzimas de restrição, vetores plasmídicos, organismos geneticamente modificados (OGMs), clonagem reprodutiva/terapêutica e terapia com células-tronco.",
+      "prerequisites": ["bio-nucleo-dna-sintese-proteica", "bio-divisao-celular-mitose-meiose"],
+      "related": ["bio-aconselhamento-genetico-testes"]
+    },
+
+    {
+      "slug": "bio-leis-mendel-heredogramas",
+      "name": "Genética Clássica: Leis de Mendel e Heredogramas",
+      "axisSlug": "bio-hereditariedade-diversidade",
+      "level": 2,
+      "inepSlice": "Princípios básicos da transmissão hereditária: leis de Mendel, cruzamentos, heredogramas e probabilidade genética",
+      "description": "Segregação independente de fatores (1ª e 2ª Leis), dominância completa, cruzamentos-teste, heredogramas e probabilidade aplicada à herança.",
+      "prerequisites": ["bio-divisao-celular-mitose-meiose"],
+      "related": []
+    },
+    {
+      "slug": "bio-grupos-sanguineos-imunogenetica",
+      "name": "Grupos Sanguíneos (Sistemas ABO e Rh) e Imunogenética",
+      "axisSlug": "bio-hereditariedade-diversidade",
+      "level": 2,
+      "inepSlice": "Genética humana e médica: sistemas sanguíneos (ABO e Rh), antígenos e anticorpos",
+      "description": "Alelismo múltiplo, codominância no sistema ABO, fator Rh, eritroblastose fetal e compatibilidade em transfusões de sangue.",
+      "prerequisites": ["bio-leis-mendel-heredogramas"],
+      "related": ["bio-imunizacao-vacinas-soros"]
+    },
+    {
+      "slug": "bio-heranca-sexo-linkage",
+      "name": "Herança Ligada ao Sexo e Ligação Gênica (Linkage)",
+      "axisSlug": "bio-hereditariedade-diversidade",
+      "level": 3,
+      "inepSlice": "Princípios básicos da transmissão hereditária; mutações gênicas e cromossômicas",
+      "description": "Herança ligada e restrita aos cromossomos X e Y (daltonismo, hemofilia), ligação gênica completa/incompleta e mapas genéticos com taxa de recombinação.",
+      "prerequisites": ["bio-leis-mendel-heredogramas"],
+      "related": []
+    },
+    {
+      "slug": "bio-mutacoes-genicas-cromossomicas",
+      "name": "Mutações Gênicas e Alterações Cromossômicas",
+      "axisSlug": "bio-hereditariedade-diversidade",
+      "level": 2,
+      "inepSlice": "Mutações gênicas e cromossômicas",
+      "description": "Mutações pontuais (substituição, inserção, deleção), euploidias, aneuploidias (síndromes de Down, Turner, Klinefelter) e agentes mutagênicos.",
+      "prerequisites": ["bio-nucleo-dna-sintese-proteica", "bio-divisao-celular-mitose-meiose"],
+      "related": ["bio-mecanismos-evolucao-neodarwinismo", "bio-neoplasias-cancer"]
+    },
+    {
+      "slug": "bio-neoplasias-cancer",
+      "name": "Neoplasias: Câncer e Fatores Ambientais",
+      "axisSlug": "bio-hereditariedade-diversidade",
+      "level": 2,
+      "inepSlice": "Neoplasias e fatores ambientais",
+      "description": "Perda do controle do ciclo celular, oncogenes, genes supressores de tumor, angiogênese, metástase e fatores de risco ambientais (radiação, tabaco, vírus oncogênicos).",
+      "prerequisites": ["bio-divisao-celular-mitose-meiose", "bio-mutacoes-genicas-cromossomicas"],
+      "related": []
+    },
+    {
+      "slug": "bio-aconselhamento-genetico-testes",
+      "name": "Aconselhamento Genético e Testes de DNA",
+      "axisSlug": "bio-hereditariedade-diversidade",
+      "level": 3,
+      "inepSlice": "Aconselhamento genético e biotecnologia",
+      "description": "Eletroforese de fragmentos de DNA (DNA fingerprinting), testes de paternidade, identificação forense e cálculo de riscos genéticos familiares.",
+      "prerequisites": ["bio-leis-mendel-heredogramas", "bio-biotecnologia-dna-recombinante"],
+      "related": []
+    },
+
+    {
+      "slug": "bio-virus-microbiologia",
+      "name": "Vírus e Procariontes: Estrutura e Metabolismo",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 1,
+      "inepSlice": "Organização celular e metabólica de vírus, procariontes; organismos unicelulares; autótrofos e heterótrofos",
+      "description": "Características de vírus (parasitas intracelulares obrigatórios, capsídeo, genoma RNA/DNA) e estrutura bacteriana (parede de peptideoglicano, plasmídeos, fissão binária).",
+      "prerequisites": ["bio-bioquimica-celular"],
+      "related": ["bio-doencas-infecciosas-profilaxia"]
+    },
+    {
+      "slug": "bio-reinos-seres-vivos-cladogramas",
+      "name": "Sistemática, Filogenia e Cladogramas",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 2,
+      "inepSlice": "Sistemática e filogenia: grandes linhas da evolução e cladogramas; níveis de organização",
+      "description": "Regras de nomenclatura binominal, os domínios e reinos biológicos, interpretação de cladogramas (nós, ancestrais comuns, apomorfias e plesiomorfias).",
+      "prerequisites": ["bio-virus-microbiologia"],
+      "related": ["bio-teorias-evolutivas-darwinismo"]
+    },
+    {
+      "slug": "bio-botanica-diversidade-vegetal",
+      "name": "Botânica: Grupos Vegetais e Ciclos de Vida",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 2,
+      "inepSlice": "Ciclos de vida de plantas; grandes linhas da evolução dos seres vivos",
+      "description": "Evolução e reprodução de briófitas, pteridófitas, gimnospermas e angiospermas: alternância de gerações (esporófito/gametófito) e conquista do ambiente terrestre.",
+      "prerequisites": ["bio-reinos-seres-vivos-cladogramas"],
+      "related": ["bio-tecidos-animais-vegetais"]
+    },
+    {
+      "slug": "bio-botanica-fisiologia-vegetal",
+      "name": "Fisiologia Vegetal: Transporte, Hormônios e Movimentos",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 2,
+      "inepSlice": "Padrões anatômicos, fisiológicos comparados e adaptações evolutivas",
+      "description": "Condução de seiva bruta (teoria de Dixon) e elaborada (fluxo de pressão de Münch), transpiração estomática, fitormônios (auxina, etileno) e tropismos.",
+      "prerequisites": ["bio-botanica-diversidade-vegetal", "bio-tecidos-animais-vegetais"],
+      "related": ["bio-metabolismo-energetico-fotossintese-quimiossintese"]
+    },
+    {
+      "slug": "bio-zoologia-invertebrados-vertebrados",
+      "name": "Zoologia: Diversidade Animal e Filogenia Comparada",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 2,
+      "inepSlice": "Grandes linhas da evolução dos seres vivos; padrões anatômicos comparados",
+      "description": "Evolução dos filos animais (poríferos a cordados): folhetos embrionários, celoma, blastóporo (protostômios/deuterostômios) e anexos embrionários nos vertebrados.",
+      "prerequisites": ["bio-reinos-seres-vivos-cladogramas"],
+      "related": ["bio-tecidos-animais-vegetais"]
+    },
+    {
+      "slug": "bio-fisiologia-humana-digestao-circulacao-respiracao",
+      "name": "Fisiologia Humana: Digestão, Circulação e Respiração",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 2,
+      "inepSlice": "Padrões anatômicos, fisiológicos comparados e adaptações evolutivas",
+      "description": "Digestão enzimática e absorção intestinal, sistema cardiovascular humano (coração, vasos, pressão), hematose pulmonar e transporte de gases no sangue.",
+      "prerequisites": ["bio-tecidos-animais-vegetais"],
+      "related": ["bio-metabolismo-energetico-respiracao-fermentacao"]
+    },
+    {
+      "slug": "bio-fisiologia-humana-osmorregulacao",
+      "name": "Fisiologia Humana: Excreção e Osmorregulação",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 2,
+      "inepSlice": "Padrões anatômicos, fisiológicos comparados e adaptações evolutivas",
+      "description": "Néfron renal, filtração glomerular, reabsorção tubular, tipos de excretas nitrogenadas (amônia, ureia, ácido úrico) e regulação pelo hormônio ADH.",
+      "prerequisites": ["bio-fisiologia-humana-digestao-circulacao-respiracao"],
+      "related": ["bio-estrutura-membrana-transportes"]
+    },
+    {
+      "slug": "bio-fisiologia-humana-sistemas",
+      "name": "Fisiologia Humana: Sistemas Nervoso, Endócrino e Imunológico",
+      "axisSlug": "bio-identidade-seres-vivos",
+      "level": 3,
+      "inepSlice": "Padrões anatômicos, fisiológicos comparados e adaptações evolutivas",
+      "description": "Impulso nervoso e sinapses, retroalimentação endócrina (feedback positivo e negativo: tireoide, pâncreas, gônadas) e resposta imune celular/humoral.",
+      "prerequisites": ["bio-fisiologia-humana-digestao-circulacao-respiracao"],
+      "related": ["bio-imunizacao-vacinas-soros"]
+    },
+
+    {
+      "slug": "bio-niveis-organizacao-ecologica",
+      "name": "Conceitos Ecológicos e Dinâmica de Populações",
+      "axisSlug": "bio-ecologia-ciencias-ambientais",
+      "level": 1,
+      "inepSlice": "Dinâmica de populações e interações biológicas",
+      "description": "Habitat, nicho ecológico, fatores bióticos e abióticos, curvas de crescimento populacional (potencial biótico e capacidade de suporte).",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "bio-fluxo-energia-cadeias-alimentares",
+      "name": "Fluxo de Energia e Cadeias Tróficas",
+      "axisSlug": "bio-ecologia-ciencias-ambientais",
+      "level": 1,
+      "inepSlice": "Fluxo de energia e matéria: cadeias e teias alimentares, níveis tróficos",
+      "description": "Produtores, consumidores e decompositores; teias tróficas, pirâmides ecológicas (número, biomassa e energia) e unidirecionalidade do fluxo de energia.",
+      "prerequisites": ["bio-niveis-organizacao-ecologica"],
+      "related": ["bio-metabolismo-energetico-fotossintese-quimiossintese"]
+    },
+    {
+      "slug": "bio-relacoes-ecologicas",
+      "name": "Relações Ecológicas Interespecíficas e Intraespecíficas",
+      "axisSlug": "bio-ecologia-ciencias-ambientais",
+      "level": 1,
+      "inepSlice": "Dinâmica de populações e interações biológicas (relações ecológicas)",
+      "description": "Relações harmônicas (mutualismo, protocooperação, comensalismo, colônias, sociedades) e desarmônicas (predação, parasitismo, competição, amensalismo).",
+      "prerequisites": ["bio-niveis-organizacao-ecologica"],
+      "related": ["bio-teorias-evolutivas-darwinismo"]
+    },
+    {
+      "slug": "bio-ciclos-biogeoquimicos-carbono-nitrogenio",
+      "name": "Ciclos Biogeoquímicos: Água, Carbono e Nitrogênio",
+      "axisSlug": "bio-ecologia-ciencias-ambientais",
+      "level": 2,
+      "inepSlice": "Ciclos biogeoquímicos (água, carbono, nitrogênio e fósforo)",
+      "description": "Ciclo da água, sequestro e emissão de carbono, e etapas do ciclo do nitrogênio (fixação, nitrificação e desnitrificação por bactérias).",
+      "prerequisites": ["bio-niveis-organizacao-ecologica"],
+      "related": ["bio-metabolismo-energetico-fotossintese-quimiossintese", "bio-impactos-ambientais-antropicos"]
+    },
+    {
+      "slug": "bio-sucessao-ecologica-biomas",
+      "name": "Sucessão Ecológica e Biomas Brasileiros",
+      "axisSlug": "bio-ecologia-ciencias-ambientais",
+      "level": 2,
+      "inepSlice": "Sucessão ecológica; impactos ambientais e conservação",
+      "description": "Sucessão primária e secundária, comunidade clímax, e características adaptativas dos biomas brasileiros (Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal, Pampa).",
+      "prerequisites": ["bio-niveis-organizacao-ecologica"],
+      "related": ["bio-botanica-diversidade-vegetal"]
+    },
+    {
+      "slug": "bio-impactos-ambientais-antropicos",
+      "name": "Impactos Ambientais: Poluição, Efeito Estufa e Eutrofização",
+      "axisSlug": "bio-ecologia-ciencias-ambientais",
+      "level": 2,
+      "inepSlice": "Impactos ambientais e conservação: poluição, efeito estufa, mudanças climáticas, perda de biodiversidade e recuperação de áreas degradadas",
+      "description": "Eutrofização artificial de corpos d'água, magnificação trófica (bioacumulação de metais/pesticidas), aquecimento global, chuva ácida, espécies invasoras e desmatamento.",
+      "prerequisites": ["bio-fluxo-energia-cadeias-alimentares", "bio-ciclos-biogeoquimicos-carbono-nitrogenio"],
+      "related": []
+    },
+
+    {
+      "slug": "bio-origem-celular-endossimbiose",
+      "name": "Origem da Vida e Teoria Endossimbiótica",
+      "axisSlug": "bio-origem-evolucao-vida",
+      "level": 1,
+      "inepSlice": "Origem e evolução das células. A Biologia como ciência: métodos e refutação da abiogênese",
+      "description": "Experimento de Pasteur (biogênese), hipótese heterotrófica/autotrófica da sopa primordial (Oparin-Haldane e Miller-Urey) e teoria da endossimbiose de mitocôndrias e cloroplastos.",
+      "prerequisites": ["bio-bioquimica-celular"],
+      "related": ["bio-organelas-citoplasmaticas"]
+    },
+    {
+      "slug": "bio-teorias-evolutivas-darwinismo",
+      "name": "Teorias Evolutivas: Lamarckismo e Darwinismo",
+      "axisSlug": "bio-origem-evolucao-vida",
+      "level": 1,
+      "inepSlice": "Teorias evolutivas: Lamarckismo, Darwinismo. A Teoria da Evolução de Charles Darwin",
+      "description": "Comparação histórica entre Lamarck (uso e desuso, transmissão dos caracteres adquiridos) e Darwin-Wallace (ancestralidade comum e seleção natural diferencial).",
+      "prerequisites": [],
+      "related": ["bio-reinos-seres-vivos-cladogramas"]
+    },
+    {
+      "slug": "bio-mecanismos-evolucao-neodarwinismo",
+      "name": "Neodarwinismo, Especiação e Seleção Natural",
+      "axisSlug": "bio-origem-evolucao-vida",
+      "level": 2,
+      "inepSlice": "Teoria Sintética da Evolução (Neodarwinismo). Mecanismos de especiação e variabilidade. Seleção artificial e seus impactos",
+      "description": "Fontes de variabilidade (mutação e recombinação), seleção natural direcional/estabilizadora/disruptiva, deriva genética, especiação alopátrica/simpátrica e isolamento reprodutivo.",
+      "prerequisites": ["bio-teorias-evolutivas-darwinismo", "bio-mutacoes-genicas-cromossomicas"],
+      "related": ["bio-leis-mendel-heredogramas"]
+    },
+
+    {
+      "slug": "bio-imunizacao-vacinas-soros",
+      "name": "Imunização: Vacinas, Soros e Anticorpos",
+      "axisSlug": "bio-saude-individual-coletiva",
+      "level": 1,
+      "inepSlice": "Imunização e saneamento: vacinas, soros",
+      "description": "Imunidade ativa (vacinas preventivas com antígenos) versus imunidade passiva (soros terapêuticos com anticorpos pré-formados), memória imunológica e imunidade de rebanho.",
+      "prerequisites": ["bio-bioquimica-celular"],
+      "related": ["bio-grupos-sanguineos-imunogenetica", "bio-fisiologia-humana-sistemas"]
+    },
+    {
+      "slug": "bio-doencas-infecciosas-profilaxia",
+      "name": "Doenças Infecciosas: Viroses, Bacterioses e Parasitoses",
+      "axisSlug": "bio-saude-individual-coletiva",
+      "level": 2,
+      "inepSlice": "Doenças e agentes etiológicos: viroses, bacterioses, micoses e parasitoses; transmissão, profilaxia e tratamento",
+      "description": "Ciclos, sintomas e medidas profiláticas de arboviroses (dengue, zika, chikungunya), DSTs, cólera, tétano, doença de Chagas, malária, esquistossomose e teníase/cisticercose.",
+      "prerequisites": ["bio-virus-microbiologia", "bio-imunizacao-vacinas-soros"],
+      "related": ["bio-saneamento-basico-saude-publica"]
+    },
+    {
+      "slug": "bio-saneamento-basico-saude-publica",
+      "name": "Saneamento Básico, Indicadores de Saúde e SUS",
+      "axisSlug": "bio-saude-individual-coletiva",
+      "level": 1,
+      "inepSlice": "Imunização e saneamento básico. Saúde pública, SUS, indicadores de saúde",
+      "description": "Tratamento de água e esgoto, controle de vetores transmissores, determinantes socioeconômicos da saúde, princípios do Sistema Único de Saúde (SUS) e resistência a antibióticos.",
+      "prerequisites": ["bio-imunizacao-vacinas-soros"],
+      "related": ["bio-impactos-ambientais-antropicos", "bio-doencas-infecciosas-profilaxia"]
+    }
+  ]
+}
