@@ -1,0 +1,143 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CN",
+  "discipline": "Física",
+  "items": [
+    {
+      "originalNumber": 92,
+      "primaryTopicSlug": "fis-ondulatoria-equacao-fundamental",
+      "secondaryTopicSlugs": ["fis-cinematica-mu-muv"],
+      "competencyCode": "C1",
+      "skillCode": "H1",
+      "difficulty": "MEDIUM",
+      "rationale": "Compara a propagação do som no ar versus na água: como a velocidade do som na água é muito maior (v = d/t), o hidrofone submerso detecta o som do desprendimento do bloco de gelo antes do microfone aéreo."
+    },
+    {
+      "originalNumber": 93,
+      "primaryTopicSlug": "fis-optica-geometrica-refracao-lentes-visao",
+      "secondaryTopicSlugs": ["fis-fenomenos-ondulatorios"],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "EASY",
+      "rationale": "Explica o funcionamento da lâmpada de garrafa PET (lâmpada de Moser): a luz solar ao passar pelo teto sofre refração e difusão/espalhamento nas moléculas de água com cloro, iluminando o ambiente interno."
+    },
+    {
+      "originalNumber": 98,
+      "primaryTopicSlug": "fis-circuitos-leis-ohm-associacao",
+      "secondaryTopicSlugs": ["fis-circuitos-potencia-consumo"],
+      "competencyCode": "C2",
+      "skillCode": "H5",
+      "difficulty": "MEDIUM",
+      "rationale": "Modela o fluxo de veículos no trânsito como corrente elétrica em circuitos elétricos paralelos: rotas com maior resistência ao fluxo (congestionamento) recebem menor fração da corrente total."
+    },
+    {
+      "originalNumber": 102,
+      "primaryTopicSlug": "fis-gravitacao-leis-kepler",
+      "secondaryTopicSlugs": ["fis-espectro-eletromagnetico-radiacoes"],
+      "competencyCode": "C2",
+      "skillCode": "H6",
+      "difficulty": "HARD",
+      "rationale": "Aplica o conceito de velocidade de escape gravitacional em um buraco negro (raio de Schwarzschild R_s = 2GM/c^2), onde a atração gravitacional é tão intensa que nem mesmo a luz (velocidade c) consegue escapar."
+    },
+    {
+      "originalNumber": 105,
+      "primaryTopicSlug": "fis-circuitos-leis-ohm-associacao",
+      "secondaryTopicSlugs": ["fis-circuitos-potencia-consumo"],
+      "competencyCode": "C2",
+      "skillCode": "H5",
+      "difficulty": "HARD",
+      "rationale": "Analisa o que ocorre quando uma das 3 pilhas em série é invertida: a força eletromotriz total líquida cai para (E + E - E = E), enquanto as resistências internas continuam se somando (3r), reduzindo a corrente e o brilho da lâmpada."
+    },
+    {
+      "originalNumber": 108,
+      "primaryTopicSlug": "fis-circuitos-potencia-consumo",
+      "secondaryTopicSlugs": ["fis-circuitos-leis-ohm-associacao", "fis-calorimetria-mudancas-de-fase"],
+      "competencyCode": "C2",
+      "skillCode": "H5",
+      "difficulty": "EASY",
+      "rationale": "Relaciona a potência elétrica de aquecimento do chuveiro P = U^2/R à vazão e ao calor específico da água: para a posição 'superquente' (maior potência), o resistor deve ter menor comprimento (menor R)."
+    },
+    {
+      "originalNumber": 111,
+      "primaryTopicSlug": "fis-estatica-equilibrio-torque",
+      "secondaryTopicSlugs": ["fis-leis-de-newton-dinamica"],
+      "competencyCode": "C5",
+      "skillCode": "H17",
+      "difficulty": "MEDIUM",
+      "rationale": "Determina a tração máxima suportada pelas cordas paralelas de um balanço: quando a criança senta deslocada para uma extremidade, o torque em relação a um apoio aumenta a tração na corda mais próxima."
+    },
+    {
+      "originalNumber": 114,
+      "primaryTopicSlug": "fis-propagacao-calor-isolamento",
+      "secondaryTopicSlugs": ["fis-calorimetria-mudancas-de-fase"],
+      "competencyCode": "C5",
+      "skillCode": "H19",
+      "difficulty": "MEDIUM",
+      "rationale": "Analisa o fenômeno das ilhas de calor urbanas a partir do albedo (refletividade solar) e do calor específico dos materiais de pavimentação (concreto e asfalto retêm mais calor que áreas verdes)."
+    },
+    {
+      "originalNumber": 117,
+      "primaryTopicSlug": "fis-gravitacao-leis-kepler",
+      "secondaryTopicSlugs": ["fis-cinematica-mu-muv"],
+      "competencyCode": "C2",
+      "skillCode": "H6",
+      "difficulty": "EASY",
+      "rationale": "Explica a variação da duração do dia e da noite ao longo do ano decorrente da inclinação de 23,5° do eixo de rotação da Terra combinada com o movimento de translação orbital em torno do Sol."
+    },
+    {
+      "originalNumber": 121,
+      "primaryTopicSlug": "fis-impulso-quantidade-movimento-colisoes",
+      "secondaryTopicSlugs": ["fis-conservacao-energia-dissipacao"],
+      "competencyCode": "C6",
+      "skillCode": "H20",
+      "difficulty": "EASY",
+      "rationale": "Aplica o teorema do impulso (I = F_media * Delta t = Delta Q): barreiras deformáveis de pneus aumentam o tempo de colisão (Delta t), reduzindo significativamente a força média de impacto sobre o piloto."
+    },
+    {
+      "originalNumber": 123,
+      "primaryTopicSlug": "fis-forcas-atrito-resistencia",
+      "secondaryTopicSlugs": ["fis-conservacao-energia-dissipacao"],
+      "competencyCode": "C5",
+      "skillCode": "H17",
+      "difficulty": "MEDIUM",
+      "rationale": "Investiga o atrito estático e cinético na interface pneu-asfalto em pistas molhadas/secas, relacionando o coeficiente de atrito ao controle direcional e à distância de frenagem de veículos."
+    },
+    {
+      "originalNumber": 125,
+      "primaryTopicSlug": "fis-conservacao-energia-dissipacao",
+      "secondaryTopicSlugs": ["fis-cinematica-mu-muv"],
+      "competencyCode": "C6",
+      "skillCode": "H21",
+      "difficulty": "EASY",
+      "rationale": "Calcula a altura máxima atingida por um jato d'água vertical usando a conservação da energia mecânica (E_c = E_p -> v^2/2 = gh) ou a equação de Torricelli para lançamento vertical."
+    },
+    {
+      "originalNumber": 128,
+      "primaryTopicSlug": "fis-circuitos-leis-ohm-associacao",
+      "secondaryTopicSlugs": ["fis-grandezas-unidades-vetores"],
+      "competencyCode": "C2",
+      "skillCode": "H5",
+      "difficulty": "MEDIUM",
+      "rationale": "Relaciona faixas de corrente elétrica (mA) aos efeitos fisiológicos (fibrilação ventricular, parada respiratória, contração muscular) e usa a 1ª Lei de Ohm (i = U/R) para calcular o choque elétrico."
+    },
+    {
+      "originalNumber": 131,
+      "primaryTopicSlug": "fis-magnetismo-forca-magnetica",
+      "secondaryTopicSlugs": ["fis-circuitos-leis-ohm-associacao"],
+      "competencyCode": "C6",
+      "skillCode": "H21",
+      "difficulty": "MEDIUM",
+      "rationale": "Reproduz o experimento histórico de Oersted: uma corrente elétrica contínua fluindo por um condutor retilíneo gera linhas circulares de campo magnético ao seu redor, defletindo uma agulha imantada (bússola)."
+    },
+    {
+      "originalNumber": 134,
+      "primaryTopicSlug": "fis-espectro-eletromagnetico-radiacoes",
+      "secondaryTopicSlugs": ["fis-conservacao-energia-dissipacao"],
+      "competencyCode": "C6",
+      "skillCode": "H21",
+      "difficulty": "MEDIUM",
+      "rationale": "Avalia o aproveitamento energético no Parque Solar Lapa através da conversão fotovoltaica de radiação solar (fótons incidentes por metro quadrado) em energia elétrica com respectivo rendimento útil."
+    }
+  ]
+}

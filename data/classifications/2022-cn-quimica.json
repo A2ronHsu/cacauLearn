@@ -1,0 +1,125 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CN",
+  "discipline": "Química",
+  "items": [
+    {
+      "originalNumber": 94,
+      "primaryTopicSlug": "qui-compostos-carbono-hidrocarbonetos",
+      "secondaryTopicSlugs": ["qui-compostos-carbono-funcoes-oxigenadas-nitrogenadas"],
+      "competencyCode": "C7",
+      "skillCode": "H24",
+      "difficulty": "EASY",
+      "rationale": "Resgata a origem histórica do termo 'aromático' na química orgânica e associa a aromaticidade moderna à estabilidade do anel benzênico (ressonância de elétrons pi deslocalizados)."
+    },
+    {
+      "originalNumber": 96,
+      "primaryTopicSlug": "qui-separacao-misturas-tratamento-agua",
+      "secondaryTopicSlugs": ["qui-funcoes-inorganicas-reacoes"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "EASY",
+      "rationale": "Analisa as etapas físico-químicas de uma Estação de Tratamento de Água (ETA): a coagulação/floculação por adição de sulfato de alumínio e cal para aglomeração de sólidos suspensos, seguida de decantação e filtração."
+    },
+    {
+      "originalNumber": 103,
+      "primaryTopicSlug": "qui-quimica-ambiental-poluicao-chuva-acida",
+      "secondaryTopicSlugs": ["qui-eletroquimica-pilhas-potenciais"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "MEDIUM",
+      "rationale": "Discute o ozônio (O3) como agente sanitizante e desinfetante industrial em função de seu elevado potencial padrão de oxidação (oxirredução), eliminando patógenos e degradando poluentes orgânicos."
+    },
+    {
+      "originalNumber": 109,
+      "primaryTopicSlug": "qui-funcoes-inorganicas-reacoes",
+      "secondaryTopicSlugs": ["qui-balanceamento-estequiometria"],
+      "competencyCode": "C7",
+      "skillCode": "H24",
+      "difficulty": "EASY",
+      "rationale": "Examina a reação de efervescência de carbonato de cálcio (mármore CaCO3) com ácido clorídrico (HCl), produzindo cloreto de cálcio aquoso, água e liberação de gás carbônico (CO2)."
+    },
+    {
+      "originalNumber": 112,
+      "primaryTopicSlug": "qui-eletroquimica-pilhas-potenciais",
+      "secondaryTopicSlugs": ["qui-ligacoes-quimicas-forcas-intermoleculares"],
+      "competencyCode": "C7",
+      "skillCode": "H26",
+      "difficulty": "MEDIUM",
+      "rationale": "Aborda o uso de revestimentos poliméricos nanocompósitos sobre o aço para atuar como barreira física e passivadora contra a oxidação espontânea (corrosão do ferro em presença de O2 e umidade)."
+    },
+    {
+      "originalNumber": 115,
+      "primaryTopicSlug": "qui-modelos-atomicos-tabela-periodica",
+      "secondaryTopicSlugs": ["qui-quimica-ambiental-poluicao-chuva-acida"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "MEDIUM",
+      "rationale": "Explora o uso de pastilhas de iodeto de potássio (iodo-127 estável) para saturar a glândula tireoide e impedir a absorção biológica do radioisótopo iodo-131 liberado em acidentes nucleares."
+    },
+    {
+      "originalNumber": 118,
+      "primaryTopicSlug": "qui-cinetica-quimica-velocidade-catalise",
+      "secondaryTopicSlugs": ["qui-reacoes-organicas-polimeros"],
+      "competencyCode": "C7",
+      "skillCode": "H24",
+      "difficulty": "MEDIUM",
+      "rationale": "Investiga a hidrólise ácida da biomassa celulósica para etanol de 2ª geração: o íon H+ atua como catalisador inorgânico, aumentando a velocidade de hidrólise das ligações glicosídicas sem ser consumido."
+    },
+    {
+      "originalNumber": 119,
+      "primaryTopicSlug": "qui-equilibrio-ionico-ph-poh",
+      "secondaryTopicSlugs": ["qui-funcoes-inorganicas-reacoes", "qui-solucoes-concentracao-diluicao"],
+      "competencyCode": "C7",
+      "skillCode": "H24",
+      "difficulty": "MEDIUM",
+      "rationale": "Avalia a acidez titulável de vinhos através da neutralização do ácido tartárico (ácido diprótico) com base forte (NaOH), relacionando o consumo molar do titulante à concentração ácida e ao pH."
+    },
+    {
+      "originalNumber": 122,
+      "primaryTopicSlug": "qui-equilibrio-ionico-ph-poh",
+      "secondaryTopicSlugs": ["qui-compostos-carbono-funcoes-oxigenadas-nitrogenadas"],
+      "competencyCode": "C7",
+      "skillCode": "H24",
+      "difficulty": "HARD",
+      "rationale": "Analisa o equilíbrio de ionização da penicilamina (com grupos amino -NH2 e carboxila -COOH) no pH fisiológico da urina (pH ~ 6), determinando a forma iônica predominante (espécie zwitteriônica com carboxilato desprotonado)."
+    },
+    {
+      "originalNumber": 126,
+      "primaryTopicSlug": "qui-estequiometria-reagente-limitante-pureza-rendimento",
+      "secondaryTopicSlugs": ["qui-solucoes-concentracao-diluicao"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "MEDIUM",
+      "rationale": "Calcula a perda proporcional de sacarose no caldo de cana por ação de microrganismos ao longo de 10 horas e identifica a amostra que manterá a maior concentração remanescente para maximizar a fermentação alcoólica."
+    },
+    {
+      "originalNumber": 129,
+      "primaryTopicSlug": "qui-modelos-atomicos-tabela-periodica",
+      "secondaryTopicSlugs": ["qui-quimica-ambiental-poluicao-chuva-acida"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "MEDIUM",
+      "rationale": "Examina o processo de enriquecimento isotópico do urânio, no qual a concentração do isótopo físsil U-235 é aumentada em relação ao U-238 por centrifugação a gás (diferença de massas molares de UF6)."
+    },
+    {
+      "originalNumber": 132,
+      "primaryTopicSlug": "qui-eletroquimica-pilhas-potenciais",
+      "secondaryTopicSlugs": ["qui-quimica-ambiental-poluicao-chuva-acida"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "HARD",
+      "rationale": "Analisa a biorremediação in situ de solos contaminados por tricloroeteno (TCE) através de oxirredução com íon persulfato ativado (SO4*-), oxidando o solvente clorado a produtos inofensivos."
+    },
+    {
+      "originalNumber": 135,
+      "primaryTopicSlug": "qui-separacao-misturas-tratamento-agua",
+      "secondaryTopicSlugs": ["qui-funcoes-inorganicas-reacoes"],
+      "competencyCode": "C7",
+      "skillCode": "H25",
+      "difficulty": "EASY",
+      "rationale": "Avalia as regras de segregação e armazenamento seguro de reagentes químicos em laboratório para evitar acidentes por reatividade mútua (incompatibilidade entre ácidos fortes, bases fortes e oxidantes)."
+    }
+  ]
+}
