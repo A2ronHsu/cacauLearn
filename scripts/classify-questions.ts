@@ -27,6 +27,7 @@ import { PrismaGraphRepository } from "../src/repositories/prisma/prisma-graph.r
 
 const TAXONOMY_BY_AREA_DISCIPLINE: Record<string, string> = {
   "MT:Matemática": "data/taxonomy/mt-matematica.json",
+  "CN:Biologia": "data/taxonomy/cn-biologia.json",
 };
 
 function resolveClassificationFiles(explicitPath?: string): string[] {

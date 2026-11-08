@@ -1,0 +1,161 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CN",
+  "discipline": "Biologia",
+  "items": [
+    {
+      "originalNumber": 91,
+      "primaryTopicSlug": "bio-imunizacao-vacinas-soros",
+      "secondaryTopicSlugs": ["bio-neoplasias-cancer", "bio-biotecnologia-dna-recombinante"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "Aborda a criação de vacina preventiva/terapêutica utilizando T. cruzi geneticamente modificado expressando antígenos tumorais para apresentação antigênica específica ao sistema imune."
+    },
+    {
+      "originalNumber": 95,
+      "primaryTopicSlug": "bio-relacoes-ecologicas",
+      "secondaryTopicSlugs": ["bio-doencas-infecciosas-profilaxia", "bio-virus-microbiologia"],
+      "competencyCode": "C3",
+      "skillCode": "H10",
+      "difficulty": "EASY",
+      "rationale": "Analisa o controle biológico de arboviroses pelo Método Wolbachia, no qual a bactéria intracelular compete com o vírus da dengue no organismo do mosquito vetor Aedes aegypti."
+    },
+    {
+      "originalNumber": 97,
+      "primaryTopicSlug": "bio-metabolismo-energetico-respiracao-fermentacao",
+      "secondaryTopicSlugs": ["bio-organelas-citoplasmaticas"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "Explora a ação desacopladora da termogenina mitocondrial, que dissipa o gradiente de prótons sem sintetizar ATP, interferindo diretamente na fosforilação oxidativa para geração de calor."
+    },
+    {
+      "originalNumber": 99,
+      "primaryTopicSlug": "bio-ciclos-biogeoquimicos-carbono-nitrogenio",
+      "secondaryTopicSlugs": ["bio-impactos-ambientais-antropicos"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "MEDIUM",
+      "rationale": "Avalia o impacto da acidificação do solo (chuva ácida) no ciclo biogeoquímico do nitrogênio, favorecendo a protonação da amônia a íon amônio (NH4+)."
+    },
+    {
+      "originalNumber": 100,
+      "primaryTopicSlug": "bio-fisiologia-humana-sistemas",
+      "secondaryTopicSlugs": ["bio-estrutura-membrana-transportes"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "EASY",
+      "rationale": "Examina a fisiologia sensorial da retina humana e comparada, associando a sensibilidade à intensidade luminosa dos bastonetes à capacidade de enxergar em ambientes com pouca luz."
+    },
+    {
+      "originalNumber": 101,
+      "primaryTopicSlug": "bio-fisiologia-humana-digestao-circulacao-respiracao",
+      "secondaryTopicSlugs": ["bio-tecidos-animais-vegetais"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "Relaciona uma proteína anticoagulante isolada do veneno ofídico à prevenção da cascata de coagulação e formação de trombos no sistema circulatório."
+    },
+    {
+      "originalNumber": 104,
+      "primaryTopicSlug": "bio-heranca-sexo-linkage",
+      "secondaryTopicSlugs": ["bio-mutacoes-genicas-cromossomicas"],
+      "competencyCode": "C4",
+      "skillCode": "H15",
+      "difficulty": "HARD",
+      "rationale": "Explica o mosaicismo genético em fêmeas mamíferas gerado pela compensação de dose (inativação do cromossomo X / corpúsculo de Barr), resultando em expressividade variável em heterozigotas."
+    },
+    {
+      "originalNumber": 106,
+      "primaryTopicSlug": "bio-bioquimica-celular",
+      "secondaryTopicSlugs": ["bio-organelas-citoplasmaticas"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "EASY",
+      "rationale": "Demonstra o efeito da temperatura sobre a atividade catalítica de enzimas (catalase nos peroxissomos), em que temperaturas elevadas causam desnaturação e perda da estrutura terciária."
+    },
+    {
+      "originalNumber": 107,
+      "primaryTopicSlug": "bio-virus-microbiologia",
+      "secondaryTopicSlugs": ["bio-nucleo-dna-sintese-proteica", "bio-saneamento-basico-saude-publica"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "Avalia o mecanismo de ação de agentes antibacterianos sobre estruturas exclusivas de procariotos, destacando a inibição da síntese da parede celular bacteriana de peptideoglicano."
+    },
+    {
+      "originalNumber": 110,
+      "primaryTopicSlug": "bio-impactos-ambientais-antropicos",
+      "secondaryTopicSlugs": ["bio-fisiologia-humana-sistemas"],
+      "competencyCode": "C3",
+      "skillCode": "H12",
+      "difficulty": "MEDIUM",
+      "rationale": "Aborda desreguladores endócrinos no ecossistema (herbicida atrazina), que induzem a enzima aromatase a converter andrógenos (testosterona) em estrógenos, desmasculinizando anuros."
+    },
+    {
+      "originalNumber": 113,
+      "primaryTopicSlug": "bio-estrutura-membrana-transportes",
+      "secondaryTopicSlugs": ["bio-organelas-citoplasmaticas", "bio-botanica-fisiologia-vegetal"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "EASY",
+      "rationale": "Analisa o fenômeno de osmose em célula vegetal quando colocada em solução hipotônica: influxo de água para o vacúolo central (turgência celular) com diluição da antocianina."
+    },
+    {
+      "originalNumber": 116,
+      "primaryTopicSlug": "bio-teorias-evolutivas-darwinismo",
+      "secondaryTopicSlugs": ["bio-mecanismos-evolucao-neodarwinismo", "bio-zoologia-invertebrados-vertebrados"],
+      "competencyCode": "C4",
+      "skillCode": "H15",
+      "difficulty": "EASY",
+      "rationale": "Interpreta diferentes estratégias reprodutivas em anfíbios (muitos ovos sem cuidado parental vs. poucos ovos com cuidado parental) como adaptações evolutivas distintas selecionadas para o sucesso reprodutivo."
+    },
+    {
+      "originalNumber": 120,
+      "primaryTopicSlug": "bio-fisiologia-humana-digestao-circulacao-respiracao",
+      "secondaryTopicSlugs": ["bio-fisiologia-humana-osmorregulacao"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "EASY",
+      "rationale": "Investiga o efeito fisiológico do hormônio eritropoietina (EPO) na eritropoiese, aumentando a contagem de hemácias e elevando a taxa de transporte de oxigênio no sangue."
+    },
+    {
+      "originalNumber": 124,
+      "primaryTopicSlug": "bio-impactos-ambientais-antropicos",
+      "secondaryTopicSlugs": ["bio-relacoes-ecologicas", "bio-niveis-organizacao-ecologica"],
+      "competencyCode": "C3",
+      "skillCode": "H10",
+      "difficulty": "EASY",
+      "rationale": "Discute a perda de biodiversidade causada por espécies exóticas invasoras (jaqueira), que proliferam, sombreiam e ocupam o espaço da vegetação nativa, competindo por recursos."
+    },
+    {
+      "originalNumber": 127,
+      "primaryTopicSlug": "bio-biotecnologia-dna-recombinante",
+      "secondaryTopicSlugs": ["bio-virus-microbiologia", "bio-nucleo-dna-sintese-proteica"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "Detalha a técnica de RT-PCR para diagnóstico de viroses de RNA (SARS-CoV-2), exigindo a transcrição reversa prévia do RNA viral em DNA complementar (cDNA) para amplificação."
+    },
+    {
+      "originalNumber": 130,
+      "primaryTopicSlug": "bio-biotecnologia-dna-recombinante",
+      "secondaryTopicSlugs": ["bio-nucleo-dna-sintese-proteica", "bio-mutacoes-genicas-cromossomicas"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "Explica o mecanismo da terapia gênica contra distrofia retiniana hereditária via vetor viral, cujo sucesso terapêutico reside na expressão do gene inserido com síntese da enzima funcional."
+    },
+    {
+      "originalNumber": 133,
+      "primaryTopicSlug": "bio-doencas-infecciosas-profilaxia",
+      "secondaryTopicSlugs": ["bio-saneamento-basico-saude-publica"],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "EASY",
+      "rationale": "Identifica a medida profilática comum entre filariose (vetor mosquito Culex) e leishmaniose (vetor mosquito-palha Lutzomyia): o controle das populações de insetos vetores."
+    }
+  ]
+}
