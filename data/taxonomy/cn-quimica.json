@@ -1,0 +1,281 @@
+{
+  "area": "CN",
+  "discipline": "Química",
+  "source": "INEP — Matriz de Referência do ENEM (Anexo: Objetos de Conhecimento associados às Matrizes de Referência — Ciências da Natureza e suas Tecnologias: Química)",
+  "rootNode": {
+    "slug": "quimica-geral",
+    "name": "Química (Geral)",
+    "level": 1,
+    "description": "Componente curricular de Química da área de Ciências da Natureza e suas Tecnologias, abrangendo os 7 eixos oficiais de objetos de conhecimento da Matriz de Referência do ENEM."
+  },
+  "axes": [
+    {
+      "slug": "qui-transformacoes-quimicas-materiais",
+      "name": "Materiais, suas Propriedades e Usos",
+      "level": 1,
+      "inepReference": "Propriedades dos materiais: densidade, pontos de fusão e ebulição, condutividade e solubilidade. Estados físicos da matéria e mudanças de estado. Substâncias puras e misturas (homogêneas e heterogêneas). Métodos de separação de misturas. Modelos atômicos clássicos (Dalton, Thomson, Rutherford, Bohr). Tabela Periódica: famílias, períodos e propriedades periódicas (raio atômico, eletronegatividade, energia de ionização). Ligações químicas: iônica, covalente e metálica. Geometria molecular, polaridade e forças intermoleculares.",
+      "description": "Estrutura atômica, propriedades periódicas, tipos de ligações químicas, forças intermoleculares, polaridade e métodos de separação de misturas no cotidiano e indústria."
+    },
+    {
+      "slug": "qui-representacao-calculos-estequiometricos",
+      "name": "Representação das Transformações Químicas e Estequiometria",
+      "axisSlug": "qui-representacao-calculos-estequiometricos",
+      "level": 2,
+      "inepReference": "Fórmulas químicas, equações químicas e balanceamento. Leis ponderais de Lavoisier e Proust. O conceito de mol, massa molar e número de Avogadro. Relações estequiométricas quantitativas em massa, volume, mols e moléculas. Cálculos estequiométricos com reagente limitante e em excesso, pureza de reagentes e rendimento de reações químicas.",
+      "description": "Balanceamento de reações, leis ponderais, estequiometria simples e complexa com cálculos de pureza, rendimento e reagentes em excesso."
+    },
+    {
+      "slug": "qui-solucoes-propriedades-coligativas",
+      "name": "Água, Soluções Aquosas e Propriedades Coligativas",
+      "level": 2,
+      "inepReference": "A molécula de água: geometria, pontes de hidrogênio e propriedades anômalas. Soluções aquosas: soluto e solvente, curvas de solubilidade, soluções saturadas, insaturadas e supersaturadas. Expressões de concentração: concentração comum (g/L), molaridade (mol/L), porcentagem em massa/volume e partes por milhão (ppm). Diluição e mistura de soluções. Propriedades coligativas: tonoscopia, ebulioscopia, crioscopia e osmose/pressão osmótica.",
+      "description": "Físico-química de soluções aquosas, cálculos de concentração e diluição, curvas de solubilidade e efeitos coligativos aplicados a processos biológicos e industriais."
+    },
+    {
+      "slug": "qui-funcoes-inorganicas-meio-ambiente",
+      "name": "Funções Inorgânicas e Química Ambiental",
+      "level": 1,
+      "inepReference": "Teorias ácido-base de Arrhenius e Brønsted-Lowry. Funções inorgânicas: ácidos, bases, sais e óxidos (nomenclatura, classificação e reações de neutralização total e parcial). Óxidos básicos, ácidos, anfóteros e neutros. Química ambiental: chuva ácida, efeito estufa, poluição atmosférica por óxidos de enxofre e nitrogênio, camada de ozônio e tratamento de água e efluentes.",
+      "description": "Ácidos, bases, sais e óxidos, reações de neutralização, e seus desdobramentos ecológicos (chuva ácida, poluição atmosférica e tratamento de esgoto)."
+    },
+    {
+      "slug": "qui-termoquimica-cinetica-quimica",
+      "name": "Transformações Químicas, Energia e Dinâmica",
+      "level": 2,
+      "inepReference": "Termoquímica: reações endotérmicas e exotérmicas, entalpia (H) e variação de entalpia (ΔH), calor de combustão e de formação, energia de ligação e Lei de Hess. Cinética química: teoria das colisões, velocidade média e instantânea de reação, energia de ativação e complexo ativado. Fatores que afetam a velocidade: temperatura, concentração, pressão, superfície de contato e catalisadores.",
+      "description": "Termoquímica (entalpias, combustão e Lei de Hess) e cinética química (fatores que alteram a velocidade reacional, catalisadores e energia de ativação)."
+    },
+    {
+      "slug": "qui-equilibrio-quimico-eletroquimica",
+      "name": "Equilíbrio Químico e Eletroquímica",
+      "level": 3,
+      "inepReference": "Sistemas reversíveis em equilíbrio químico. Expressões e constantes de equilíbrio (Kc e Kp). Princípio de Le Chatelier (deslocamento de equilíbrio por concentração, pressão e temperatura). Equilíbrio iônico da água, produto iônico (Kw), escalas de pH e pOH, hidrólise salina e soluções-tampão. Eletroquímica: reações de oxirredução e potenciais padrão de redução; funcionamento de pilhas galvânicas, corrosão metálica e eletrólise ígnea e aquosa.",
+      "description": "Deslocamento de equilíbrio (Le Chatelier), pH/pOH, reações redox espontâneas em pilhas, proteção contra corrosão e processos não espontâneos de eletrólise."
+    },
+    {
+      "slug": "qui-compostos-de-carbono",
+      "name": "Compostos de Carbono e Química Orgânica",
+      "level": 2,
+      "inepReference": "Características do átomo de carbono: tetravalência, hibridização (sp, sp2, sp3) e encadeamento. Classificação de cadeias carbônicas. Funções orgânicas oxigenadas e nitrogenadas: hidrocarbonetos, álcoois, fenóis, éteres, aldeídos, cetonas, ácidos carboxílicos, ésteres, aminas e amidas. Propriedades físicas (polaridade, solubilidade e pontos de ebulição). Isomeria plana e espacial (geométrica cis/trans e óptica). Reações orgânicas: combustão, esterificação, saponificação, adição, substituição e oxidação. Polímeros sintéticos e biopolímeros.",
+      "description": "Química orgânica: nomenclatura e funções orgânicas, forças intermoleculares em compostos orgânicos, isomeria, reações orgânicas e macromoléculas poliméricas."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "qui-modelos-atomicos-tabela-periodica",
+      "name": "Estrutura Atômica e Tabela Periódica",
+      "axisSlug": "qui-transformacoes-quimicas-materiais",
+      "level": 1,
+      "inepSlice": "Modelos atômicos clássicos (Dalton, Thomson, Rutherford, Bohr). Tabela Periódica: famílias, períodos e propriedades periódicas",
+      "description": "Evolução dos modelos atômicos, número atômico, massa e distribuição eletrônica; propriedades periódicas (raio atômico, eletronegatividade e energia de ionização).",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "qui-ligacoes-quimicas-forcas-intermoleculares",
+      "name": "Ligações Químicas, Geometria Molecular e Forças Intermoleculares",
+      "axisSlug": "qui-transformacoes-quimicas-materiais",
+      "level": 1,
+      "inepSlice": "Ligações químicas: iônica, covalente e metálica. Geometria molecular, polaridade e forças intermoleculares",
+      "description": "Ligações iônica, covalente e metálica; geometria molecular (VSEPR), polaridade das ligações e moléculas, e forças intermoleculares (London, dipolo-dipolo, pontes de hidrogênio).",
+      "prerequisites": ["qui-modelos-atomicos-tabela-periodica"],
+      "related": ["qui-solucoes-concentracao-diluicao"]
+    },
+    {
+      "slug": "qui-separacao-misturas-tratamento-agua",
+      "name": "Substâncias, Misturas e Métodos de Separação",
+      "axisSlug": "qui-transformacoes-quimicas-materiais",
+      "level": 1,
+      "inepSlice": "Substâncias puras e misturas. Métodos de separação de misturas",
+      "description": "Sistemas homogêneos e heterogêneos; métodos de separação (filtração, decantação, centrifugação, destilação simples e fracionada, flotação e cromatografia) e etapas do tratamento de água.",
+      "prerequisites": ["qui-ligacoes-quimicas-forcas-intermoleculares"],
+      "related": ["qui-solucoes-concentracao-diluicao"]
+    },
+
+    {
+      "slug": "qui-mol-massa-molar-leis-ponderais",
+      "name": "Massa Molar, o Conceito de Mol e Leis Ponderais",
+      "axisSlug": "qui-representacao-calculos-estequiometricos",
+      "level": 1,
+      "inepSlice": "Leis ponderais de Lavoisier e Proust. O conceito de mol, massa molar e número de Avogadro",
+      "description": "Conservação das massas (Lavoisier) e proporções constantes (Proust); constante de Avogadro ($6{,}02 \\times 10^{23}$ entidades/mol), massa molar ($M$ em g/mol) e volume molar dos gases nas CNTP ($22{,}4$ L).",
+      "prerequisites": ["qui-modelos-atomicos-tabela-periodica"],
+      "related": []
+    },
+    {
+      "slug": "qui-balanceamento-estequiometria",
+      "name": "Cálculos Estequiométricos e Reações Químicas",
+      "axisSlug": "qui-representacao-calculos-estequiometricos",
+      "level": 2,
+      "inepSlice": "Fórmulas químicas, equações químicas e balanceamento. Relações estequiométricas quantitativas em massa, volume, mols e moléculas",
+      "description": "Balanceamento por tentativas e método redox; relações estequiométricas diretas entre reagentes e produtos em massa, mol, número de moléculas e volume de gases.",
+      "prerequisites": ["qui-mol-massa-molar-leis-ponderais"],
+      "related": ["qui-funcoes-inorganicas-reacoes"]
+    },
+    {
+      "slug": "qui-estequiometria-reagente-limitante-pureza-rendimento",
+      "name": "Estequiometria com Reagente Limitante, Pureza e Rendimento",
+      "axisSlug": "qui-representacao-calculos-estequiometricos",
+      "level": 2,
+      "inepSlice": "Cálculos estequiométricos com reagente limitante e em excesso, pureza de reagentes e rendimento de reações",
+      "description": "Identificação de reagente limitante e excesso, desconto de impurezas em matérias-primas comerciais e ajuste de rendimento reacional menor que 100%.",
+      "prerequisites": ["qui-balanceamento-estequiometria"],
+      "related": ["qui-termoquimica-entalpia-combustao"]
+    },
+
+    {
+      "slug": "qui-solucoes-concentracao-diluicao",
+      "name": "Soluções Químicas: Solubilidade, Concentração e Diluição",
+      "axisSlug": "qui-solucoes-propriedades-coligativas",
+      "level": 2,
+      "inepSlice": "Soluções aquosas: curvas de solubilidade. Expressões de concentração: comum, molaridade e ppm. Diluição e mistura de soluções",
+      "description": "Curvas de solubilidade e saturação; cálculo de concentração comum ($C = \\frac{m_1}{V}$), molaridade ($M = \\frac{n_1}{V}$), porcentagem título e partes por milhão (ppm); equações de diluição ($C_i V_i = C_f V_f$).",
+      "prerequisites": ["qui-ligacoes-quimicas-forcas-intermoleculares", "qui-mol-massa-molar-leis-ponderais"],
+      "related": ["qui-equilibrio-ionico-ph-poh"]
+    },
+    {
+      "slug": "qui-propriedades-coligativas",
+      "name": "Propriedades Coligativas: Tonoscopia, Ebulioscopia, Crioscopia e Osmose",
+      "axisSlug": "qui-solucoes-propriedades-coligativas",
+      "level": 2,
+      "inepSlice": "Propriedades coligativas: tonoscopia, ebulioscopia, crioscopia e osmose/pressão osmótica",
+      "description": "Efeito da adição de soluto não volátil sobre o solvente: abaixamento da pressão de vapor (tonoscopia), elevação da temperatura de ebulição (ebulioscopia), diminuição da temperatura de congelamento (crioscopia) e pressão osmótica.",
+      "prerequisites": ["qui-solucoes-concentracao-diluicao"],
+      "related": []
+    },
+
+    {
+      "slug": "qui-funcoes-inorganicas-reacoes",
+      "name": "Funções Inorgânicas: Ácidos, Bases, Sais e Óxidos",
+      "axisSlug": "qui-funcoes-inorganicas-meio-ambiente",
+      "level": 1,
+      "inepSlice": "Teorias ácido-base de Arrhenius e Brønsted-Lowry. Funções inorgânicas: ácidos, bases, sais e óxidos",
+      "description": "Classificação e propriedades de ácidos (hidrácidos e oxiácidos), bases (hidróxidos), sais e óxidos (básicos, ácidos e anfóteros); reações de neutralização total e parcial.",
+      "prerequisites": ["qui-ligacoes-quimicas-forcas-intermoleculares"],
+      "related": ["qui-quimica-ambiental-poluicao-chuva-acida"]
+    },
+    {
+      "slug": "qui-quimica-ambiental-poluicao-chuva-acida",
+      "name": "Química Ambiental: Chuva Ácida, Poluição e Tratamento de Resíduos",
+      "axisSlug": "qui-funcoes-inorganicas-meio-ambiente",
+      "level": 2,
+      "inepSlice": "Química ambiental: chuva ácida, efeito estufa, poluição atmosférica por óxidos de enxofre e nitrogênio, camada de ozônio",
+      "description": "Origem e reações de formação da chuva ácida a partir de $SO_2, SO_3$ e $NO_x$, efeito estufa antrópico ($CO_2, CH_4$), destruição da camada de ozônio por CFCs e neutralização de rejeitos industriais.",
+      "prerequisites": ["qui-funcoes-inorganicas-reacoes"],
+      "related": ["qui-equilibrio-ionico-ph-poh"]
+    },
+
+    {
+      "slug": "qui-termoquimica-entalpia-combustao",
+      "name": "Termoquímica: Entalpia, Reações Exotérmicas, Endotérmicas e Combustão",
+      "axisSlug": "qui-termoquimica-cinetica-quimica",
+      "level": 2,
+      "inepSlice": "Termoquímica: reações endotérmicas e exotérmicas, entalpia (H) e variação de entalpia (ΔH), calor de combustão e de formação",
+      "description": "Processos exotérmicos ($\\Delta H < 0$) e endotérmicos ($\\Delta H > 0$); entalpias padrão de formação e de combustão de combustíveis fósseis e renováveis (etanol, biodiesel, hidrogênio).",
+      "prerequisites": ["qui-balanceamento-estequiometria"],
+      "related": ["qui-lei-de-hess-energia-ligacao"]
+    },
+    {
+      "slug": "qui-lei-de-hess-energia-ligacao",
+      "name": "Termoquímica: Lei de Hess e Energia de Ligação",
+      "axisSlug": "qui-termoquimica-cinetica-quimica",
+      "level": 2,
+      "inepSlice": "Energia de ligação e Lei de Hess",
+      "description": "Cálculo do $\\Delta H$ através da soma algébrica de etapas intermediárias (Lei de Hess) e balanço energético de quebra (endotérmica) e formação (exotérmica) de ligações covalentes.",
+      "prerequisites": ["qui-termoquimica-entalpia-combustao"],
+      "related": []
+    },
+    {
+      "slug": "qui-cinetica-quimica-velocidade-catalise",
+      "name": "Cinética Química: Velocidade de Reação, Energia de Ativação e Catalisadores",
+      "axisSlug": "qui-termoquimica-cinetica-quimica",
+      "level": 2,
+      "inepSlice": "Cinética química: teoria das colisões, velocidade de reação, energia de ativação e catalisadores. Fatores que afetam a velocidade",
+      "description": "Teoria das colisões efetivas, complexo ativado e energia de ativação ($E_a$); influência da temperatura, concentração, pressão, superfície de contato e redução de $E_a$ por catalisadores enzimáticos e inorgânicos.",
+      "prerequisites": ["qui-termoquimica-entalpia-combustao"],
+      "related": ["qui-equilibrio-quimico-le-chatelier"]
+    },
+
+    {
+      "slug": "qui-equilibrio-quimico-le-chatelier",
+      "name": "Equilíbrio Químico e Princípio de Le Chatelier",
+      "axisSlug": "qui-equilibrio-quimico-eletroquimica",
+      "level": 2,
+      "inepSlice": "Sistemas reversíveis em equilíbrio químico. Expressões e constantes (Kc e Kp). Princípio de Le Chatelier",
+      "description": "Condições de equilíbrio dinâmico ($v_{direta} = v_{inversa}$), expressões das constantes $K_c$ e $K_p$, e perturbações de equilíbrio (efeito de temperatura, pressão gasosa e adição/remoção de reagentes ou produtos).",
+      "prerequisites": ["qui-cinetica-quimica-velocidade-catalise"],
+      "related": ["qui-equilibrio-ionico-ph-poh"]
+    },
+    {
+      "slug": "qui-equilibrio-ionico-ph-poh",
+      "name": "Equilíbrio Iônico: pH, pOH, Hidrólise Salina e Solução-Tampão",
+      "axisSlug": "qui-equilibrio-quimico-eletroquimica",
+      "level": 3,
+      "inepSlice": "Equilíbrio iônico da água, produto iônico (Kw), escalas de pH e pOH, hidrólise salina e soluções-tampão",
+      "description": "Autoionização da água ($K_w = [H^+][OH^-] = 10^{-14}$ a 25 °C), cálculo de pH ($-\\log[H^+]$) e pOH, comportamento ácido/básico de sais em solução aquosa por hidrólise e funcionamento de soluções-tampão.",
+      "prerequisites": ["qui-equilibrio-quimico-le-chatelier", "qui-funcoes-inorganicas-reacoes"],
+      "related": ["qui-quimica-ambiental-poluicao-chuva-acida"]
+    },
+    {
+      "slug": "qui-eletroquimica-pilhas-potenciais",
+      "name": "Eletroquímica: Oxirredução, Pilhas e Corrosão Metálica",
+      "axisSlug": "qui-equilibrio-quimico-eletroquimica",
+      "level": 2,
+      "inepSlice": "Reações de oxirredução e potenciais padrão de redução; funcionamento de pilhas galvânicas, corrosão metálica",
+      "description": "Variação de número de oxidação (NOX), balanceamento redox, potenciais padrão de redução ($E^0$), funcionamento de pilhas galvânicas (ânodo/cátodo, fluxo de elétrons e ponte salina $\\Delta E^0 > 0$) e métodos de proteção contra corrosão (metal de sacrifício e galvanização).",
+      "prerequisites": ["qui-funcoes-inorganicas-reacoes", "qui-mol-massa-molar-leis-ponderais"],
+      "related": ["qui-eletroquimica-eletrolise"]
+    },
+    {
+      "slug": "qui-eletroquimica-eletrolise",
+      "name": "Eletroquímica: Eletrólise Ígnea, Aquosa e Aspectos Quantitativos",
+      "axisSlug": "qui-equilibrio-quimico-eletroquimica",
+      "level": 3,
+      "inepSlice": "Eletrólise ígnea e aquosa. Aspectos quantitativos e aplicações industriais",
+      "description": "Processos não espontâneos acionados por corrente elétrica contínua: eletrólise ígnea (obtenção de metais puros como alumínio e sódio), eletrólise aquosa com competição de íons e cálculos quantitativos com a constante de Faraday ($Q = i \\cdot t$ e $1\\text{ mol } e^- = 96{.}500\\text{ C}$).",
+      "prerequisites": ["qui-eletroquimica-pilhas-potenciais"],
+      "related": []
+    },
+
+    {
+      "slug": "qui-compostos-carbono-hidrocarbonetos",
+      "name": "Química Orgânica: Cadeias Carbônicas e Hidrocarbonetos",
+      "axisSlug": "qui-compostos-de-carbono",
+      "level": 1,
+      "inepSlice": "Características do átomo de carbono: tetravalência, hibridização e encadeamento. Classificação de cadeias carbônicas e hidrocarbonetos",
+      "description": "Postulados de Kekulé, hibridização do carbono ($sp^3, sp^2, sp$), classificação de cadeias (aberta/fechada, saturada/insaturada, homogênea/heterogênea) e nomenclatura IUPAC de alcanos, alcenos, alcinos e aromáticos.",
+      "prerequisites": ["qui-ligacoes-quimicas-forcas-intermoleculares"],
+      "related": ["qui-compostos-carbono-funcoes-oxigenadas-nitrogenadas"]
+    },
+    {
+      "slug": "qui-compostos-carbono-funcoes-oxigenadas-nitrogenadas",
+      "name": "Funções Orgânicas Oxigenadas e Nitrogenadas",
+      "axisSlug": "qui-compostos-de-carbono",
+      "level": 2,
+      "inepSlice": "Funções orgânicas oxigenadas e nitrogenadas: álcoois, fenóis, éteres, aldeídos, cetonas, ácidos carboxílicos, ésteres, aminas e amidas",
+      "description": "Identificação e nomenclatura de álcoois, fenóis, aldeídos, cetonas, ácidos carboxílicos, ésteres, éteres, aminas e amidas; relação entre grupos funcionais e propriedades macroscópicas (volatilidade, solubilidade em água e lipofilicidade).",
+      "prerequisites": ["qui-compostos-carbono-hidrocarbonetos"],
+      "related": ["qui-reacoes-organicas-polimeros"]
+    },
+    {
+      "slug": "qui-isomeria-plana-espacial",
+      "name": "Isomeria: Plana, Geométrica (Cis/Trans) e Óptica",
+      "axisSlug": "qui-compostos-de-carbono",
+      "level": 2,
+      "inepSlice": "Isomeria plana e espacial (geométrica cis/trans e óptica)",
+      "description": "Isomeria de cadeia, posição, função, metameria e tautomeria; isomeria geométrica cis/trans em alcenos e ciclos; carbono quiral (assimétrico), enantiômeros e atividade óptica em fármacos e biomoléculas.",
+      "prerequisites": ["qui-compostos-carbono-funcoes-oxigenadas-nitrogenadas"],
+      "related": []
+    },
+    {
+      "slug": "qui-reacoes-organicas-polimeros",
+      "name": "Reações Orgânicas, Polímeros e Biopolímeros",
+      "axisSlug": "qui-compostos-de-carbono",
+      "level": 2,
+      "inepSlice": "Reações orgânicas: combustão, esterificação, saponificação, adição e substituição. Polímeros sintéticos e biopolímeros",
+      "description": "Reação de esterificação e hidrólise alcalina (saponificação/sabões); reações de adição e oxidação de álcoois; polímeros de adição (polietileno, PVC) e de condensação (PET, náilon) e biopolímeros (proteínas, amido, celulose).",
+      "prerequisites": ["qui-compostos-carbono-funcoes-oxigenadas-nitrogenadas"],
+      "related": ["qui-estequiometria-reagente-limitante-pureza-rendimento"]
+    }
+  ]
+}
