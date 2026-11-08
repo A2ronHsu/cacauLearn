@@ -1,0 +1,330 @@
+{
+  "area": "CN",
+  "discipline": "Física",
+  "source": "INEP — Matriz de Referência do ENEM (Anexo: Objetos de Conhecimento associados às Matrizes de Referência — Ciências da Natureza e suas Tecnologias: Física)",
+  "rootNode": {
+    "slug": "fisica-geral",
+    "name": "Física (Geral)",
+    "level": 1,
+    "description": "Componente curricular de Física da área de Ciências da Natureza e suas Tecnologias, estruturado nos 7 eixos oficiais de objetos de conhecimento da Matriz de Referência do ENEM."
+  },
+  "axes": [
+    {
+      "slug": "fis-conhecimentos-basicos-fundamentais",
+      "name": "Conhecimentos Básicos e Fundamentais",
+      "level": 1,
+      "inepReference": "Noções de ordem de grandeza. Notação científica. Sistema Internacional de Unidades. Metodologia de investigação: a procura de regularidades e de sinais na interpretação física do mundo. Observações e mensurações: representação de grandezas físicas como grandezas mensuráveis. Ferramentas básicas: gráficos e vetores. Conceituação de grandezas vetoriais e escalares. Operações básicas com vetores.",
+      "description": "Fundamentos da física, ordens de grandeza, Sistema Internacional, análise dimensional, vetores e interpretação de gráficos físicos."
+    },
+    {
+      "slug": "fis-movimento-equilibrio-leis-fisicas",
+      "name": "O Movimento, o Equilíbrio e a Descoberta de Leis Físicas",
+      "level": 1,
+      "inepReference": "Cinemática escalar e vetorial: velocidade e aceleração. Movimentos uniforme e uniformemente variado. Movimento circular uniforme. As Leis de Newton e suas aplicações. Forças de atrito, elástica, normal e peso. Estática do ponto material e do corpo extenso (momento de uma força/torque e condições de equilíbrio). Hidrostática: pressão, princípio de Pascal e princípio de Arquimedes (empuxo).",
+      "description": "Cinemática escalar e vetorial, dinâmica newtoniana, atrito, estática e equilíbrio de corpos rígidos, e princípios de hidrostática."
+    },
+    {
+      "slug": "fis-energia-trabalho-potencia",
+      "name": "Energia, Trabalho e Potência",
+      "level": 2,
+      "inepReference": "Trabalho de uma força constante e variável. Teorema da energia cinética. Energia potencial gravitacional e elástica. Conservação da energia mecânica e forças dissipativas. Potência e rendimento mecânico. Quantidade de movimento (momento linear), impulso e colisões mecânicas em uma e duas dimensões.",
+      "description": "Conservação e transformação de energia mecânica, trabalho, rendimento, potência e colisões através do teorema do impulso e conservação do momento linear."
+    },
+    {
+      "slug": "fis-mecanica-universo-gravitacao",
+      "name": "A Mecânica e o Funcionamento do Universo",
+      "level": 2,
+      "inepReference": "A evolução histórica dos modelos planetários (geocentrismo e heliocentrismo). Leis de Kepler sobre o movimento planetário. Lei da Gravitação Universal de Newton. Campo gravitacional, aceleração da gravidade, satélites em órbitas circulares e fenômenos gravitacionais terrestres (marés e estações do ano).",
+      "description": "Gravitação universal, leis do movimento planetário de Kepler, dinâmica orbital de satélites e fenômenos astronômicos do sistema solar."
+    },
+    {
+      "slug": "fis-fenomenos-termicos-opticos",
+      "name": "Fenômenos Térmicos e Ópticos",
+      "level": 2,
+      "inepReference": "Termometria: escalas termométricas. Dilatação térmica de sólidos e líquidos. Calorimetria: calor sensível, capacidade térmica, calor latente e mudanças de fase. Processos de propagação do calor (condução, convecção e irradiação). Termodinâmica: gases ideais, primeira e segunda leis da termodinâmica, máquinas térmicas e ciclo de Carnot. Óptica geométrica: reflexão e refração da luz, espelhos planos e esféricos, lentes delgadas, instrumentos ópticos e óptica da visão humana.",
+      "description": "Termologia, calorimetria, termodinâmica dos motores térmicos e óptica geométrica da reflexão, refração, espelhos, lentes e defeitos de visão."
+    },
+    {
+      "slug": "fis-outros-fenomenos-ondulatorios",
+      "name": "Oscilações, Ondas, Acústica e Radiação",
+      "level": 2,
+      "inepReference": "Movimento harmônico simples (MHS) e pêndulo. Ondas mecânicas e eletromagnéticas: frequência, período, comprimento de onda e velocidade de propagação. Equação fundamental da ondulatória. Fenômenos ondulatórios: reflexão, refração, difração, interferência, polarização e ressonância. Acústica: qualidades fisiológicas do som (altura, intensidade e timbre) e efeito Doppler. Espectro eletromagnético e radiações.",
+      "description": "Ondulatória clássica, acústica, fenômenos ondulatórios, efeito Doppler e aplicações tecnológicas do espectro eletromagnético."
+    },
+    {
+      "slug": "fis-eletricidade-magnetismo",
+      "name": "Eletricidade e Magnetismo",
+      "level": 2,
+      "inepReference": "Eletrostática: carga elétrica, processos de eletrização, lei de Coulomb, campo e potencial elétrico, blindagem eletrostática e capacitores. Eletrodinâmica: corrente elétrica, diferença de potencial, resistores e lei de Ohm, associação de resistores, circuitos elétricos, efeito Joule, potência elétrica e consumo de energia. Medidores elétricos. Magnetismo: campo magnético, força magnética sobre cargas e condutores, indução eletromagnética (lei de Faraday-Lenz) e transformadores.",
+      "description": "Eletrostática, circuitos elétricos e dimensionamento de consumo energético no cotidiano, campo magnético e indução eletromagnética."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "fis-grandezas-unidades-vetores",
+      "name": "Grandezas Físicas, Sistema Internacional e Vetores",
+      "axisSlug": "fis-conhecimentos-basicos-fundamentais",
+      "level": 1,
+      "inepSlice": "Noções de ordem de grandeza. Notação científica. Sistema Internacional de Unidades. Ferramentas básicas: gráficos e vetores",
+      "description": "Conversão no SI, notação científica, grandezas escalares versus vetoriais e operações com vetores (soma, regra do paralelogramo e decomposição em eixos $x$ e $y$).",
+      "prerequisites": [],
+      "related": []
+    },
+
+    {
+      "slug": "fis-cinematica-mu-muv",
+      "name": "Cinemática: Movimento Uniforme (MU) e Uniformemente Variado (MUV)",
+      "axisSlug": "fis-movimento-equilibrio-leis-fisicas",
+      "level": 1,
+      "inepSlice": "Cinemática escalar: velocidade e aceleração. Movimentos uniforme e uniformemente variado",
+      "description": "Funções horárias da posição ($s = s_0 + vt$ e $s = s_0 + v_0t + \\frac{at^2}{2}$), velocidade ($v = v_0 + at$), equação de Torricelli ($v^2 = v_0^2 + 2a\\Delta s$) e interpretação de gráficos.",
+      "prerequisites": ["fis-grandezas-unidades-vetores"],
+      "related": []
+    },
+    {
+      "slug": "fis-movimento-circular-uniforme",
+      "name": "Movimento Circular Uniforme (MCU) e Transmissão de Movimento",
+      "axisSlug": "fis-movimento-equilibrio-leis-fisicas",
+      "level": 2,
+      "inepSlice": "Movimento circular uniforme",
+      "description": "Período ($T$), frequência ($f$), velocidade linear ($v = \\omega R$), aceleração centrípeta ($a_{cp} = \\frac{v^2}{R}$) e acoplamento de engrenagens/polias por correia e mesmo eixo.",
+      "prerequisites": ["fis-cinematica-mu-muv"],
+      "related": ["fis-gravitacao-leis-kepler"]
+    },
+    {
+      "slug": "fis-leis-de-newton-dinamica",
+      "name": "Leis de Newton e Forças Fundamentais",
+      "axisSlug": "fis-movimento-equilibrio-leis-fisicas",
+      "level": 1,
+      "inepSlice": "As Leis de Newton e suas aplicações. Forças elástica, normal e peso",
+      "description": "Primeira Lei (inércia), Segunda Lei ($F_R = m a$), Terceira Lei (ação e reação), força peso ($P = mg$), força elástica ($F = kx$) e tração em fios ideais.",
+      "prerequisites": ["fis-grandezas-unidades-vetores", "fis-cinematica-mu-muv"],
+      "related": ["fis-trabalho-energia-mecanica"]
+    },
+    {
+      "slug": "fis-forcas-atrito-resistencia",
+      "name": "Forças de Atrito e Resistência do Ar",
+      "axisSlug": "fis-movimento-equilibrio-leis-fisicas",
+      "level": 2,
+      "inepSlice": "Forças de atrito e aplicações das leis de Newton",
+      "description": "Atrito estático máximo ($f_{at} = \\mu_e N$), atrito cinético ($f_{at} = \\mu_c N$), frenagem e rolamento de veículos e força de arrasto com velocidade terminal.",
+      "prerequisites": ["fis-leis-de-newton-dinamica"],
+      "related": ["fis-conservacao-energia-dissipacao"]
+    },
+    {
+      "slug": "fis-estatica-equilibrio-torque",
+      "name": "Estática do Ponto Material e do Corpo Extenso (Torque)",
+      "axisSlug": "fis-movimento-equilibrio-leis-fisicas",
+      "level": 2,
+      "inepSlice": "Estática do ponto material e do corpo extenso (momento de uma força/torque e condições de equilíbrio)",
+      "description": "Equilíbrio translacional ($\\sum \\vec{F} = \\vec{0}$) e rotacional pelo momento de uma força/torque ($M = F d \\sin\\theta$), alavancas e centro de massa.",
+      "prerequisites": ["fis-leis-de-newton-dinamica"],
+      "related": []
+    },
+    {
+      "slug": "fis-hidrostatica-pascal-arquimedes",
+      "name": "Hidrostática: Pressão, Princípio de Pascal e Empuxo de Arquimedes",
+      "axisSlug": "fis-movimento-equilibrio-leis-fisicas",
+      "level": 2,
+      "inepSlice": "Hidrostática: pressão, princípio de Pascal e princípio de Arquimedes (empuxo)",
+      "description": "Massa específica e pressão ($p = \\frac{F}{A}$), teorema de Stevin ($p = p_0 + \\rho g h$), prensas hidráulicas de Pascal e empuxo de corpos imersos ($E = \\rho_{liq} V_{sub} g$).",
+      "prerequisites": ["fis-leis-de-newton-dinamica"],
+      "related": []
+    },
+
+    {
+      "slug": "fis-trabalho-energia-mecanica",
+      "name": "Trabalho Mecânico e Energia Cinética e Potencial",
+      "axisSlug": "fis-energia-trabalho-potencia",
+      "level": 2,
+      "inepSlice": "Trabalho de uma força. Teorema da energia cinética. Energia potencial gravitacional e elástica",
+      "description": "Trabalho ($W = F d \\cos\\theta$), energia cinética ($E_c = \\frac{mv^2}{2}$), energia potencial gravitacional ($E_p = mgh$) e elástica ($E_e = \\frac{kx^2}{2}$).",
+      "prerequisites": ["fis-leis-de-newton-dinamica"],
+      "related": []
+    },
+    {
+      "slug": "fis-conservacao-energia-dissipacao",
+      "name": "Conservação da Energia Mecânica, Potência e Rendimento",
+      "axisSlug": "fis-energia-trabalho-potencia",
+      "level": 2,
+      "inepSlice": "Conservação da energia mecânica e forças dissipativas. Potência e rendimento mecânico",
+      "description": "Conservação da energia mecânica ($E_{m_i} = E_{m_f}$), dissipação por atrito, potência útil e total ($P = \\frac{W}{\\Delta t} = F v$) e rendimento ($\\eta = \\frac{P_{util}}{P_{total}}$).",
+      "prerequisites": ["fis-trabalho-energia-mecanica", "fis-forcas-atrito-resistencia"],
+      "related": ["fis-circuitos-potencia-consumo"]
+    },
+    {
+      "slug": "fis-impulso-quantidade-movimento-colisoes",
+      "name": "Impulso, Quantidade de Movimento e Colisões",
+      "axisSlug": "fis-energia-trabalho-potencia",
+      "level": 2,
+      "inepSlice": "Quantidade de movimento (momento linear), impulso e colisões mecânicas",
+      "description": "Quantidade de movimento ($\\vec{Q} = m \\vec{v}$), teorema do impulso ($\\vec{I} = \\vec{F}_m \\Delta t = \\Delta \\vec{Q}$), conservação em sistemas isolados e colisões elásticas/inelásticas.",
+      "prerequisites": ["fis-leis-de-newton-dinamica"],
+      "related": ["fis-conservacao-energia-dissipacao"]
+    },
+
+    {
+      "slug": "fis-gravitacao-leis-kepler",
+      "name": "Gravitação Universal e Leis de Kepler",
+      "axisSlug": "fis-mecanica-universo-gravitacao",
+      "level": 2,
+      "inepSlice": "Leis de Kepler sobre o movimento planetário. Lei da Gravitação Universal de Newton. Satélites em órbitas circulares",
+      "description": "Leis de Kepler (órbitas elípticas, lei das áreas, lei dos períodos $\\frac{T^2}{R^3} = k$), atração gravitacional ($F = G\\frac{Mm}{d^2}$), satélites geoestacionários e marés.",
+      "prerequisites": ["fis-movimento-circular-uniforme", "fis-leis-de-newton-dinamica"],
+      "related": []
+    },
+
+    {
+      "slug": "fis-termometria-dilatacao-termica",
+      "name": "Termometria e Dilatação Térmica de Sólidos e Líquidos",
+      "axisSlug": "fis-fenomenos-termicos-opticos",
+      "level": 1,
+      "inepSlice": "Termometria: escalas termométricas. Dilatação térmica de sólidos e líquidos",
+      "description": "Escalas Celsius, Fahrenheit e Kelvin, dilatação linear ($\\Delta L = L_0 \\alpha \\Delta T$), superficial, volumétrica e dilatação anômala da água.",
+      "prerequisites": ["fis-grandezas-unidades-vetores"],
+      "related": []
+    },
+    {
+      "slug": "fis-calorimetria-mudancas-de-fase",
+      "name": "Calorimetria: Calor Sensível, Latente e Trocas de Calor",
+      "axisSlug": "fis-fenomenos-termicos-opticos",
+      "level": 2,
+      "inepSlice": "Calorimetria: calor sensível, capacidade térmica, calor latente e mudanças de fase",
+      "description": "Calor sensível ($Q = mc\\Delta T$), capacidade térmica ($C = mc$), calor latente ($Q = mL$), trocas de calor isoladas ($\\sum Q = 0$) e curvas de aquecimento/resfriamento.",
+      "prerequisites": ["fis-termometria-dilatacao-termica"],
+      "related": ["fis-propagacao-calor-isolamento"]
+    },
+    {
+      "slug": "fis-propagacao-calor-isolamento",
+      "name": "Transmissão de Calor: Condução, Convecção e Irradiação",
+      "axisSlug": "fis-fenomenos-termicos-opticos",
+      "level": 1,
+      "inepSlice": "Processos de propagação do calor (condução, convecção e irradiação)",
+      "description": "Mecanismos de transferência de energia térmica: condução em sólidos (lei de Fourier), convecção em fluidos (brisas marítimas) e irradiação por ondas eletromagnéticas (efeito estufa, garrafas térmicas).",
+      "prerequisites": ["fis-termometria-dilatacao-termica"],
+      "related": ["fis-espectro-eletromagnetico-radiacoes"]
+    },
+    {
+      "slug": "fis-termodinamica-gases-maquinas-termicas",
+      "name": "Termodinâmica: Gases Ideais, Leis e Máquinas Térmicas",
+      "axisSlug": "fis-fenomenos-termicos-opticos",
+      "level": 3,
+      "inepSlice": "Termodinâmica: gases ideais, primeira e segunda leis da termodinâmica, máquinas térmicas e ciclo de Carnot",
+      "description": "Equação de Clapeyron ($pV = nRT$), transformações gasosas, 1ª Lei da Termodinâmica ($\\Delta U = Q - W$), ciclo de Carnot e rendimento máximo ($\\eta = 1 - \\frac{T_f}{T_q}$).",
+      "prerequisites": ["fis-calorimetria-mudancas-de-fase", "fis-trabalho-energia-mecanica"],
+      "related": ["fis-conservacao-energia-dissipacao"]
+    },
+    {
+      "slug": "fis-optica-geometrica-reflexao-espelhos",
+      "name": "Óptica Geométrica: Reflexão da Luz e Espelhos",
+      "axisSlug": "fis-fenomenos-termicos-opticos",
+      "level": 2,
+      "inepSlice": "Óptica geométrica: reflexão da luz, espelhos planos e esféricos, formação de imagens",
+      "description": "Propagação retilínea, reversibilidade e independência dos raios, espelhos planos (campo visual, translação), espelhos côncavos/convexos e equação de Gauss ($\\frac{1}{f} = \\frac{1}{p} + \\frac{1}{p'}$).",
+      "prerequisites": ["fis-grandezas-unidades-vetores"],
+      "related": []
+    },
+    {
+      "slug": "fis-optica-geometrica-refracao-lentes-visao",
+      "name": "Óptica Geométrica: Refração, Lentes e Óptica da Visão",
+      "axisSlug": "fis-fenomenos-termicos-opticos",
+      "level": 2,
+      "inepSlice": "Refração da luz, lentes delgadas, instrumentos ópticos e óptica da visão humana",
+      "description": "Índice de refração, Lei de Snell-Descartes ($n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$), reflexão total (ângulo limite e fibras ópticas), lentes convergentes/divergentes e correção de miopia/hipermetropia.",
+      "prerequisites": ["fis-optica-geometrica-reflexao-espelhos"],
+      "related": ["fis-ondulatoria-equacao-fundamental"]
+    },
+
+    {
+      "slug": "fis-ondulatoria-equacao-fundamental",
+      "name": "Ondulatória: Características e Equação Fundamental",
+      "axisSlug": "fis-outros-fenomenos-ondulatorios",
+      "level": 1,
+      "inepSlice": "Ondas mecânicas e eletromagnéticas: frequência, período, comprimento de onda e velocidade de propagação. Equação fundamental da ondulatória",
+      "description": "Classificação de ondas (transversais/longitudinais, mecânicas/eletromagnéticas), amplitude, cristas, vales, período ($T$), frequência ($f$) e a equação fundamental $v = \\lambda f$.",
+      "prerequisites": ["fis-grandezas-unidades-vetores"],
+      "related": []
+    },
+    {
+      "slug": "fis-fenomenos-ondulatorios",
+      "name": "Fenômenos Ondulatórios: Difração, Interferência, Ressonância e Polarização",
+      "axisSlug": "fis-outros-fenomenos-ondulatorios",
+      "level": 2,
+      "inepSlice": "Fenômenos ondulatórios: reflexão, refração, difração, interferência, polarização e ressonância",
+      "description": "Difração (contorno de fendas da ordem de $\\lambda$), interferência construtiva/destrutiva, ressonância por frequência natural e polarização exclusiva de ondas transversais.",
+      "prerequisites": ["fis-ondulatoria-equacao-fundamental"],
+      "related": ["fis-optica-geometrica-refracao-lentes-visao"]
+    },
+    {
+      "slug": "fis-acustica-efeito-doppler",
+      "name": "Acústica: Qualidades Fisiológicas do Som e Efeito Doppler",
+      "axisSlug": "fis-outros-fenomenos-ondulatorios",
+      "level": 2,
+      "inepSlice": "Acústica: qualidades fisiológicas do som (altura, intensidade e timbre) e efeito Doppler",
+      "description": "Altura (frequência / grave vs agudo), intensidade (amplitude / nível em decibéis), timbre (formato da onda), tubos e cordas sonoras, e aparente desvio de frequência pelo efeito Doppler.",
+      "prerequisites": ["fis-ondulatoria-equacao-fundamental", "fis-fenomenos-ondulatorios"],
+      "related": []
+    },
+    {
+      "slug": "fis-espectro-eletromagnetico-radiacoes",
+      "name": "Espectro Eletromagnético, Radiações e Aplicações Tecnológicas",
+      "axisSlug": "fis-outros-fenomenos-ondulatorios",
+      "level": 2,
+      "inepSlice": "Espectro eletromagnético e radiações",
+      "description": "Faixas de frequência do espectro (rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X, gama), fótons ($E = hf$) e aplicações em telecomunicações, medicina e energia solar.",
+      "prerequisites": ["fis-ondulatoria-equacao-fundamental"],
+      "related": ["fis-propagacao-calor-isolamento"]
+    },
+
+    {
+      "slug": "fis-eletrostatica-cargas-campos",
+      "name": "Eletrostática: Cargas, Lei de Coulomb e Campo Elétrico",
+      "axisSlug": "fis-eletricidade-magnetismo",
+      "level": 1,
+      "inepSlice": "Eletrostática: carga elétrica, processos de eletrização, lei de Coulomb, campo e potencial elétrico, blindagem eletrostática",
+      "description": "Eletrização por atrito, contato e indução, conservação da carga, Lei de Coulomb ($F = k\\frac{|q_1 q_2|}{d^2}$), vetor campo elétrico, potencial elétrico ($U = qV$) e gaiola de Faraday.",
+      "prerequisites": ["fis-grandezas-unidades-vetores", "fis-leis-de-newton-dinamica"],
+      "related": []
+    },
+    {
+      "slug": "fis-circuitos-leis-ohm-associacao",
+      "name": "Eletrodinâmica: Corrente, Leis de Ohm e Associação de Resistores",
+      "axisSlug": "fis-eletricidade-magnetismo",
+      "level": 2,
+      "inepSlice": "Eletrodinâmica: corrente elétrica, diferença de potencial, resistores e lei de Ohm, associação de resistores, circuitos elétricos",
+      "description": "Corrente elétrica ($i = \\frac{\\Delta q}{\\Delta t}$), 1ª Lei de Ohm ($U = R i$), resistividade (2ª Lei $R = \\rho\\frac{L}{A}$), associação em série e paralelo de resistores e medidores (amperímetro e voltímetro).",
+      "prerequisites": ["fis-eletrostatica-cargas-campos"],
+      "related": []
+    },
+    {
+      "slug": "fis-circuitos-potencia-consumo",
+      "name": "Eletrodinâmica: Efeito Joule, Potência e Consumo de Energia Elétrica",
+      "axisSlug": "fis-eletricidade-magnetismo",
+      "level": 2,
+      "inepSlice": "Efeito Joule, relações entre grandezas elétricas, potência e consumo de energia em dispositivos do cotidiano",
+      "description": "Potência elétrica ($P = U i = R i^2 = \\frac{U^2}{R}$), dimensionamento de fusíveis e disjuntores, chuveiros elétricos e cálculo do consumo doméstico em quilowatt-hora ($E = P \\Delta t$).",
+      "prerequisites": ["fis-circuitos-leis-ohm-associacao"],
+      "related": ["fis-conservacao-energia-dissipacao", "fis-calorimetria-mudancas-de-fase"]
+    },
+    {
+      "slug": "fis-magnetismo-forca-magnetica",
+      "name": "Magnetismo: Fontes de Campo e Força Magnética",
+      "axisSlug": "fis-eletricidade-magnetismo",
+      "level": 2,
+      "inepSlice": "Campo magnético, ímãs permanentes, linhas de campo, campo terrestre, força magnética sobre cargas e condutores",
+      "description": "Ímãs, dipolos magnéticos inseparáveis, campo magnético da Terra, regra da mão direita para condutores/solenoides e força magnética de Lorentz ($F_m = q v B \\sin\\theta$ e $F = B i L \\sin\\theta$).",
+      "prerequisites": ["fis-circuitos-leis-ohm-associacao"],
+      "related": ["fis-movimento-circular-uniforme"]
+    },
+    {
+      "slug": "fis-eletromagnetismo-inducao-faraday",
+      "name": "Eletromagnetismo: Indução Eletromagnética e Transformadores",
+      "axisSlug": "fis-eletricidade-magnetismo",
+      "level": 3,
+      "inepSlice": "Indução eletromagnética (lei de Faraday-Lenz) e transformadores",
+      "description": "Fluxo magnético ($\\Phi = B A \\cos\\theta$), força eletromotriz induzida (Lei de Faraday-Lenz $\\mathcal{E} = -\\frac{\\Delta \\Phi}{\\Delta t}$), geradores de corrente alternada e transformadores de tensão ($\\frac{U_1}{U_2} = \\frac{N_1}{N_2}$).",
+      "prerequisites": ["fis-magnetismo-forca-magnetica"],
+      "related": ["fis-espectro-eletromagnetico-radiacoes"]
+    }
+  ]
+}
