@@ -1,0 +1,162 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CH",
+  "discipline": "Geografia",
+  "items": [
+    {
+      "originalNumber": 47,
+      "primaryTopicSlug": "geo-urbanizacao-exodo-rural",
+      "secondaryTopicSlugs": ["geo-migracoes-refugiados", "geo-segregacao-direito-cidade"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "EASY",
+      "rationale": "A macrocefalia urbana brasileira resulta da convergência de fluxos do campo para poucas metrópoles: o êxodo rural. 'Crescimento da taxa de fecundidade' é distrator: a urbanização acelerada se explica por migração, não por crescimento vegetativo."
+    },
+    {
+      "originalNumber": 51,
+      "primaryTopicSlug": "geo-rochas-recursos-minerais",
+      "secondaryTopicSlugs": ["geo-projecoes-mapas-tematicos"],
+      "competencyCode": "C6",
+      "skillCode": "H29",
+      "difficulty": "MEDIUM",
+      "rationale": "Rochas ígneas (escudos cristalinos antigos) concentram jazidas de minerais metálicos, como em Carajás (PA). Erro comum: associar a combustíveis fósseis ou aquíferos, típicos de bacias sedimentares; abalos sísmicos são raros no interior da placa."
+    },
+    {
+      "originalNumber": 52,
+      "primaryTopicSlug": "geo-estado-nacao-territorio",
+      "secondaryTopicSlugs": ["geo-migracoes-refugiados"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "Sem nacionalidade reconhecida por nenhum Estado (critérios de jus sanguinis e casamento formal), as irmãs nascem apátridas. 'Refugiadas' é o distrator principal: refúgio pressupõe fuga por perseguição ou conflito, não ausência de registro."
+    },
+    {
+      "originalNumber": 55,
+      "primaryTopicSlug": "geo-escala-cartografica",
+      "secondaryTopicSlugs": ["geo-projecoes-mapas-tematicos"],
+      "competencyCode": "C2",
+      "skillCode": "H6",
+      "difficulty": "MEDIUM",
+      "rationale": "Usando a escala gráfica do mapa, 2 cm correspondem a cerca de 2 500 km; como 2 500 km = 250 000 000 cm, a escala é $1 : 125\\,000\\,000$. Os distratores diferem por potências de 10, punindo erros na conversão de km para cm."
+    },
+    {
+      "originalNumber": 59,
+      "primaryTopicSlug": "geo-dinamica-atmosferica",
+      "secondaryTopicSlugs": ["geo-fontes-energia-matriz", "geo-projecoes-mapas-tematicos"],
+      "competencyCode": "C6",
+      "skillCode": "H29",
+      "difficulty": "MEDIUM",
+      "rationale": "O interior do Nordeste (semiárido) recebe mais radiação solar porque tem baixa nebulosidade. 'Irregularidade pluviométrica' é real na região, mas não explica a radiação; Amazônia e litoral têm menor potencial justamente pela maior cobertura de nuvens."
+    },
+    {
+      "originalNumber": 61,
+      "primaryTopicSlug": "geo-semiarido-politicas-hidricas",
+      "secondaryTopicSlugs": ["geo-biomas-dominios-morfoclimaticos"],
+      "competencyCode": "C6",
+      "skillCode": "H26",
+      "difficulty": "MEDIUM",
+      "rationale": "A construção do Açude Itans mobilizou milhares de sertanejos, com famílias alojadas em casas de taipa, 'embrião de futura cidade': trabalhadores produzindo novos espaços. Distratores deslocam o protagonismo para engenheiros, coronéis ou negociantes."
+    },
+    {
+      "originalNumber": 65,
+      "primaryTopicSlug": "geo-metropolizacao-mobilidade",
+      "secondaryTopicSlugs": ["geo-segregacao-direito-cidade"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "EASY",
+      "rationale": "O deslocamento diário casa-trabalho-casa, sem mudança de residência, é o movimento pendular. Distratores como 'migração interna' ou 'fluxo de retorno' implicam mudança de domicílio."
+    },
+    {
+      "originalNumber": 68,
+      "primaryTopicSlug": "geo-segregacao-direito-cidade",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C2",
+      "skillCode": "H10",
+      "difficulty": "EASY",
+      "rationale": "A ocupação de terreno ocioso pelo movimento por moradia, culminando na entrega de condomínios, busca efetivar o direito à moradia do art. 6º da Constituição. Distratores atribuem ao movimento objetivos de enfraquecer o Estado ou estimular especulação."
+    },
+    {
+      "originalNumber": 69,
+      "primaryTopicSlug": "geo-ordem-mundial-hegemonia",
+      "secondaryTopicSlugs": ["geo-globalizacao-redes", "geo-divisao-internacional-trabalho"],
+      "competencyCode": "C2",
+      "skillCode": "H7",
+      "difficulty": "MEDIUM",
+      "rationale": "O mapeamento de regiões 'insubmissas' às normas do FMI, OMC e Banco Mundial revela a estratégia estadunidense de ampliar sua influência econômica. Distratores apresentam motivações cooperativas (tecnologia, cultura, meio ambiente) ausentes dos textos."
+    },
+    {
+      "originalNumber": 70,
+      "primaryTopicSlug": "geo-conflitos-territoriais-nacionalismos",
+      "secondaryTopicSlugs": ["geo-estado-nacao-territorio", "geo-ordem-mundial-hegemonia"],
+      "competencyCode": "C2",
+      "skillCode": "H7",
+      "difficulty": "MEDIUM",
+      "rationale": "Putin justifica a anexação da Crimeia (2014) por um argumento nacionalista de identidade étnico-linguística: populações russófonas deveriam estar sob a autoridade russa. Distratores sobre integração regional ou forças navais não aparecem no discurso."
+    },
+    {
+      "originalNumber": 72,
+      "primaryTopicSlug": "geo-blocos-economicos",
+      "secondaryTopicSlugs": ["geo-globalizacao-redes"],
+      "competencyCode": "C2",
+      "skillCode": "H9",
+      "difficulty": "MEDIUM",
+      "rationale": "O Mercosul é uma união aduaneira com Tarifa Externa Comum (TEC); alterá-la exige acordo entre todos os membros, por isso a negociação com Paraguai e Uruguai. 'Padronização da política monetária' descreveria uma união econômica, estágio que o bloco não atingiu."
+    },
+    {
+      "originalNumber": 74,
+      "primaryTopicSlug": "geo-relevo-agentes",
+      "secondaryTopicSlugs": ["geo-estrutura-terra-tectonica", "geo-solos-formacao-degradacao"],
+      "competencyCode": "C6",
+      "skillCode": "H27",
+      "difficulty": "HARD",
+      "rationale": "A interação entre forças internas (vulcanismo) e externas (intemperismo) produz solos vulcânicos férteis, que favorecem a ocupação humana. Dorsais oceânicas e dobramentos modernos resultam só de forças internas e não favorecem ocupação; relevos escarpados a dificultam."
+    },
+    {
+      "originalNumber": 78,
+      "primaryTopicSlug": "geo-agricultura-familiar-campo-cidade",
+      "secondaryTopicSlugs": ["geo-estrutura-fundiaria-reforma-agraria"],
+      "competencyCode": "C5",
+      "skillCode": "H22",
+      "difficulty": "MEDIUM",
+      "rationale": "O Programa de Aquisição de Alimentos (PAA) compra a produção de agricultores familiares, garantindo comercialização a pequenos produtores. 'Reestruturação fundiária' é distrator: o programa não redistribui terras."
+    },
+    {
+      "originalNumber": 81,
+      "primaryTopicSlug": "geo-solos-formacao-degradacao",
+      "secondaryTopicSlugs": ["geo-modernizacao-agricola-agronegocio", "geo-semiarido-politicas-hidricas"],
+      "competencyCode": "C6",
+      "skillCode": "H28",
+      "difficulty": "MEDIUM",
+      "rationale": "Em clima semiárido, a irrigação sem drenagem adequada faz a água evaporar e depositar sais no horizonte superficial, intensificando a salinização. Distratores (assoreamento, fertilizantes orgânicos, açudes) descrevem outros processos."
+    },
+    {
+      "originalNumber": 85,
+      "primaryTopicSlug": "geo-agricultura-familiar-campo-cidade",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C4",
+      "skillCode": "H18",
+      "difficulty": "EASY",
+      "rationale": "A canção destaca que a cidade 'movida a tijolo e cimento' depende do 'arroz com feijão' produzido no sertão: a função de produção alimentar do espaço rural. Os demais papéis (mão de obra qualificada, inovação) não são mencionados."
+    },
+    {
+      "originalNumber": 87,
+      "primaryTopicSlug": "geo-biomas-dominios-morfoclimaticos",
+      "secondaryTopicSlugs": ["geo-semiarido-politicas-hidricas"],
+      "competencyCode": "C6",
+      "skillCode": "H26",
+      "difficulty": "MEDIUM",
+      "rationale": "A 'experiência de Santa Luzia', com pedras de sal que prenunciam chuva, mostra o saber sertanejo de interpretar as condições ambientais da Caatinga. Distratores reduzem a prática a fatalismo religioso ou resignação à pobreza."
+    },
+    {
+      "originalNumber": 90,
+      "primaryTopicSlug": "geo-impactos-ambientais-urbanos",
+      "secondaryTopicSlugs": ["geo-ciclo-hidrologico-bacias", "geo-urbanizacao-exodo-rural"],
+      "competencyCode": "C6",
+      "skillCode": "H27",
+      "difficulty": "EASY",
+      "rationale": "A impermeabilização do solo pela urbanização reduz a infiltração e a evapotranspiração e aumenta o escoamento superficial, alterando imediatamente o ciclo hidrológico. Padrão climático e tectônica não mudam de forma imediata."
+    }
+  ]
+}
+

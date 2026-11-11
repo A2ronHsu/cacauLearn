@@ -31,6 +31,7 @@ const TAXONOMY_BY_AREA_DISCIPLINE: Record<string, string> = {
   "CN:Física": "data/taxonomy/cn-fisica.json",
   "CN:Química": "data/taxonomy/cn-quimica.json",
   "CH:História": "data/taxonomy/ch-historia.json",
+  "CH:Geografia": "data/taxonomy/ch-geografia.json",
 };
 
 function resolveClassificationFiles(explicitPath?: string): string[] {

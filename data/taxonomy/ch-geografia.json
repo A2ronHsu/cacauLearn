@@ -1,0 +1,402 @@
+{
+  "area": "CH",
+  "discipline": "Geografia",
+  "source": "Matriz de Referência ENEM / INEP — Ciências Humanas e suas Tecnologias (Anexo: Objetos de Conhecimento), recorte de Geografia",
+  "rootNode": {
+    "slug": "geografia-geral",
+    "name": "Geografia (Geral e do Brasil)",
+    "level": 1,
+    "description": "Componente curricular de Geografia da área de Ciências Humanas e suas Tecnologias, abrangendo a representação do espaço, a dinâmica da natureza, a questão ambiental, a população, a cidade, o campo, a economia globalizada e a geopolítica."
+  },
+  "axes": [
+    {
+      "slug": "geo-cartografia",
+      "name": "Cartografia e Geotecnologias",
+      "level": 1,
+      "inepReference": "Representação espacial: cartografia, escalas, projeções, coordenadas geográficas, fusos horários e as novas tecnologias de representação (sensoriamento remoto, GPS e SIG).",
+      "description": "Linguagem cartográfica, cálculo de escala, leitura de mapas temáticos, orientação, coordenadas e geotecnologias."
+    },
+    {
+      "slug": "geo-dinamica-natural",
+      "name": "Dinâmica Natural: Geologia, Relevo e Solos",
+      "level": 1,
+      "inepReference": "Os domínios naturais e a relação do ser humano com o ambiente: estrutura geológica, tectônica de placas, agentes internos e externos do relevo, formação e degradação dos solos, recursos minerais.",
+      "description": "Estrutura interna da Terra, tectonismo, rochas e minerais, modelagem do relevo, pedogênese e degradação dos solos."
+    },
+    {
+      "slug": "geo-clima-agua-biomas",
+      "name": "Clima, Hidrografia e Biomas",
+      "level": 1,
+      "inepReference": "Os domínios naturais: dinâmica atmosférica, fatores e elementos do clima, tipos climáticos, ciclo hidrológico e bacias hidrográficas, biomas e domínios morfoclimáticos brasileiros.",
+      "description": "Fatores e elementos climáticos, massas de ar, climas do Brasil, ciclo da água, bacias hidrográficas, biomas e o semiárido nordestino."
+    },
+    {
+      "slug": "geo-questao-ambiental",
+      "name": "Questão Ambiental e Recursos Energéticos",
+      "level": 1,
+      "inepReference": "A relação do ser humano com o ambiente: problemas ambientais urbanos e rurais, mudanças climáticas globais, conferências ambientais, desmatamento e conservação, fontes de energia e matriz energética.",
+      "description": "Impactos ambientais da ocupação humana, políticas e acordos ambientais, conservação dos biomas e matriz energética brasileira e mundial."
+    },
+    {
+      "slug": "geo-populacao-urbano",
+      "name": "População e Espaço Urbano",
+      "level": 1,
+      "inepReference": "A produção e a organização do espaço geográfico: dinâmica demográfica, fluxos migratórios, urbanização, metropolização, rede urbana, segregação socioespacial e mobilidade urbana.",
+      "description": "Crescimento e estrutura da população, migrações e refugiados, urbanização brasileira, metrópoles, mobilidade e direito à cidade."
+    },
+    {
+      "slug": "geo-espaco-agrario",
+      "name": "Espaço Agrário e Questão da Terra",
+      "level": 1,
+      "inepReference": "As características e as transformações das estruturas produtivas: estrutura fundiária, conflitos no campo, reforma agrária, modernização agrícola, agronegócio, agricultura familiar e relação campo-cidade.",
+      "description": "Concentração fundiária e movimentos sociais rurais, revolução verde e agronegócio, fronteira agrícola, agricultura familiar e segurança alimentar."
+    },
+    {
+      "slug": "geo-economia-globalizacao",
+      "name": "Indústria, Globalização e Circulação",
+      "level": 1,
+      "inepReference": "As características e as transformações das estruturas produtivas: industrialização, divisão internacional do trabalho, globalização, redes técnicas, transportes, blocos econômicos e comércio internacional.",
+      "description": "Industrialização mundial e brasileira, DIT e desenvolvimento desigual, meio técnico-científico-informacional, logística e integração regional."
+    },
+    {
+      "slug": "geo-geopolitica",
+      "name": "Geopolítica, Estado e Território",
+      "level": 1,
+      "inepReference": "Formas de organização social e ação do Estado: Estado, nação, território e fronteiras; ordem mundial, hegemonia e organismos internacionais; conflitos territoriais, nacionalismos e separatismos.",
+      "description": "Conceitos de Estado, nação e território, nacionalidade e apatridia, ordem mundial pós-Guerra Fria, organismos multilaterais e conflitos contemporâneos."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "geo-orientacao-coordenadas-fusos",
+      "name": "Orientação, Coordenadas Geográficas e Fusos Horários",
+      "axisSlug": "geo-cartografia",
+      "level": 1,
+      "inepSlice": "Coordenadas geográficas e fusos horários",
+      "description": "Pontos cardeais, latitude e longitude, paralelos e meridianos, cálculo de fusos horários e horário de verão.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-escala-cartografica",
+      "name": "Escala Cartográfica",
+      "axisSlug": "geo-cartografia",
+      "level": 1,
+      "inepSlice": "Escalas cartográficas",
+      "description": "Escala numérica e gráfica, conversão de unidades (cm para km), relação entre escala grande/pequena e nível de detalhamento.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-projecoes-mapas-tematicos",
+      "name": "Projeções Cartográficas e Mapas Temáticos",
+      "axisSlug": "geo-cartografia",
+      "level": 2,
+      "inepSlice": "Projeções cartográficas e leitura de representações espaciais",
+      "description": "Projeções cilíndrica, cônica e azimutal (Mercator, Peters), distorções e ideologia nos mapas, anamorfoses e leitura de mapas temáticos.",
+      "prerequisites": ["geo-orientacao-coordenadas-fusos"],
+      "related": ["geo-escala-cartografica"]
+    },
+    {
+      "slug": "geo-geotecnologias",
+      "name": "Sensoriamento Remoto, GPS e SIG",
+      "axisSlug": "geo-cartografia",
+      "level": 2,
+      "inepSlice": "Novas tecnologias de representação espacial",
+      "description": "Imagens de satélite, sistemas de posicionamento global, sistemas de informação geográfica e seus usos no monitoramento ambiental e urbano.",
+      "prerequisites": ["geo-projecoes-mapas-tematicos"],
+      "related": []
+    },
+    {
+      "slug": "geo-estrutura-terra-tectonica",
+      "name": "Estrutura Interna da Terra e Tectônica de Placas",
+      "axisSlug": "geo-dinamica-natural",
+      "level": 1,
+      "inepSlice": "Estrutura geológica e tectônica de placas",
+      "description": "Camadas da Terra, deriva continental, limites convergentes, divergentes e transformantes, terremotos, vulcanismo e dobramentos modernos.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-rochas-recursos-minerais",
+      "name": "Rochas, Estruturas Geológicas e Recursos Minerais",
+      "axisSlug": "geo-dinamica-natural",
+      "level": 2,
+      "inepSlice": "Estrutura geológica e recursos minerais",
+      "description": "Rochas ígneas, sedimentares e metamórficas, escudos cristalinos (jazidas metálicas) e bacias sedimentares (combustíveis fósseis e aquíferos), mineração no Brasil.",
+      "prerequisites": ["geo-estrutura-terra-tectonica"],
+      "related": []
+    },
+    {
+      "slug": "geo-relevo-agentes",
+      "name": "Relevo: Agentes Internos e Externos",
+      "axisSlug": "geo-dinamica-natural",
+      "level": 2,
+      "inepSlice": "Agentes internos e externos de formação do relevo",
+      "description": "Tectonismo e vulcanismo versus intemperismo e erosão, formas de relevo, classificação do relevo brasileiro (Ab'Sáber, Ross) e ocupação humana.",
+      "prerequisites": ["geo-estrutura-terra-tectonica"],
+      "related": []
+    },
+    {
+      "slug": "geo-solos-formacao-degradacao",
+      "name": "Solos: Formação, Uso e Degradação",
+      "axisSlug": "geo-dinamica-natural",
+      "level": 2,
+      "inepSlice": "Formação e degradação dos solos",
+      "description": "Pedogênese, horizontes do solo, erosão, lixiviação, laterização, salinização, desertificação, voçorocas e práticas de conservação.",
+      "prerequisites": ["geo-rochas-recursos-minerais"],
+      "related": ["geo-relevo-agentes", "geo-dinamica-atmosferica"]
+    },
+    {
+      "slug": "geo-dinamica-atmosferica",
+      "name": "Dinâmica Atmosférica: Fatores e Elementos do Clima",
+      "axisSlug": "geo-clima-agua-biomas",
+      "level": 1,
+      "inepSlice": "Dinâmica atmosférica, fatores e elementos do clima",
+      "description": "Latitude, altitude, continentalidade, maritimidade, massas de ar, radiação solar, nebulosidade, pluviosidade e fenômenos como El Niño.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-climas-brasil-mundo",
+      "name": "Tipos Climáticos do Brasil e do Mundo",
+      "axisSlug": "geo-clima-agua-biomas",
+      "level": 2,
+      "inepSlice": "Tipos climáticos",
+      "description": "Climas equatorial, tropical, semiárido, subtropical e outros; leitura de climogramas e relação entre clima e atividades humanas.",
+      "prerequisites": ["geo-dinamica-atmosferica"],
+      "related": []
+    },
+    {
+      "slug": "geo-ciclo-hidrologico-bacias",
+      "name": "Ciclo Hidrológico e Bacias Hidrográficas",
+      "axisSlug": "geo-clima-agua-biomas",
+      "level": 1,
+      "inepSlice": "Ciclo hidrológico e bacias hidrográficas",
+      "description": "Evaporação, infiltração, escoamento superficial, aquíferos, regimes fluviais e as grandes bacias hidrográficas brasileiras.",
+      "prerequisites": [],
+      "related": ["geo-dinamica-atmosferica"]
+    },
+    {
+      "slug": "geo-biomas-dominios-morfoclimaticos",
+      "name": "Biomas e Domínios Morfoclimáticos Brasileiros",
+      "axisSlug": "geo-clima-agua-biomas",
+      "level": 2,
+      "inepSlice": "Biomas e domínios morfoclimáticos",
+      "description": "Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal: interação entre clima, relevo, solo e vegetação, e saberes tradicionais sobre a paisagem.",
+      "prerequisites": ["geo-climas-brasil-mundo", "geo-relevo-agentes"],
+      "related": []
+    },
+    {
+      "slug": "geo-semiarido-politicas-hidricas",
+      "name": "Semiárido Nordestino, Secas e Políticas Hídricas",
+      "axisSlug": "geo-clima-agua-biomas",
+      "level": 3,
+      "inepSlice": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "description": "Irregularidade pluviométrica, açudagem, transposição do São Francisco, indústria da seca e tecnologias de convivência com o semiárido.",
+      "prerequisites": ["geo-biomas-dominios-morfoclimaticos", "geo-ciclo-hidrologico-bacias"],
+      "related": []
+    },
+    {
+      "slug": "geo-fontes-energia-matriz",
+      "name": "Fontes de Energia e Matriz Energética",
+      "axisSlug": "geo-questao-ambiental",
+      "level": 1,
+      "inepSlice": "Fontes de energia e matriz energética",
+      "description": "Fontes renováveis (hídrica, solar, eólica, biomassa) e não renováveis (petróleo, carvão, gás, nuclear), potencial regional e impactos socioambientais.",
+      "prerequisites": [],
+      "related": ["geo-dinamica-atmosferica", "geo-rochas-recursos-minerais"]
+    },
+    {
+      "slug": "geo-impactos-ambientais-urbanos",
+      "name": "Problemas Ambientais Urbanos",
+      "axisSlug": "geo-questao-ambiental",
+      "level": 2,
+      "inepSlice": "Problemas ambientais urbanos",
+      "description": "Impermeabilização do solo, enchentes, ilhas de calor, inversão térmica, poluição, resíduos sólidos e saneamento básico.",
+      "prerequisites": ["geo-urbanizacao-exodo-rural", "geo-ciclo-hidrologico-bacias"],
+      "related": []
+    },
+    {
+      "slug": "geo-mudancas-climaticas-acordos",
+      "name": "Mudanças Climáticas e Conferências Ambientais",
+      "axisSlug": "geo-questao-ambiental",
+      "level": 2,
+      "inepSlice": "Mudanças climáticas globais e conferências ambientais",
+      "description": "Efeito estufa e aquecimento global, camada de ozônio, Rio-92, Protocolo de Kyoto, Acordo de Paris e desenvolvimento sustentável.",
+      "prerequisites": ["geo-dinamica-atmosferica"],
+      "related": ["geo-fontes-energia-matriz"]
+    },
+    {
+      "slug": "geo-desmatamento-conservacao",
+      "name": "Desmatamento, Queimadas e Conservação dos Biomas",
+      "axisSlug": "geo-questao-ambiental",
+      "level": 2,
+      "inepSlice": "Desmatamento e conservação",
+      "description": "Arco do desmatamento, queimadas, unidades de conservação, Código Florestal, biopirataria e populações tradicionais.",
+      "prerequisites": ["geo-biomas-dominios-morfoclimaticos"],
+      "related": ["geo-modernizacao-agricola-agronegocio"]
+    },
+    {
+      "slug": "geo-demografia-transicao",
+      "name": "Dinâmica Demográfica e Transição Demográfica",
+      "axisSlug": "geo-populacao-urbano",
+      "level": 1,
+      "inepSlice": "Dinâmica demográfica",
+      "description": "Natalidade, mortalidade, fecundidade, transição demográfica, pirâmides etárias, envelhecimento e bônus demográfico.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-migracoes-refugiados",
+      "name": "Migrações, Refugiados e Apátridas",
+      "axisSlug": "geo-populacao-urbano",
+      "level": 2,
+      "inepSlice": "Fluxos migratórios",
+      "description": "Migrações internas e internacionais, êxodo rural, migração de retorno, refugiados, apátridas, xenofobia e políticas migratórias.",
+      "prerequisites": ["geo-demografia-transicao"],
+      "related": ["geo-estado-nacao-territorio"]
+    },
+    {
+      "slug": "geo-urbanizacao-exodo-rural",
+      "name": "Urbanização, Êxodo Rural e Rede Urbana",
+      "axisSlug": "geo-populacao-urbano",
+      "level": 2,
+      "inepSlice": "Urbanização e rede urbana",
+      "description": "Urbanização acelerada no Brasil, êxodo rural, macrocefalia urbana, hierarquia e rede urbana, conurbação e megalópoles.",
+      "prerequisites": ["geo-migracoes-refugiados"],
+      "related": []
+    },
+    {
+      "slug": "geo-metropolizacao-mobilidade",
+      "name": "Metropolização, Mobilidade Urbana e Movimento Pendular",
+      "axisSlug": "geo-populacao-urbano",
+      "level": 3,
+      "inepSlice": "Metropolização e mobilidade urbana",
+      "description": "Regiões metropolitanas, movimento pendular casa-trabalho, transporte público, tempo de deslocamento e desigualdade no acesso à cidade.",
+      "prerequisites": ["geo-urbanizacao-exodo-rural"],
+      "related": []
+    },
+    {
+      "slug": "geo-segregacao-direito-cidade",
+      "name": "Segregação Socioespacial, Moradia e Direito à Cidade",
+      "axisSlug": "geo-populacao-urbano",
+      "level": 3,
+      "inepSlice": "Segregação socioespacial",
+      "description": "Periferização, favelas, especulação imobiliária, gentrificação, movimentos de luta por moradia, função social da propriedade e Estatuto da Cidade.",
+      "prerequisites": ["geo-urbanizacao-exodo-rural"],
+      "related": ["geo-metropolizacao-mobilidade"]
+    },
+    {
+      "slug": "geo-estrutura-fundiaria-reforma-agraria",
+      "name": "Estrutura Fundiária, Conflitos no Campo e Reforma Agrária",
+      "axisSlug": "geo-espaco-agrario",
+      "level": 1,
+      "inepSlice": "Estrutura fundiária e reforma agrária",
+      "description": "Latifúndio e minifúndio, Lei de Terras, grilagem, conflitos agrários, MST, assentamentos e terras indígenas e quilombolas.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-modernizacao-agricola-agronegocio",
+      "name": "Modernização Agrícola, Agronegócio e Fronteira Agrícola",
+      "axisSlug": "geo-espaco-agrario",
+      "level": 2,
+      "inepSlice": "Modernização agrícola e agronegócio",
+      "description": "Revolução Verde, mecanização, irrigação, monoculturas de exportação, complexos agroindustriais, expansão da fronteira agrícola e impactos ambientais.",
+      "prerequisites": [],
+      "related": ["geo-estrutura-fundiaria-reforma-agraria", "geo-solos-formacao-degradacao"]
+    },
+    {
+      "slug": "geo-agricultura-familiar-campo-cidade",
+      "name": "Agricultura Familiar, Segurança Alimentar e Relação Campo-Cidade",
+      "axisSlug": "geo-espaco-agrario",
+      "level": 2,
+      "inepSlice": "Agricultura familiar e relação campo-cidade",
+      "description": "Papel da agricultura familiar na produção de alimentos, Pronaf, PAA e mercados institucionais, segurança alimentar e interdependência campo-cidade.",
+      "prerequisites": ["geo-estrutura-fundiaria-reforma-agraria"],
+      "related": ["geo-modernizacao-agricola-agronegocio"]
+    },
+    {
+      "slug": "geo-industrializacao",
+      "name": "Industrialização Mundial e Brasileira",
+      "axisSlug": "geo-economia-globalizacao",
+      "level": 1,
+      "inepSlice": "Industrialização",
+      "description": "Revoluções industriais, fordismo e toyotismo, industrialização tardia brasileira, concentração e desconcentração industrial.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-divisao-internacional-trabalho",
+      "name": "Divisão Internacional do Trabalho e Desenvolvimento Desigual",
+      "axisSlug": "geo-economia-globalizacao",
+      "level": 2,
+      "inepSlice": "Divisão internacional do trabalho",
+      "description": "Centro e periferia, Norte-Sul, países emergentes, IDH, deterioração dos termos de troca e transnacionais.",
+      "prerequisites": ["geo-industrializacao"],
+      "related": []
+    },
+    {
+      "slug": "geo-globalizacao-redes",
+      "name": "Globalização, Redes e Meio Técnico-Científico-Informacional",
+      "axisSlug": "geo-economia-globalizacao",
+      "level": 2,
+      "inepSlice": "Globalização e redes técnicas",
+      "description": "Fluxos de capital, informação e mercadorias, economia em rede, revolução técnico-científica, neoliberalismo e novas tecnologias.",
+      "prerequisites": ["geo-industrializacao"],
+      "related": ["geo-divisao-internacional-trabalho"]
+    },
+    {
+      "slug": "geo-transportes-logistica",
+      "name": "Transportes, Logística e Circulação",
+      "axisSlug": "geo-economia-globalizacao",
+      "level": 2,
+      "inepSlice": "Transportes e circulação",
+      "description": "Matriz de transportes brasileira (predomínio rodoviário), intermodalidade, corredores de exportação e integração territorial.",
+      "prerequisites": [],
+      "related": ["geo-globalizacao-redes", "geo-industrializacao"]
+    },
+    {
+      "slug": "geo-blocos-economicos",
+      "name": "Blocos Econômicos e Comércio Internacional",
+      "axisSlug": "geo-economia-globalizacao",
+      "level": 3,
+      "inepSlice": "Blocos econômicos e comércio internacional",
+      "description": "Zona de livre comércio, união aduaneira (TEC), mercado comum e união econômica; Mercosul, União Europeia, USMCA, OMC e protecionismo.",
+      "prerequisites": ["geo-globalizacao-redes"],
+      "related": []
+    },
+    {
+      "slug": "geo-estado-nacao-territorio",
+      "name": "Estado, Nação, Território e Fronteiras",
+      "axisSlug": "geo-geopolitica",
+      "level": 1,
+      "inepSlice": "Estado, nação e território",
+      "description": "Conceitos de Estado, nação, território, soberania e fronteira; nacionalidade, cidadania e apatridia.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "geo-ordem-mundial-hegemonia",
+      "name": "Ordem Mundial, Hegemonia e Organismos Internacionais",
+      "axisSlug": "geo-geopolitica",
+      "level": 3,
+      "inepSlice": "Ordem mundial e organismos internacionais",
+      "description": "Ordem bipolar e multipolar, hegemonia estadunidense, ONU, FMI, Banco Mundial, OMC, OTAN e BRICS.",
+      "prerequisites": ["geo-estado-nacao-territorio", "geo-globalizacao-redes"],
+      "related": []
+    },
+    {
+      "slug": "geo-conflitos-territoriais-nacionalismos",
+      "name": "Conflitos Territoriais, Nacionalismos e Separatismos",
+      "axisSlug": "geo-geopolitica",
+      "level": 3,
+      "inepSlice": "Conflitos territoriais e nacionalismos",
+      "description": "Disputas territoriais, questões étnico-nacionais, separatismos, anexação da Crimeia, Oriente Médio e conflitos na África.",
+      "prerequisites": ["geo-estado-nacao-territorio"],
+      "related": ["geo-ordem-mundial-hegemonia", "geo-migracoes-refugiados"]
+    }
+  ]
+}
+
