@@ -1,0 +1,327 @@
+{
+  "area": "CH",
+  "discipline": "Filosofia",
+  "source": "Matriz de Referência ENEM / INEP — Ciências Humanas e suas Tecnologias (Filosofia)",
+  "rootNode": {
+    "slug": "filosofia-geral",
+    "name": "Filosofia",
+    "level": 1,
+    "description": "Componente curricular de Filosofia da área de Ciências Humanas e suas Tecnologias do ENEM, abrangendo a reflexão crítica sobre as origens do pensamento racional, teoria do conhecimento, ética, filosofia política, estética e crítica contemporânea da cultura e do poder."
+  },
+  "axes": [
+    {
+      "slug": "fil-eixo-antiga",
+      "name": "Origens da Filosofia e Pensamento Clássico Grego",
+      "level": 1,
+      "inepReference": "O surgimento da filosofia na Grécia Antiga: a passagem do mito ao logos. A pólis grega, o debate público e os pré-socráticos. O período clássico: sofistas, Sócrates, Platão e Aristóteles.",
+      "description": "Nascimento do pensamento racional, cosmologias pré-socráticas, retórica sofística, maiêutica socrática, idealismo platônico e empirismo/sistemática aristotélica."
+    },
+    {
+      "slug": "fil-eixo-helenismo-medieval",
+      "name": "Filosofia Helenística e Medieval",
+      "level": 1,
+      "inepReference": "As escolas helenísticas e a busca da ataraxia: estoicismo, epicurismo e ceticismo. A filosofia medieval: a relação entre fé e razão na Patrística (Santo Agostinho) e na Escolástica (São Tomás de Aquino).",
+      "description": "A arte de viver no helenismo, serenidade da alma (ataraxia), e as sínteses medievais entre a teologia cristã e a herança greco-romana."
+    },
+    {
+      "slug": "fil-eixo-teoria-conhecimento",
+      "name": "Teoria do Conhecimento, Ciência e Fenomenologia",
+      "level": 1,
+      "inepReference": "A questão do conhecimento na modernidade: racionalismo, empirismo e o criticismo kantiano. A epistemologia e a filosofia da ciência contemporânea. Fenomenologia e percepção.",
+      "description": "Investigação sobre as fontes, limites e validade do conhecimento humano, o método científico e as formas sensíveis e intuitivas da percepção."
+    },
+    {
+      "slug": "fil-eixo-politica-estado",
+      "name": "Filosofia Política, Contratualismo e Estado de Direito",
+      "level": 1,
+      "inepReference": "O pensamento político moderno e contemporâneo: realismo político maquiaveliano, as teorias contratualistas (Hobbes, Locke, Rousseau), o liberalismo político, o Estado de Direito e as teorias democráticas.",
+      "description": "Reflexão sobre a legitimidade do poder político, a origem do Estado civil, cidadania, direitos fundamentais, soberania popular e ação democrática no espaço público."
+    },
+    {
+      "slug": "fil-eixo-etica-moral",
+      "name": "Ética, Filosofia Moral e Existência",
+      "level": 1,
+      "inepReference": "Os fundamentos da moral e as correntes éticas: ética das virtudes aristotélica, ética do dever kantiana, utilitarismo, niilismo nietzschiano e existencialismo.",
+      "description": "Investigação sobre o bem, o dever, a felicidade, a responsabilidade individual, a liberdade e a crítica dos valores morais tradicionais."
+    },
+    {
+      "slug": "fil-eixo-contemporanea-poder-estetica",
+      "name": "Filosofia Contemporânea: Cultura, Poder e Estética",
+      "level": 1,
+      "inepReference": "A crítica da razão e da modernidade: a Escola de Frankfurt (razão instrumental e indústria cultural). As relações de poder, biopolítica e disciplina (Michel Foucault). Linguagem, discurso e ação política (Hannah Arendt). Estética e filosofia da arte.",
+      "description": "Desdobramentos críticos do século XX e XXI: teoria crítica, microfísica do poder, instituições disciplinares, espaço público e reflexão estética."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "fil-mito-logos-nascimento",
+      "name": "Do Mito ao Logos: O Nascimento da Filosofia na Grécia",
+      "axisSlug": "fil-eixo-antiga",
+      "level": 1,
+      "inepSlice": "A passagem da narrativa mítica cosmogônica para o pensamento racional explicativo",
+      "description": "A ruptura e continuidade entre mitologia e filosofia; o papel das cidades-Estado jônicas, o comércio marítimo, a moeda, a escrita alfabética e o espaço público da ágora.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "fil-pre-socraticos-cosmologia",
+      "name": "Pré-Socráticos e a Busca pela Arché Cosmológica",
+      "axisSlug": "fil-eixo-antiga",
+      "level": 1,
+      "inepSlice": "Investigação da natureza (physis) e o princípio primordial ordenador (arché)",
+      "description": "Filósofos monistas (Tales, Anaximandro, Anaxímenes), a tensão entre mobilismo (Heráclito) e imobilismo (Parmênides), e os modelos pluralistas (Empédocles e os quatro elementos movidos por Amor e Ódio; o atomismo de Demócrito).",
+      "prerequisites": ["fil-mito-logos-nascimento"],
+      "related": []
+    },
+    {
+      "slug": "fil-sofistas-socratica-polis",
+      "name": "Os Sofistas, Sócrates e o Debate Político na Pólis",
+      "axisSlug": "fil-eixo-antiga",
+      "level": 2,
+      "inepSlice": "O período antropológico: a retórica dos sofistas, o método socrático e a democracia ateniense",
+      "description": "A virada humanista da filosofia com os sofistas (ensino da oratória, relativismo e convenção das leis) e Sócrates (ironia, maiêutica, busca da verdade universal e crítica à falsa sabedoria).",
+      "prerequisites": ["fil-mito-logos-nascimento"],
+      "related": ["fil-pre-socraticos-cosmologia"]
+    },
+    {
+      "slug": "fil-platao-idealismo-politica",
+      "name": "Platão: Teoria das Ideias, Conhecimento e a Cidade Justa",
+      "axisSlug": "fil-eixo-antiga",
+      "level": 2,
+      "inepSlice": "O mundo inteligível e o mundo sensível; o mito da caverna e o governo dos filósofos",
+      "description": "Dualismo platônico (sensível versus inteligível), dialética ascendente, reminiscência e a proposta política da República governada pelo rei-filósofo.",
+      "prerequisites": ["fil-sofistas-socratica-polis"],
+      "related": []
+    },
+    {
+      "slug": "fil-aristoteles-metafisica-politica",
+      "name": "Aristóteles: Metafísica, Ética e o Animal Político",
+      "axisSlug": "fil-eixo-antiga",
+      "level": 2,
+      "inepSlice": "A crítica ao dualismo platônico; o ser humano como animal político (zoon politikon)",
+      "description": "Hilemorfismo (matéria e forma), ato e potência, quatro causas, felicidade (eudaimonia), justa medida e a sociabilidade natural do homem.",
+      "prerequisites": ["fil-platao-idealismo-politica"],
+      "related": []
+    },
+    {
+      "slug": "fil-helenismo-etica-vivencia",
+      "name": "Filosofia Helenística: Estoicismo, Epicurismo e a Arte do Bem Viver",
+      "axisSlug": "fil-eixo-helenismo-medieval",
+      "level": 2,
+      "inepSlice": "A busca da felicidade individual (ataraxia) e a conduta ética perante a finitude e o sofrimento",
+      "description": "O estoicismo (Sêneca, Epicteto, Marco Aurélio: conformidade à razão cósmica, serenidade perante a morte e moderação das paixões), o epicurismo (prazer moderado e ausência de dor) e o ceticismo pirrônico (suspensão do juízo).",
+      "prerequisites": ["fil-aristoteles-metafisica-politica"],
+      "related": []
+    },
+    {
+      "slug": "fil-patristica-agostinho-fe-razao",
+      "name": "Patrística e Santo Agostinho: Fé, Razão e Livre-Arbítrio",
+      "axisSlug": "fil-eixo-helenismo-medieval",
+      "level": 2,
+      "inepSlice": "A relação entre fé cristã e razão filosófica; iluminação divina e o problema do mal",
+      "description": "A conciliação entre o neoplatonismo e a teologia cristã, a teoria da iluminação divina, a concepção de tempo psicológico e a doutrina do livre-arbítrio.",
+      "prerequisites": ["fil-platao-idealismo-politica"],
+      "related": ["fil-helenismo-etica-vivencia"]
+    },
+    {
+      "slug": "fil-escolastica-aquino-cinco-vias",
+      "name": "Escolástica e São Tomás de Aquino: Fé, Razão e Aristotelismo",
+      "axisSlug": "fil-eixo-helenismo-medieval",
+      "level": 2,
+      "inepSlice": "O pensamento escolástico medieval; as cinco vias da demonstração racional da existência de Deus",
+      "description": "A recepção e cristianização da filosofia aristotélica no século XIII, a autonomia relativa da razão em harmonia com a fé e as cinco vias tomistas da cosmologia racional.",
+      "prerequisites": ["fil-aristoteles-metafisica-politica"],
+      "related": ["fil-patristica-agostinho-fe-razao"]
+    },
+    {
+      "slug": "fil-racionalismo-cartesiano",
+      "name": "Racionalismo Moderno e a Dúvida Metódica de Descartes",
+      "axisSlug": "fil-eixo-teoria-conhecimento",
+      "level": 2,
+      "inepSlice": "A busca por fundamentos indubitáveis para a ciência; o método cartesiano e o cogito ergo sum",
+      "description": "A dúvida hiperbólica como método investigativo, a superação do ceticismo, o cogito como primeira certeza e o dualismo corpo-mente (res cogitans e res extensa).",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "fil-empirismo-locke-hume",
+      "name": "Empirismo Moderno: Experiência, Tábula Rasa e Crítica da Causalidade",
+      "axisSlug": "fil-eixo-teoria-conhecimento",
+      "level": 2,
+      "inepSlice": "A origem sensível das ideias; Locke e a tábula rasa; Hume e a crítica ao princípio de causalidade",
+      "description": "A refutação das ideias inatas, o conhecimento fundado nos sentidos e reflexão (Locke) e o ceticismo de Hume em relação à causalidade necessária e ao hábito psicológico.",
+      "prerequisites": [],
+      "related": ["fil-racionalismo-cartesiano"]
+    },
+    {
+      "slug": "fil-kant-criticismo-epistemologia",
+      "name": "Immanuel Kant e o Criticismo: Fenômeno, Númeno e Juízos Sintéticos a Priori",
+      "axisSlug": "fil-eixo-teoria-conhecimento",
+      "level": 3,
+      "inepSlice": "A revolução copernicana na filosofia e a síntese entre racionalismo e empirismo",
+      "description": "A distinção entre juízos analíticos e sintéticos, formas puras da sensibilidade (espaço e tempo), categorias do entendimento e os limites do conhecimento ao mundo dos fenômenos.",
+      "prerequisites": ["fil-racionalismo-cartesiano", "fil-empirismo-locke-hume"],
+      "related": []
+    },
+    {
+      "slug": "fil-filosofia-ciencia-epistemologia",
+      "name": "Filosofia da Ciência Contemporânea: Popper, Kuhn e o Método Científico",
+      "axisSlug": "fil-eixo-teoria-conhecimento",
+      "level": 3,
+      "inepSlice": "Critérios de demarcação científica; falseabilidade de Popper e revoluções paradigmáticas de Kuhn",
+      "description": "O problema da indução, o critério popperiano de falseabilidade contra o positivismo lógico e a estrutura das revoluções científicas por mudanças de paradigma de Thomas Kuhn.",
+      "prerequisites": ["fil-kant-criticismo-epistemologia"],
+      "related": []
+    },
+    {
+      "slug": "fil-fenomenologia-percepcao-estetica",
+      "name": "Fenomenologia, Teoria da Percepção e Saberes da Sensibilidade",
+      "axisSlug": "fil-eixo-teoria-conhecimento",
+      "level": 3,
+      "inepSlice": "A volta às coisas mesmas: intencionalidade da consciência e o corpo próprio percipiente",
+      "description": "A fenomenologia de Husserl e Merleau-Ponty: o primado da percepção corporal, a crítica ao intelectualismo puro e a arte/imagem como forma autêntica de pensamento e conhecimento sensível.",
+      "prerequisites": ["fil-kant-criticismo-epistemologia"],
+      "related": []
+    },
+    {
+      "slug": "fil-maquiavel-realismo-politico",
+      "name": "Nicolau Maquiavel e a Autonomia da Política",
+      "axisSlug": "fil-eixo-politica-estado",
+      "level": 2,
+      "inepSlice": "A fundação da ciência política moderna; a separação entre ética religiosa e ação política",
+      "description": "A verdade efetiva das coisas (verità effettuale), o equilíbrio dinâmico entre virtù e fortuna, a conquista e conservação do poder e a finalidade da estabilidade do Estado.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "fil-contratualismo-hobbes-locke-rousseau",
+      "name": "O Contratualismo Moderno: Hobbes, Locke e Rousseau",
+      "axisSlug": "fil-eixo-politica-estado",
+      "level": 2,
+      "inepSlice": "Estado de natureza, pacto social e fundamentos da legitimidade do soberano",
+      "description": "As diferentes formulações do contrato social: absolutismo securitário de Hobbes, liberalismo jusnaturalista de Locke (propriedade, vida e liberdade) e soberania popular/vontade geral de Rousseau.",
+      "prerequisites": ["fil-maquiavel-realismo-politico"],
+      "related": []
+    },
+    {
+      "slug": "fil-estado-direito-democracia",
+      "name": "Estado de Direito, Separação de Poderes e Teoria Democrática",
+      "axisSlug": "fil-eixo-politica-estado",
+      "level": 3,
+      "inepSlice": "Eliminação do arbítrio nos poderes públicos; império da lei e constitucionalismo",
+      "description": "A tripartição dos poderes em Montesquieu, a submissão dos governantes à lei (Estado de Direito), o combate ao arbítrio, o pensamento de Norberto Bobbio e as garantias de direitos civis e eleições livres.",
+      "prerequisites": ["fil-contratualismo-hobbes-locke-rousseau"],
+      "related": []
+    },
+    {
+      "slug": "fil-habermas-esfera-publica-discurso",
+      "name": "Jürgen Habermas: Agir Comunicativo e Esfera Pública",
+      "axisSlug": "fil-eixo-politica-estado",
+      "level": 3,
+      "inepSlice": "A ética do discurso e a democracia deliberativa como horizonte de racionalidade comunicativa",
+      "description": "A distinção entre razão instrumental e razão comunicativa, a situação ideal de fala, a busca do consenso fundamentado em argumentos e a centralidade da esfera pública na democracia.",
+      "prerequisites": ["fil-estado-direito-democracia"],
+      "related": []
+    },
+    {
+      "slug": "fil-arendt-politica-espaco-publico",
+      "name": "Hannah Arendt: Condição Humana, Ação Política e o Espaço do Discurso",
+      "axisSlug": "fil-eixo-politica-estado",
+      "level": 3,
+      "inepSlice": "A pluralidade humana como condição de toda vida política; o discurso e a ação no espaço público",
+      "description": "A vita activa (labor, trabalho e ação), a política como manifestação da pluralidade entre iguais, a linguagem/discurso como fundadora da sociabilidade cívica e a crítica aos totalitarismos e à banalidade do mal.",
+      "prerequisites": ["fil-sofistas-socratica-polis", "fil-estado-direito-democracia"],
+      "related": ["fil-habermas-esfera-publica-discurso"]
+    },
+    {
+      "slug": "fil-etica-virtudes-aristoteles",
+      "name": "Ética das Virtudes e a Busca da Felicidade em Aristóteles",
+      "axisSlug": "fil-eixo-etica-moral",
+      "level": 2,
+      "inepSlice": "A virtude moral como hábito racional e mediania entre excesso e carência",
+      "description": "A finalidade das ações humanas (teleologia), a eudaimonia como bem supremo, a teoria do meio-termo (justa medida) e a prudência (phrónesis) na deliberação moral.",
+      "prerequisites": ["fil-aristoteles-metafisica-politica"],
+      "related": []
+    },
+    {
+      "slug": "fil-etica-dever-kant",
+      "name": "A Ética do Dever e o Imperativo Categórico de Kant",
+      "axisSlug": "fil-eixo-etica-moral",
+      "level": 2,
+      "inepSlice": "A deontologia kantiana: a boa vontade incondicional e o imperativo categórico",
+      "description": "A moral fundada na razão pura prática, a distinção entre imperativo hipotético e categórico, o homem como fim em si mesmo e a autonomia da vontade perante inclinações sensíveis.",
+      "prerequisites": ["fil-kant-criticismo-epistemologia"],
+      "related": ["fil-etica-virtudes-aristoteles"]
+    },
+    {
+      "slug": "fil-utilitarismo-bentham-mill",
+      "name": "Utilitarismo: Consequencialismo e o Princípio da Máxima Felicidade",
+      "axisSlug": "fil-eixo-etica-moral",
+      "level": 2,
+      "inepSlice": "A moral utilitária: o bem definido pelo cálculo de bem-estar para o maior número de indivíduos",
+      "description": "O hedonismo quantitativo de Bentham e qualitativo de John Stuart Mill, a moralidade avaliada pelas consequências das ações e os debates sobre justiça distributiva.",
+      "prerequisites": ["fil-empirismo-locke-hume"],
+      "related": ["fil-etica-dever-kant"]
+    },
+    {
+      "slug": "fil-nietzsche-critica-moral",
+      "name": "Friedrich Nietzsche: Genealogia da Moral, Niilismo e Vontade de Potência",
+      "axisSlug": "fil-eixo-etica-moral",
+      "level": 3,
+      "inepSlice": "A crítica radical à tradição socrático-cristã e a transvaloração de todos os valores",
+      "description": "A moral de senhores versus a moral de escravos (ressentimento), a proclamação da morte de Deus, o niilismo e a afirmação da vida pela vontade de potência e eterno retorno.",
+      "prerequisites": ["fil-etica-dever-kant"],
+      "related": []
+    },
+    {
+      "slug": "fil-existencialismo-liberdade-sartre",
+      "name": "Existencialismo: A Liberdade e a Responsabilidade em Sartre e Beauvoir",
+      "axisSlug": "fil-eixo-etica-moral",
+      "level": 3,
+      "inepSlice": "A existência precede a essência: a angústia da escolha e o engajamento ético",
+      "description": "O ser humano condenado à liberdade, a recusa à má-fé e a determinismos biológicos ou teológicos, a construção social do sujeito em Simone de Beauvoir.",
+      "prerequisites": ["fil-nietzsche-critica-moral"],
+      "related": []
+    },
+    {
+      "slug": "fil-marx-ideologia-alienacao",
+      "name": "Materialismo Histórico, Alienação e Crítica da Ideologia",
+      "axisSlug": "fil-eixo-contemporanea-poder-estetica",
+      "level": 2,
+      "inepSlice": "A crítica filosófica às relações sociais de produção e a determinação material da consciência",
+      "description": "A inversão dialética do idealismo hegeliano, o conceito de alienação do trabalhador, a estrutura material (infraestrutura) e as formas de consciência ideológica (superestrutura).",
+      "prerequisites": ["fil-contratualismo-hobbes-locke-rousseau"],
+      "related": []
+    },
+    {
+      "slug": "fil-escola-frankfurt-razao-instrumental",
+      "name": "Escola de Frankfurt: Razão Instrumental e Indústria Cultural",
+      "axisSlug": "fil-eixo-contemporanea-poder-estetica",
+      "level": 3,
+      "inepSlice": "A crítica à racionalidade técnica dominadora e a mercantilização da produção cultural",
+      "description": "Adorno e Horkheimer na Dialética do Esclarecimento: a transformação da razão libertadora em razão instrumental tecnocrática; a Indústria Cultural e a padronização das consciências.",
+      "prerequisites": ["fil-kant-criticismo-epistemologia", "fil-marx-ideologia-alienacao"],
+      "related": []
+    },
+    {
+      "slug": "fil-foucault-poder-disciplina",
+      "name": "Michel Foucault: Sociedade Disciplinar, Biopolítica e Microfísica do Poder",
+      "axisSlug": "fil-eixo-contemporanea-poder-estetica",
+      "level": 3,
+      "inepSlice": "As técnicas de controle dos corpos e populações: do suplício soberano ao panoptismo e biopoder",
+      "description": "A transição da exclusão/rejeição (modelo da lepra) para o quadriculamento e vigilância disciplinar (modelo da peste); o panóptico, a normalização dos corpos e o governo das populações (biopolítica).",
+      "prerequisites": ["fil-marx-ideologia-alienacao"],
+      "related": ["fil-escola-frankfurt-razao-instrumental"]
+    },
+    {
+      "slug": "fil-estetica-filosofia-arte",
+      "name": "Estética e Filosofia da Arte: Juízo de Gosto, Belo e Expressão",
+      "axisSlug": "fil-eixo-contemporanea-poder-estetica",
+      "level": 2,
+      "inepSlice": "A reflexão sobre a sensibilidade estética, o estatuto da obra de arte e as linguagens artísticas",
+      "description": "O conceito clássico do belo e da mímesis em Platão e Aristóteles, o juízo estético e o desinteresse em Kant, e a arte como forma de expressão autônoma, crítica social e desvelamento da verdade.",
+      "prerequisites": ["fil-platao-idealismo-politica"],
+      "related": ["fil-fenomenologia-percepcao-estetica"]
+    }
+  ]
+}

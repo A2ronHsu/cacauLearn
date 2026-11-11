@@ -1,0 +1,71 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CH",
+  "discipline": "Filosofia",
+  "items": [
+    {
+      "originalNumber": 46,
+      "primaryTopicSlug": "fil-pre-socraticos-cosmologia",
+      "secondaryTopicSlugs": ["fil-mito-logos-nascimento"],
+      "competencyCode": "C1",
+      "skillCode": "H1",
+      "difficulty": "EASY",
+      "rationale": "A reflexão de Empédocles sobre os quatro elementos materiais movidos pelas forças de atração e repulsão (Amor e Ódio) constitui um modelo cosmológico pluralista racional sobre a origem e ordem do universo (discussão cosmogônica). Distratores como 'explicação mitológica' erram ao desconsiderar a ruptura racional pré-socrática; 'transcende ao mundo sensível' confunde com o platonismo."
+    },
+    {
+      "originalNumber": 48,
+      "primaryTopicSlug": "fil-helenismo-etica-vivencia",
+      "secondaryTopicSlugs": ["fil-etica-virtudes-aristoteles"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "Sêneca, expoente do estoicismo romano, ilustra a ataraxia e a serenidade da alma diante da morte como fruto do domínio racional sobre as perturbações e medos corporais (moderação das paixões). O distrator 'exaltação do sofrimento' confunde conformidade racional e firmeza com conduta masoquista."
+    },
+    {
+      "originalNumber": 53,
+      "primaryTopicSlug": "fil-fenomenologia-percepcao-estetica",
+      "secondaryTopicSlugs": ["fil-estetica-filosofia-arte"],
+      "competencyCode": "C1",
+      "skillCode": "H4",
+      "difficulty": "MEDIUM",
+      "rationale": "A fenomenologia da percepção (Merleau-Ponty) e a reflexão estética cinematográfica convergem ao demonstrar que o olhar e as imagens sensíveis operam como pensamento visual autônomo, configurando a experiência sensorial como legítima forma de conhecimento. Distratores subordinam indevidamente a arte como mera 'auxiliar' da razão lógica abstrata."
+    },
+    {
+      "originalNumber": 57,
+      "primaryTopicSlug": "fil-sofistas-socratica-polis",
+      "secondaryTopicSlugs": ["fil-mito-logos-nascimento"],
+      "competencyCode": "C1",
+      "skillCode": "H1",
+      "difficulty": "MEDIUM",
+      "rationale": "Conforme a tese de Jean-Pierre Vernant, o desenvolvimento da pólis e do espaço público democrático exigiu o aprimoramento da oratória e do convencimento na ágora, papel exercido historicamente pelos sofistas com o ensino profissional da retórica. Estoicos e epicuristas pertencem ao helenismo posterior; poetas rapsodos preservavam narrativas míticas tradicionais."
+    },
+    {
+      "originalNumber": 64,
+      "primaryTopicSlug": "fil-estado-direito-democracia",
+      "secondaryTopicSlugs": ["fil-contratualismo-hobbes-locke-rousseau"],
+      "competencyCode": "C5",
+      "skillCode": "H23",
+      "difficulty": "EASY",
+      "rationale": "O princípio fundamental do Estado de Direito é o império da lei e a abolição do arbítrio dos governantes perante os cidadãos; a supressão de eleições livres de representantes anula o controle constitucional e submete a sociedade à vontade despótica do governante. Regulamentar trabalho ou prover assistência constitui atuação legal prevista em regimes democráticos."
+    },
+    {
+      "originalNumber": 76,
+      "primaryTopicSlug": "fil-foucault-poder-disciplina",
+      "secondaryTopicSlugs": ["fil-escola-frankfurt-razao-instrumental"],
+      "competencyCode": "C5",
+      "skillCode": "H21",
+      "difficulty": "MEDIUM",
+      "rationale": "Em 'Vigiar e Punir', Michel Foucault contrasta o exílio medieval da lepra com a quarentena esquadrinhada da peste, modelo da sociedade disciplinar moderna, estruturada na observação detalhada, registro, classificação e adestramento normatizador dos corpos. Distratores sugerem 'banimento de repressão' ou 'flexibilização', opostos ao controle minucioso descrito."
+    },
+    {
+      "originalNumber": 88,
+      "primaryTopicSlug": "fil-arendt-politica-espaco-publico",
+      "secondaryTopicSlugs": ["fil-sofistas-socratica-polis", "fil-habermas-esfera-publica-discurso"],
+      "competencyCode": "C5",
+      "skillCode": "H24",
+      "difficulty": "MEDIUM",
+      "rationale": "Hannah Arendt afirma em 'A Condição Humana' que a política é a atualização da pluralidade humana no mundo comum, e o discurso partilhado entre interlocutores é o instrumento primordial de significação mútua e formação dos laços cívicos (construção da sociabilidade). Distratores sobre individualidade ou técnica recaem em dimensões pré-políticas da existência humana."
+    }
+  ]
+}
