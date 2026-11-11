@@ -98,6 +98,28 @@ export class PrismaGraphRepository implements IGraphRepository {
     });
   }
 
+  async pruneEdgesFromSources(
+    sourceTopicIds: string[],
+    keep: Pick<CreateTopicEdgeDTO, "sourceTopicId" | "targetTopicId" | "relationType">[]
+  ): Promise<number> {
+    if (sourceTopicIds.length === 0) return 0;
+
+    const keyOf = (e: { sourceTopicId: string; targetTopicId: string; relationType: string }) =>
+      `${e.sourceTopicId}|${e.targetTopicId}|${e.relationType}`;
+    const keepKeys = new Set(keep.map(keyOf));
+
+    const existing = await prisma.topicEdge.findMany({
+      where: { sourceTopicId: { in: sourceTopicIds } },
+      select: { id: true, sourceTopicId: true, targetTopicId: true, relationType: true },
+    });
+
+    const staleIds = existing.filter((e) => !keepKeys.has(keyOf(e))).map((e) => e.id);
+    if (staleIds.length === 0) return 0;
+
+    const { count } = await prisma.topicEdge.deleteMany({ where: { id: { in: staleIds } } });
+    return count;
+  }
+
   async getPrerequisites(topicId: string): Promise<TopicNode[]> {
     // If Source is PREREQUISITE_OF Target, then Source must be mastered before Target
     const edges = await prisma.topicEdge.findMany({

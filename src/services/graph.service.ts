@@ -2,6 +2,7 @@ import { z } from "zod";
 import type { IGraphRepository } from "../repositories/interfaces/graph.repository.interface.js";
 import type {
   ConceptNeighborhood,
+  CreateTopicEdgeDTO,
   CreateTopicNodeDTO,
   ExamArea,
   RelationType,
@@ -72,6 +73,7 @@ export interface SeedTaxonomyResult {
   subconceptEdges: number;
   prerequisiteEdges: number;
   relatedEdges: number;
+  staleEdgesPruned: number;
   maxPrerequisiteDepth: number;
 }
 
@@ -323,6 +325,10 @@ export class GraphService {
     let subconceptEdges = 0;
     let prerequisiteEdges = 0;
     let relatedEdges = 0;
+    const seededEdges: Pick<
+      CreateTopicEdgeDTO,
+      "sourceTopicId" | "targetTopicId" | "relationType"
+    >[] = [];
 
     for (const edge of compiled.edges) {
       const sourceTopicId = slugToId.get(edge.sourceSlug);
@@ -339,11 +345,19 @@ export class GraphService {
         relationType: edge.relationType,
         weight: edge.weight ?? 1.0,
       });
+      seededEdges.push({ sourceTopicId, targetTopicId, relationType: edge.relationType });
 
       if (edge.relationType === "SUBCONCEPT_OF") subconceptEdges++;
       else if (edge.relationType === "PREREQUISITE_OF") prerequisiteEdges++;
       else if (edge.relationType === "RELATED_TO") relatedEdges++;
     }
+
+    // Remove edges previously seeded from this taxonomy's nodes that are no longer declared,
+    // so the database graph always mirrors the JSON source of truth.
+    const staleEdgesPruned = await this.graphRepo.pruneEdgesFromSources(
+      [...slugToId.values()],
+      seededEdges
+    );
 
     return {
       area: doc.area,
@@ -352,6 +366,7 @@ export class GraphService {
       subconceptEdges,
       prerequisiteEdges,
       relatedEdges,
+      staleEdgesPruned,
       maxPrerequisiteDepth: compiled.maxPrerequisiteDepth,
     };
   }

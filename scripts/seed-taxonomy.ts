@@ -82,6 +82,7 @@ async function main() {
     console.log(`   SUBCONCEPT_OF edges:  ${result.subconceptEdges}`);
     console.log(`   PREREQUISITE_OF edges:${result.prerequisiteEdges}`);
     console.log(`   RELATED_TO edges:     ${result.relatedEdges}`);
+    console.log(`   Stale edges pruned:   ${result.staleEdgesPruned}`);
     console.log(`   Max DAG depth:        ${result.maxPrerequisiteDepth} hops\n`);
   }
 

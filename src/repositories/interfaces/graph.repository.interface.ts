@@ -45,6 +45,16 @@ export interface IGraphRepository {
   upsertEdge(dto: CreateTopicEdgeDTO): Promise<TopicEdge>;
 
   /**
+   * Delete edges originating from the given source topics that are NOT in the `keep` set.
+   * Used by taxonomy re-seeding so edges removed from a taxonomy file do not linger in the graph.
+   * Returns the number of deleted edges.
+   */
+  pruneEdgesFromSources(
+    sourceTopicIds: string[],
+    keep: Pick<CreateTopicEdgeDTO, "sourceTopicId" | "targetTopicId" | "relationType">[]
+  ): Promise<number>;
+
+  /**
    * Get direct prerequisites for a given concept (nodes that must be mastered first).
    */
   getPrerequisites(topicId: string): Promise<TopicNode[]>;
