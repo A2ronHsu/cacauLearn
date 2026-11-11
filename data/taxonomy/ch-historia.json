@@ -1,0 +1,415 @@
+{
+  "area": "CH",
+  "discipline": "História",
+  "source": "Matriz de Referência ENEM / INEP — Ciências Humanas e suas Tecnologias (Anexo: Objetos de Conhecimento), recorte de História",
+  "rootNode": {
+    "slug": "historia-geral",
+    "name": "História (Geral e do Brasil)",
+    "level": 1,
+    "description": "Componente curricular de História da área de Ciências Humanas e suas Tecnologias, abrangendo as sociedades antigas, medievais, modernas e contemporâneas, a formação histórica do Brasil, memória, patrimônio e cidadania."
+  },
+  "axes": [
+    {
+      "slug": "his-antiguidade-medievo",
+      "name": "Antiguidade e Idade Média: Cidade, Poder e Religião",
+      "level": 1,
+      "inepReference": "Cultura e cidadania na Antiguidade Clássica: a pólis grega e a república romana. A sociedade feudal: ordens sociais, economia agrária, papel da Igreja, crises e transformações da Baixa Idade Média.",
+      "description": "Origens ocidentais da política e da cidadania na Grécia e em Roma, estruturação do feudalismo e da Cristandade, e as crises do mundo medieval."
+    },
+    {
+      "slug": "his-mundo-moderno",
+      "name": "Mundo Moderno e América Pré-Colombiana",
+      "level": 1,
+      "inepReference": "As sociedades indígenas americanas (astecas, maias, incas). O Renascimento, as Reformas religiosas e a Contrarreforma. A formação dos Estados Nacionais, o absolutismo e o mercantilismo. A expansão marítima europeia.",
+      "description": "Civilizações originárias da América, humanismo renascentista, fragmentação religiosa europeia, Inquisição, absolutismo monárquico e mercantilismo."
+    },
+    {
+      "slug": "his-mundo-contemporaneo",
+      "name": "Mundo Contemporâneo: Revoluções, Imperialismo e Conflitos Globais",
+      "level": 1,
+      "inepReference": "O Iluminismo e as revoluções burguesas. As Revoluções Industriais, a transformação do trabalho e os movimentos operários. Imperialismo e neocolonialismo. As Guerras Mundiais, os totalitarismos, a Guerra Fria, a descolonização e a globalização.",
+      "description": "Crise do Antigo Regime, industrialização, ideologias socialistas, neocolonialismo afro-asiático, guerras mundiais, regimes totalitários e a ordem bipolar e pós-bipolar."
+    },
+    {
+      "slug": "his-brasil-colonia",
+      "name": "Brasil Colonial (1500–1822)",
+      "level": 1,
+      "inepReference": "Ocupação do território e relações entre populações nativas e colonizadores. O sistema colonial: economia açucareira, mineração, trabalho escravo indígena e africano, tráfico atlântico. Resistências e rebeliões coloniais.",
+      "description": "Estrutura do pacto colonial, ciclos econômicos do açúcar e do ouro, sociedade escravista, quilombos e movimentos emancipacionistas."
+    },
+    {
+      "slug": "his-brasil-imperio",
+      "name": "Brasil Imperial (1822–1889)",
+      "level": 1,
+      "inepReference": "O processo de independência e a construção do Estado Imperial. A Constituição de 1824, o Período Regencial e as revoltas provinciais. O Segundo Reinado, a economia cafeeira, a Guerra do Paraguai, a crise do escravismo, a imigração e a transição para a República.",
+      "description": "Formação do Estado nacional, centralização versus revoltas provinciais, sociedade patriarcal cafeeira, abolicionismo, imigração e crise da monarquia."
+    },
+    {
+      "slug": "his-brasil-republica",
+      "name": "Brasil Republicano (1889–presente)",
+      "level": 1,
+      "inepReference": "A República Oligárquica: coronelismo, política dos governadores, movimentos sociais rurais e urbanos. A Era Vargas: trabalhismo, modernização e autoritarismo. A experiência democrática de 1945–1964. A Ditadura Civil-Militar. A redemocratização e a Constituição de 1988.",
+      "description": "Da Primeira República ao Brasil contemporâneo: oligarquias, messianismo, sanitarismo, Estado Novo, populismo, regime militar e Nova República."
+    },
+    {
+      "slug": "his-memoria-patrimonio",
+      "name": "Historiografia, Memória e Patrimônio",
+      "level": 1,
+      "inepReference": "A produção da memória pelas sociedades humanas. Patrimônio cultural material e imaterial. Fontes históricas e suas linguagens. Sujeitos históricos e grupos subalternizados: mulheres, populações negras e indígenas.",
+      "description": "Escrita da história, fontes documentais, disputas de memória, patrimônio cultural e protagonismo de mulheres, populações afro-brasileiras e indígenas."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "his-grecia-antiga-polis",
+      "name": "Grécia Antiga: Pólis, Cidadania e Democracia",
+      "axisSlug": "his-antiguidade-medievo",
+      "level": 1,
+      "inepSlice": "Cultura e cidadania na Antiguidade Clássica: a pólis grega",
+      "description": "Formação das cidades-Estado, democracia ateniense (e seus excluídos: mulheres, escravos e metecos), Esparta, cultura helênica e mundo helenístico.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "his-roma-antiga",
+      "name": "Roma Antiga: República, Império e Direito",
+      "axisSlug": "his-antiguidade-medievo",
+      "level": 1,
+      "inepSlice": "A república romana, o império, a expansão territorial, o direito e o escravismo",
+      "description": "Conflitos entre patrícios e plebeus, expansão e escravismo, direito romano, crise do Império e cristianização.",
+      "prerequisites": ["his-grecia-antiga-polis"],
+      "related": []
+    },
+    {
+      "slug": "his-alta-idade-media-feudalismo",
+      "name": "Alta Idade Média e Feudalismo",
+      "axisSlug": "his-antiguidade-medievo",
+      "level": 2,
+      "inepSlice": "A sociedade feudal: ordens sociais, economia agrária e papel da Igreja",
+      "description": "Reinos germânicos, Império Bizantino, relações de suserania e vassalagem, servidão, poder da Igreja, caridade e gestão de crises (fomes, eventos climáticos).",
+      "prerequisites": [],
+      "related": ["his-roma-antiga"]
+    },
+    {
+      "slug": "his-baixa-idade-media-crise",
+      "name": "Baixa Idade Média: Renascimento Comercial e Crise do Século XIV",
+      "axisSlug": "his-antiguidade-medievo",
+      "level": 2,
+      "inepSlice": "Crises e transformações da Baixa Idade Média",
+      "description": "Cruzadas, renascimento comercial e urbano, burguesia, Peste Negra, Guerra dos Cem Anos e revoltas camponesas.",
+      "prerequisites": ["his-alta-idade-media-feudalismo"],
+      "related": []
+    },
+    {
+      "slug": "his-america-pre-colombiana",
+      "name": "América Pré-Colombiana e Conquista Espanhola",
+      "axisSlug": "his-mundo-moderno",
+      "level": 1,
+      "inepSlice": "As sociedades indígenas americanas (astecas, maias, incas) e os impactos da conquista",
+      "description": "Organização política, econômica e religiosa de incas, astecas e maias; conquista espanhola, encomienda, mita e colapso demográfico.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "his-renascimento-humanismo",
+      "name": "Renascimento Cultural e Científico",
+      "axisSlug": "his-mundo-moderno",
+      "level": 2,
+      "inepSlice": "O Renascimento",
+      "description": "Humanismo, antropocentrismo, mecenato, revolução científica e a recuperação da cultura clássica.",
+      "prerequisites": [],
+      "related": ["his-grecia-antiga-polis", "his-baixa-idade-media-crise"]
+    },
+    {
+      "slug": "his-reformas-religiosas-inquisicao",
+      "name": "Reformas Religiosas, Contrarreforma e Inquisição",
+      "axisSlug": "his-mundo-moderno",
+      "level": 2,
+      "inepSlice": "As Reformas religiosas e a Contrarreforma",
+      "description": "Luteranismo, calvinismo, anglicanismo, Concílio de Trento, Companhia de Jesus, Tribunal do Santo Ofício e autos de fé.",
+      "prerequisites": ["his-alta-idade-media-feudalismo"],
+      "related": ["his-renascimento-humanismo"]
+    },
+    {
+      "slug": "his-absolutismo-mercantilismo",
+      "name": "Estados Nacionais, Absolutismo e Mercantilismo",
+      "axisSlug": "his-mundo-moderno",
+      "level": 2,
+      "inepSlice": "A formação dos Estados Nacionais, o absolutismo e o mercantilismo",
+      "description": "Centralização monárquica, teóricos do absolutismo (Maquiavel, Hobbes, Bossuet), metalismo, balança comercial favorável e protecionismo.",
+      "prerequisites": ["his-baixa-idade-media-crise"],
+      "related": []
+    },
+    {
+      "slug": "his-iluminismo-revolucoes-burguesas",
+      "name": "Iluminismo e Revoluções Burguesas",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 2,
+      "inepSlice": "O Iluminismo e as revoluções burguesas",
+      "description": "Ideias iluministas (Locke, Montesquieu, Rousseau), despotismo esclarecido, Revoluções Inglesas, Independência dos EUA, Revolução Francesa e Era Napoleônica.",
+      "prerequisites": ["his-absolutismo-mercantilismo"],
+      "related": ["his-renascimento-humanismo"]
+    },
+    {
+      "slug": "his-revolucao-industrial-movimento-operario",
+      "name": "Revolução Industrial, Movimento Operário e Socialismos",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 2,
+      "inepSlice": "As Revoluções Industriais, a transformação do trabalho e os movimentos operários",
+      "description": "Fábrica e disciplina do trabalho, ludismo, cartismo, sindicalismo, socialismo utópico e científico, anarquismo e a construção do Primeiro de Maio.",
+      "prerequisites": [],
+      "related": ["his-iluminismo-revolucoes-burguesas"]
+    },
+    {
+      "slug": "his-imperialismo-neocolonialismo",
+      "name": "Imperialismo e Neocolonialismo",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 2,
+      "inepSlice": "Imperialismo e neocolonialismo",
+      "description": "Partilha da África (Conferência de Berlim), dominação na Ásia, darwinismo social, discurso civilizatório e resistências locais.",
+      "prerequisites": ["his-revolucao-industrial-movimento-operario"],
+      "related": []
+    },
+    {
+      "slug": "his-primeira-guerra-revolucao-russa",
+      "name": "Primeira Guerra Mundial e Revolução Russa",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 2,
+      "inepSlice": "As Guerras Mundiais",
+      "description": "Causas e desdobramentos da Grande Guerra, Tratado de Versalhes, revoluções de 1917 e formação da URSS.",
+      "prerequisites": ["his-imperialismo-neocolonialismo"],
+      "related": []
+    },
+    {
+      "slug": "his-entreguerras-totalitarismos",
+      "name": "Crise de 1929 e Totalitarismos",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 3,
+      "inepSlice": "Os totalitarismos",
+      "description": "Quebra da Bolsa de 1929, New Deal, fascismo italiano, nazismo alemão, stalinismo, propaganda de massas e culto ao líder.",
+      "prerequisites": ["his-primeira-guerra-revolucao-russa"],
+      "related": []
+    },
+    {
+      "slug": "his-segunda-guerra-mundial",
+      "name": "Segunda Guerra Mundial e Holocausto",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 3,
+      "inepSlice": "As Guerras Mundiais",
+      "description": "Expansionismo do Eixo, Holocausto, bombas atômicas, criação da ONU e a Declaração Universal dos Direitos Humanos.",
+      "prerequisites": ["his-entreguerras-totalitarismos"],
+      "related": []
+    },
+    {
+      "slug": "his-guerra-fria-descolonizacao",
+      "name": "Guerra Fria e Descolonização Afro-Asiática",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 3,
+      "inepSlice": "A Guerra Fria e a descolonização",
+      "description": "Bipolaridade EUA–URSS, corrida armamentista e espacial, Revolução Cubana, guerras da Coreia e do Vietnã, independências na África e na Ásia, Não Alinhados.",
+      "prerequisites": ["his-segunda-guerra-mundial"],
+      "related": ["his-imperialismo-neocolonialismo"]
+    },
+    {
+      "slug": "his-pos-guerra-fria-globalizacao",
+      "name": "Fim da Guerra Fria, Nova Ordem Mundial e Conflitos Atuais",
+      "axisSlug": "his-mundo-contemporaneo",
+      "level": 3,
+      "inepSlice": "A globalização",
+      "description": "Queda do Muro de Berlim, fim da URSS, neoliberalismo, conflitos étnico-nacionalistas, terrorismo e disputas territoriais contemporâneas.",
+      "prerequisites": ["his-guerra-fria-descolonizacao"],
+      "related": []
+    },
+    {
+      "slug": "his-expansao-maritima-colonizacao",
+      "name": "Expansão Marítima e Implantação do Sistema Colonial",
+      "axisSlug": "his-brasil-colonia",
+      "level": 1,
+      "inepSlice": "Ocupação do território e relações entre populações nativas e colonizadores",
+      "description": "Grandes Navegações, pacto colonial, pau-brasil, capitanias hereditárias, Governo-Geral, missões jesuíticas e o contato com os povos indígenas.",
+      "prerequisites": [],
+      "related": ["his-absolutismo-mercantilismo", "his-america-pre-colombiana"]
+    },
+    {
+      "slug": "his-economia-acucareira-escravidao",
+      "name": "Economia Açucareira e Escravidão Africana",
+      "axisSlug": "his-brasil-colonia",
+      "level": 1,
+      "inepSlice": "Economia açucareira, trabalho escravo indígena e africano, tráfico atlântico",
+      "description": "Engenho, plantation, tráfico negreiro, gestão da mão de obra escravizada (inclusive o saber médico colonial), invasões holandesas e sociedade patriarcal.",
+      "prerequisites": ["his-expansao-maritima-colonizacao"],
+      "related": []
+    },
+    {
+      "slug": "his-mineracao-sociedade-colonial",
+      "name": "Mineração e Sociedade Colonial no Século XVIII",
+      "axisSlug": "his-brasil-colonia",
+      "level": 2,
+      "inepSlice": "A mineração",
+      "description": "Ciclo do ouro, urbanização em Minas Gerais, fiscalismo metropolitano (quinto, derrama), interiorização e mobilidade social restrita.",
+      "prerequisites": ["his-expansao-maritima-colonizacao"],
+      "related": ["his-economia-acucareira-escravidao"]
+    },
+    {
+      "slug": "his-resistencias-escravas-indigenas",
+      "name": "Resistências Escravas e Indígenas",
+      "axisSlug": "his-brasil-colonia",
+      "level": 2,
+      "inepSlice": "Resistências e rebeliões no mundo colonial",
+      "description": "Quilombos (Palmares), fugas, irmandades negras, Confederação dos Tamoios, Guerra dos Bárbaros e estratégias cotidianas de resistência.",
+      "prerequisites": ["his-economia-acucareira-escravidao"],
+      "related": []
+    },
+    {
+      "slug": "his-rebelioes-coloniais",
+      "name": "Rebeliões Nativistas e Emancipacionistas",
+      "axisSlug": "his-brasil-colonia",
+      "level": 2,
+      "inepSlice": "Resistências e rebeliões coloniais",
+      "description": "Revolta de Beckman, Guerra dos Emboabas, Guerra dos Mascates, Inconfidência Mineira e Conjuração Baiana sob influência iluminista.",
+      "prerequisites": ["his-iluminismo-revolucoes-burguesas"],
+      "related": ["his-mineracao-sociedade-colonial"]
+    },
+    {
+      "slug": "his-independencia-primeiro-reinado",
+      "name": "Independência e Primeiro Reinado",
+      "axisSlug": "his-brasil-imperio",
+      "level": 2,
+      "inepSlice": "O processo de independência e a construção do Estado Imperial; a Constituição de 1824",
+      "description": "Vinda da Corte (1808), abertura dos portos, Revolução Pernambucana, Independência, Constituição outorgada de 1824, Poder Moderador e Confederação do Equador.",
+      "prerequisites": ["his-expansao-maritima-colonizacao"],
+      "related": ["his-rebelioes-coloniais", "his-iluminismo-revolucoes-burguesas"]
+    },
+    {
+      "slug": "his-periodo-regencial-revoltas",
+      "name": "Período Regencial e Revoltas Provinciais",
+      "axisSlug": "his-brasil-imperio",
+      "level": 2,
+      "inepSlice": "O Período Regencial e as revoltas provinciais",
+      "description": "Avanço liberal e regresso conservador, Cabanagem, Balaiada, Sabinada, Revolta dos Malês e Farroupilha.",
+      "prerequisites": ["his-independencia-primeiro-reinado"],
+      "related": ["his-resistencias-escravas-indigenas"]
+    },
+    {
+      "slug": "his-segundo-reinado-sociedade",
+      "name": "Segundo Reinado: Café, Sociedade e Cultura",
+      "axisSlug": "his-brasil-imperio",
+      "level": 2,
+      "inepSlice": "O Segundo Reinado e a economia cafeeira",
+      "description": "Parlamentarismo às avessas, expansão cafeeira, Lei de Terras (1850), Guerra do Paraguai, instrução pública, imprensa, folhetim e público leitor no Império.",
+      "prerequisites": [],
+      "related": ["his-periodo-regencial-revoltas"]
+    },
+    {
+      "slug": "his-abolicao-crise-imperio",
+      "name": "Abolicionismo, Imigração e Crise do Império",
+      "axisSlug": "his-brasil-imperio",
+      "level": 3,
+      "inepSlice": "A crise do escravismo, a imigração e a transição para a República",
+      "description": "Lei Eusébio de Queirós, Ventre Livre, Sexagenários, Lei Áurea, imigração europeia, questões religiosa e militar, associativismo urbano e movimento republicano.",
+      "prerequisites": ["his-economia-acucareira-escravidao"],
+      "related": ["his-segundo-reinado-sociedade", "his-resistencias-escravas-indigenas"]
+    },
+    {
+      "slug": "his-republica-oligarquica",
+      "name": "Primeira República: Oligarquias, Modernização e Sanitarismo",
+      "axisSlug": "his-brasil-republica",
+      "level": 2,
+      "inepSlice": "A República Oligárquica: coronelismo e política dos governadores",
+      "description": "Constituição de 1891, coronelismo, voto de cabresto, política do café com leite, reformas urbanas, sanitarismo e grandes obras (ferrovia Madeira-Mamoré).",
+      "prerequisites": [],
+      "related": ["his-abolicao-crise-imperio"]
+    },
+    {
+      "slug": "his-movimentos-sociais-primeira-republica",
+      "name": "Movimentos Sociais na Primeira República",
+      "axisSlug": "his-brasil-republica",
+      "level": 2,
+      "inepSlice": "Movimentos sociais rurais e urbanos",
+      "description": "Canudos, Contestado, messianismo e religiosidade popular (Juazeiro e Padre Cícero), cangaço, Revolta da Vacina, Revolta da Chibata, greves operárias e tenentismo.",
+      "prerequisites": ["his-republica-oligarquica"],
+      "related": ["his-revolucao-industrial-movimento-operario"]
+    },
+    {
+      "slug": "his-era-vargas",
+      "name": "Era Vargas e Estado Novo",
+      "axisSlug": "his-brasil-republica",
+      "level": 2,
+      "inepSlice": "A Era Vargas: trabalhismo, modernização e autoritarismo",
+      "description": "Revolução de 1930, Constituição de 1934, Estado Novo, DIP e censura, CLT, nacionalismo econômico e propaganda de massas.",
+      "prerequisites": ["his-republica-oligarquica"],
+      "related": ["his-entreguerras-totalitarismos"]
+    },
+    {
+      "slug": "his-republica-democratica-1945-1964",
+      "name": "República Democrática (1945–1964)",
+      "axisSlug": "his-brasil-republica",
+      "level": 2,
+      "inepSlice": "A experiência democrática de 1945–1964",
+      "description": "Populismo, nacional-desenvolvimentismo de JK, Petrobras, Reformas de Base, Ligas Camponesas e crise de 1964.",
+      "prerequisites": ["his-era-vargas"],
+      "related": ["his-guerra-fria-descolonizacao"]
+    },
+    {
+      "slug": "his-ditadura-civil-militar",
+      "name": "Ditadura Civil-Militar (1964–1985)",
+      "axisSlug": "his-brasil-republica",
+      "level": 3,
+      "inepSlice": "A Ditadura Civil-Militar",
+      "description": "Atos Institucionais, AI-5, censura, repressão, luta armada, milagre econômico, resistência cultural e abertura lenta e gradual.",
+      "prerequisites": ["his-republica-democratica-1945-1964"],
+      "related": ["his-guerra-fria-descolonizacao"]
+    },
+    {
+      "slug": "his-redemocratizacao-nova-republica",
+      "name": "Redemocratização e Constituição de 1988",
+      "axisSlug": "his-brasil-republica",
+      "level": 3,
+      "inepSlice": "A redemocratização e a Constituição de 1988",
+      "description": "Diretas Já, Constituição Cidadã, direitos sociais, Estado de direito, movimentos sociais contemporâneos e políticas de reparação.",
+      "prerequisites": ["his-ditadura-civil-militar"],
+      "related": ["his-pos-guerra-fria-globalizacao"]
+    },
+    {
+      "slug": "his-fontes-historiografia",
+      "name": "Fontes Históricas e Historiografia",
+      "axisSlug": "his-memoria-patrimonio",
+      "level": 1,
+      "inepSlice": "Fontes históricas e suas linguagens",
+      "description": "Tipos de fontes (escritas, orais, iconográficas, materiais), crítica documental, tempo histórico e o ofício do historiador.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "his-memoria-patrimonio-cultural",
+      "name": "Memória e Patrimônio Cultural Material e Imaterial",
+      "axisSlug": "his-memoria-patrimonio",
+      "level": 2,
+      "inepSlice": "A produção da memória; patrimônio cultural material e imaterial",
+      "description": "Lugares de memória, IPHAN, registro de saberes e ofícios tradicionais, objetos como testemunhos históricos e disputas pela memória pública.",
+      "prerequisites": ["his-fontes-historiografia"],
+      "related": []
+    },
+    {
+      "slug": "his-mulheres-genero",
+      "name": "História das Mulheres e Relações de Gênero",
+      "axisSlug": "his-memoria-patrimonio",
+      "level": 2,
+      "inepSlice": "Sujeitos históricos e grupos subalternizados: mulheres",
+      "description": "Papéis sociais femininos ao longo do tempo, educação diferenciada por gênero, trabalho feminino, sufrágio e lutas feministas.",
+      "prerequisites": [],
+      "related": ["his-fontes-historiografia", "his-segundo-reinado-sociedade"]
+    },
+    {
+      "slug": "his-afro-brasileiros-indigenas",
+      "name": "História e Cultura Afro-Brasileira e Indígena",
+      "axisSlug": "his-memoria-patrimonio",
+      "level": 2,
+      "inepSlice": "Sujeitos históricos e grupos subalternizados: populações negras e indígenas",
+      "description": "Protagonismo negro e indígena, trabalho de ganho e quitandeiras, religiosidades de matriz africana, pós-abolição e Lei 10.639/2003.",
+      "prerequisites": [],
+      "related": ["his-resistencias-escravas-indigenas", "his-economia-acucareira-escravidao"]
+    }
+  ]
+}
+

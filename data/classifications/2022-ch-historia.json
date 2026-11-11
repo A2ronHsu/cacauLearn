@@ -1,0 +1,116 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CH",
+  "discipline": "História",
+  "items": [
+    {
+      "originalNumber": 49,
+      "primaryTopicSlug": "his-america-pre-colombiana",
+      "secondaryTopicSlugs": ["his-memoria-patrimonio-cultural"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "Reconhece o legado cultural de incas, astecas e maias (astronomia, número zero, cirurgias cranianas) como saberes próprios das sociedades pré-colombianas. Distratores atribuem esses saberes à matriz cristã, à pilhagem colonial ou à ciência europeia."
+    },
+    {
+      "originalNumber": 54,
+      "primaryTopicSlug": "his-reformas-religiosas-inquisicao",
+      "secondaryTopicSlugs": ["his-fontes-historiografia"],
+      "competencyCode": "C3",
+      "skillCode": "H11",
+      "difficulty": "MEDIUM",
+      "rationale": "O auto de fé, um rito público, minuciosamente regulado e disciplinador, mostra como o Santo Ofício produzia padrões de conduta. Um erro comum é marcar 'favorecer anseios de violência', mas o édito proíbe justamente que a multidão agrida os réus."
+    },
+    {
+      "originalNumber": 56,
+      "primaryTopicSlug": "his-memoria-patrimonio-cultural",
+      "secondaryTopicSlugs": ["his-afro-brasileiros-indigenas", "his-fontes-historiografia"],
+      "competencyCode": "C1",
+      "skillCode": "H5",
+      "difficulty": "MEDIUM",
+      "rationale": "O tamborete de baiana, peça museológica, vincula sua história aos saberes e às habilidades de quem o fez e usou (patrimônio material ligado ao imaterial), e não a estilos ou ao valor comercial."
+    },
+    {
+      "originalNumber": 58,
+      "primaryTopicSlug": "his-era-vargas",
+      "secondaryTopicSlugs": ["his-entreguerras-totalitarismos"],
+      "competencyCode": "C5",
+      "skillCode": "H21",
+      "difficulty": "EASY",
+      "rationale": "O DIP, subordinado à Presidência no Estado Novo, condicionava benefícios à imprensa e concentrava a propaganda oficial, cerceando a liberdade de expressão. O distrator 'controle das organizações sindicais' descreve outra política varguista, ausente do decreto."
+    },
+    {
+      "originalNumber": 62,
+      "primaryTopicSlug": "his-economia-acucareira-escravidao",
+      "secondaryTopicSlugs": ["his-iluminismo-revolucoes-burguesas"],
+      "competencyCode": "C3",
+      "skillCode": "H11",
+      "difficulty": "MEDIUM",
+      "rationale": "O saber médico ilustrado servia à 'gestão moderna' da mão de obra escravizada, ou seja, aos objetivos econômicos das elites coloniais. Distratores como 'abolicionistas dos letrados' confundem racionalização da escravidão com sua crítica."
+    },
+    {
+      "originalNumber": 66,
+      "primaryTopicSlug": "his-revolucao-industrial-movimento-operario",
+      "secondaryTopicSlugs": ["his-memoria-patrimonio-cultural", "his-iluminismo-revolucoes-burguesas"],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "MEDIUM",
+      "rationale": "O Primeiro de Maio de 1890 foi construído pelos socialistas como 'pedagogia da festa' para dar unidade à classe operária, afirmando uma identidade coletiva. Distratores ('memória nacional', 'comunidade cívica') remetem às festas da Revolução Francesa, mencionadas apenas como modelo."
+    },
+    {
+      "originalNumber": 67,
+      "primaryTopicSlug": "his-mulheres-genero",
+      "secondaryTopicSlugs": ["his-independencia-primeiro-reinado"],
+      "competencyCode": "C1",
+      "skillCode": "H4",
+      "difficulty": "MEDIUM",
+      "rationale": "No debate da lei educacional de 1827 (Primeiro Reinado), Cayru defende currículo de matemática reduzido às meninas (dominação de corpos/papéis) e Santo Amaro, currículo idêntico (igualdade humana). Exige atenção à ordem 'respectivamente'."
+    },
+    {
+      "originalNumber": 73,
+      "primaryTopicSlug": "his-alta-idade-media-feudalismo",
+      "secondaryTopicSlugs": ["his-fontes-historiografia"],
+      "competencyCode": "C3",
+      "skillCode": "H11",
+      "difficulty": "HARD",
+      "rationale": "Na Gália merovíngia, o socorro aos famintos era gestão pública da realeza, inscrita na concepção de monarquia cristã, ainda que as fontes eclesiásticas o apresentem como caridade pessoal. Distratores (mosteiros, bispados) caem na armadilha da leitura literal das fontes."
+    },
+    {
+      "originalNumber": 77,
+      "primaryTopicSlug": "his-movimentos-sociais-primeira-republica",
+      "secondaryTopicSlugs": ["his-memoria-patrimonio-cultural"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "MEDIUM",
+      "rationale": "As romarias a Juazeiro e o 'milagre da hóstia' da beata Maria de Araújo, proclamado sem autorização do bispo, expressam a criação de lugares místicos e o catolicismo popular, base do fenômeno messiânico em torno do Padre Cícero."
+    },
+    {
+      "originalNumber": 80,
+      "primaryTopicSlug": "his-abolicao-crise-imperio",
+      "secondaryTopicSlugs": ["his-revolucao-industrial-movimento-operario"],
+      "competencyCode": "C3",
+      "skillCode": "H13",
+      "difficulty": "MEDIUM",
+      "rationale": "Os caixeiros cariocas da década de 1880, aliados a republicanos e abolicionistas, contestaram os princípios monárquicos. O distrator 'consolidação das estruturas sindicais' é anacrônico: o sindicalismo só se institucionaliza no século XX."
+    },
+    {
+      "originalNumber": 83,
+      "primaryTopicSlug": "his-republica-oligarquica",
+      "secondaryTopicSlugs": [],
+      "competencyCode": "C3",
+      "skillCode": "H15",
+      "difficulty": "MEDIUM",
+      "rationale": "A ferrovia Madeira-Mamoré simboliza o projeto de progresso da Primeira República e o sanitarismo, mas às custas de trabalhadores anônimos mortos por doenças tropicais: contradição entre desenvolvimento nacional e respeito aos trabalhadores."
+    },
+    {
+      "originalNumber": 86,
+      "primaryTopicSlug": "his-mulheres-genero",
+      "secondaryTopicSlugs": ["his-segundo-reinado-sociedade"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "A formação de um público leitor feminino de folhetins, de escritoras e de uma imprensa feminina no Segundo Reinado revela o surgimento de novas práticas culturais. 'Contestação de hábitos masculinos' extrapola o que o texto afirma."
+    }
+  ]
+}
