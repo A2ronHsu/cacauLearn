@@ -1,0 +1,89 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "CH",
+  "discipline": "Sociologia",
+  "items": [
+    {
+      "originalNumber": 50,
+      "primaryTopicSlug": "soc-patrimonio-saberes-tradicionais",
+      "secondaryTopicSlugs": ["soc-conceito-cultura-etnocentrismo-relativismo"],
+      "competencyCode": "C1",
+      "skillCode": "H5",
+      "difficulty": "EASY",
+      "rationale": "A confecção das panelas de barro pelas paneleiras de Goiabeiras (ES) constitui patrimônio cultural imaterial registrado; a extração artesanal de matérias-primas naturais é indissociável da reprodução simbólica e da preservação dos modos de vida comunitários. Distratores sugerem 'participação na sociedade de consumo' ou 'modelo de gestão', contrários à lógica comunitária tradicional."
+    },
+    {
+      "originalNumber": 60,
+      "primaryTopicSlug": "soc-indigenas-etnodiversidade-cosmologia",
+      "secondaryTopicSlugs": ["soc-patrimonio-saberes-tradicionais"],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "Na cosmologia ancestral do povo Kambeba, o rio Solimões transcende o valor de recurso físico ou paisagem contemplativa: é fonte originária da própria vida e repositório de sabedoria milenar, configurando patrimônio cultural e afetivo compartilhado. Distratores tratam o rio como 'objeto museográfico tombado' ou 'riqueza individual efêmera', descaracterizando a cosmovisão indígena."
+    },
+    {
+      "originalNumber": 63,
+      "primaryTopicSlug": "soc-interseccionalidade-desigualdades",
+      "secondaryTopicSlugs": ["soc-racismo-estrutural-violencia", "soc-divisao-sexual-racial-trabalho"],
+      "competencyCode": "C5",
+      "skillCode": "H22",
+      "difficulty": "EASY",
+      "rationale": "Os dados do IBGE ilustram empiricamente o conceito de interseccionalidade: a sobreposição entre vulnerabilidade de gênero (famílias monoparentais chefiadas por mulheres) e raça (mulheres pretas ou pardas) resulta na maior incidência de pobreza extrema (64,4%). Combinações com outros fatores (nupcialidade, habitação, fecundidade) ignoram os dois eixos centrais evidenciados no gráfico."
+    },
+    {
+      "originalNumber": 71,
+      "primaryTopicSlug": "soc-automacao-desemprego-estrutural",
+      "secondaryTopicSlugs": ["soc-sociedade-rede-informacional"],
+      "competencyCode": "C4",
+      "skillCode": "H16",
+      "difficulty": "EASY",
+      "rationale": "A substituição de vozes e interpretações humanas por modelos de inteligência artificial em dublagens provoca o fechamento crônico de postos de trabalho de atores e técnicos, caracterizando a ampliação do desemprego estrutural decorrente da automação produtiva. Distratores sobre valorização cultural ou proteção econômica invertem o impacto negativo da precarização laboral."
+    },
+    {
+      "originalNumber": 75,
+      "primaryTopicSlug": "soc-genero-violencia-feminicidio",
+      "secondaryTopicSlugs": ["soc-genero-patriarcado-feminismos"],
+      "competencyCode": "C5",
+      "skillCode": "H25",
+      "difficulty": "EASY",
+      "rationale": "O infográfico esquematiza o ciclo progressivo da violência doméstica (fases cíclicas de lua de mel, tensão e agressão), cujo clímax letal inevitável na ausência de ruptura e intervenção protetiva é o feminicídio. Distratores como 'cultura do cancelamento' ou 'defesa da honra' (tese jurídica inconstitucional arcaica) não descrevem o assassinato de mulheres motivado por gênero."
+    },
+    {
+      "originalNumber": 79,
+      "primaryTopicSlug": "soc-redes-sociabilidade-digital",
+      "secondaryTopicSlugs": ["soc-sociedade-rede-informacional"],
+      "competencyCode": "C4",
+      "skillCode": "H17",
+      "difficulty": "MEDIUM",
+      "rationale": "Ao vincular a recompensa financeira pelo esforço físico aos pares comunitários, o experimento FunFit mobilizou dispositivos móveis para fomentar solidariedade e compromisso mútuo, demonstrando que as ferramentas digitais podem cumprir função socializadora de estímulo à reciprocidade. Distratores comerciais, cognitivos ou de lazer desconsideram a cooperação interpessoal investigada."
+    },
+    {
+      "originalNumber": 82,
+      "primaryTopicSlug": "soc-exclusao-social-pobreza",
+      "secondaryTopicSlugs": ["soc-estratificacao-classes-brasil"],
+      "competencyCode": "C5",
+      "skillCode": "H22",
+      "difficulty": "EASY",
+      "rationale": "O texto e a charge do aluno tentando captar sinal de Wi-Fi com vara de pescar em um barraco evidenciam a exclusão social e a barreira digital que privaram milhões de estudantes periféricos do acesso efetivo à educação básica durante o isolamento na pandemia. Distratores como 'expansão digital' ou 'organização espacial' desviam o foco da profunda desigualdade no acesso a bens básicos."
+    },
+    {
+      "originalNumber": 84,
+      "primaryTopicSlug": "soc-sociedade-rede-informacional",
+      "secondaryTopicSlugs": ["soc-modelos-producao-taylor-ford-toyota"],
+      "competencyCode": "C4",
+      "skillCode": "H16",
+      "difficulty": "MEDIUM",
+      "rationale": "A economia informacional e globalizada em rede descrita por Manuel Castells opera mediante sistemas telemáticos integrados em tempo real, permitindo a dispersão espacial e a desterritorialização dos parques produtivos multinacionais. 'Fabricação em série' e 'ampliação de estoques' são traços do fordismo tradicional, superados pelo modelo em rede flexível."
+    },
+    {
+      "originalNumber": 89,
+      "primaryTopicSlug": "soc-racismo-estrutural-violencia",
+      "secondaryTopicSlugs": ["soc-estratificacao-classes-brasil"],
+      "competencyCode": "C5",
+      "skillCode": "H22",
+      "difficulty": "EASY",
+      "rationale": "O trecho de 'Quarto de Despejo' de Carolina Maria de Jesus denuncia a continuidade da violência policial arbitrária sobre corpos negros como herança direta da violência do cativeiro ('regime da chibata'), expondo a permanência do racismo estrutural nas instituições da sociedade brasileira. Distratores como 'desemprego latente' ignoram a especificidade da opressão racial abordada."
+    }
+  ]
+}

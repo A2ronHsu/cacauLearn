@@ -1,0 +1,327 @@
+{
+  "area": "CH",
+  "discipline": "Sociologia",
+  "source": "Matriz de Referência ENEM / INEP — Ciências Humanas e suas Tecnologias (Sociologia)",
+  "rootNode": {
+    "slug": "sociologia-geral",
+    "name": "Sociologia",
+    "level": 1,
+    "description": "Componente curricular de Sociologia da área de Ciências Humanas e suas Tecnologias do ENEM, abrangendo a análise científica dos fatos sociais, teorias sociológicas clássicas e contemporâneas, cultura e identidade, trabalho e tecnologia, desigualdades sociais, relações de gênero e raça, e cidadania e movimentos sociais."
+  },
+  "axes": [
+    {
+      "slug": "soc-eixo-teoria-classica",
+      "name": "Teoria Sociológica Clássica",
+      "level": 1,
+      "inepReference": "O surgimento da Sociologia no contexto da modernidade industrial. O positivismo de Comte. Os métodos e conceitos clássicos: Émile Durkheim (fato social e coesão), Max Weber (ação social e compreensão) e Karl Marx (materialismo histórico e classes sociais).",
+      "description": "Fundamentos metodológicos e teóricos da análise sociológica da sociedade capitalista moderna."
+    },
+    {
+      "slug": "soc-eixo-cultura-identidade",
+      "name": "Cultura, Identidade e Diversidade Étnico-Cultural",
+      "level": 1,
+      "inepReference": "O conceito antropológico de cultura. Etnocentrismo e relativismo cultural. A diversidade cultural brasileira: povos indígenas, comunidades quilombolas e populações tradicionais. Patrimônio material e imaterial e reprodução dos modos de vida.",
+      "description": "Dimensões simbólicas da vida humana, alteridade, cosmologias tradicionais, saberes locais e memória comunitária."
+    },
+    {
+      "slug": "soc-eixo-trabalho-tecnologia",
+      "name": "Trabalho, Produção e Transformações Tecnológicas",
+      "level": 1,
+      "inepReference": "As transformações do mundo do trabalho: taylorismo, fordismo e toyotismo. A reestruturação produtiva, a economia global em rede, automação, inteligência artificial, precarização e desemprego estrutural.",
+      "description": "Organização das forças produtivas, divisão social e técnica do trabalho, sociedade em rede e o impacto das inovações digitais no emprego."
+    },
+    {
+      "slug": "soc-eixo-desigualdades-genero-raca",
+      "name": "Estratificação, Desigualdades, Raça e Gênero",
+      "level": 1,
+      "inepReference": "Estratificação social e classes no Brasil. Relações étnico-raciais e o racismo estrutural. Relações de gênero, patriarcado e violência contra a mulher. Interseccionalidade das opressões (classe, raça e gênero). Pobreza e exclusão social.",
+      "description": "Mecanismos de reprodução das assimetrias socioeconômicas, hierarquias raciais e de gênero na formação social brasileira."
+    },
+    {
+      "slug": "soc-eixo-poder-estado-cidadania",
+      "name": "Poder, Estado, Cidadania e Movimentos Sociais",
+      "level": 1,
+      "inepReference": "As formas de dominação e legitimidade do poder do Estado. A construção histórica da cidadania no Brasil: direitos civis, políticos e sociais. Movimentos sociais clássicos e contemporâneos. Democracia participativa e direitos humanos.",
+      "description": "Estruturas de autoridade política, conquista de garantias constitucionais, lutas sociais por emancipação e consolidação democrática."
+    },
+    {
+      "slug": "soc-eixo-sociedade-redes-consumo",
+      "name": "Sociedade Contemporânea, Mídias e Redes Digitais",
+      "level": 1,
+      "inepReference": "A sociedade do consumo e da informação. Indústria cultural e mídias digitais. Sociabilidade virtual, cooperação, controle social e os dilemas da privacidade e das redes contemporâneas.",
+      "description": "Padrões de consumo, subjetividades na modernidade tardia, sociabilidade mediada por algoritmos e dinâmicas de colaboração digital."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "soc-surgimento-sociologia-positivismo",
+      "name": "Surgimento da Sociologia e o Positivismo de Auguste Comte",
+      "axisSlug": "soc-eixo-teoria-classica",
+      "level": 1,
+      "inepSlice": "O contexto histórico das revoluções burguesas e a necessidade de uma física social ordenadora",
+      "description": "A transição para a modernidade industrial, a lei dos três estados de Comte, a busca pela ordem e progresso e a fundação da Sociologia como ciência autônoma.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "soc-durkheim-fato-social-coesao",
+      "name": "Émile Durkheim: Fato Social, Solidariedade e Anomia",
+      "axisSlug": "soc-eixo-teoria-classica",
+      "level": 2,
+      "inepSlice": "O método sociológico durkheimiano: exterioridade, coercitividade e generalidade dos fatos sociais",
+      "description": "A sociedade como organismo moral autônomo perante o indivíduo; solidariedade mecânica versus solidariedade orgânica; anomia social e o papel integrador da moral coletiva e das instituições.",
+      "prerequisites": ["soc-surgimento-sociologia-positivismo"],
+      "related": []
+    },
+    {
+      "slug": "soc-weber-acao-social-compreensao",
+      "name": "Max Weber: Ação Social, Tipos Ideais e Dominação Racional",
+      "axisSlug": "soc-eixo-teoria-classica",
+      "level": 2,
+      "inepSlice": "A sociologia compreensiva: tipologia da ação social e os fundamentos da autoridade legítima",
+      "description": "O sentido subjetivo da ação social (racional com relação a fins/valores, tradicional, afetiva), a construção dos tipos ideais, a ética protestante na gênese do capitalismo e os tipos de dominação (tradicional, carismática e racional-legal/burocrática).",
+      "prerequisites": ["soc-surgimento-sociologia-positivismo"],
+      "related": ["soc-durkheim-fato-social-coesao"]
+    },
+    {
+      "slug": "soc-marx-classes-alienacao-capitalismo",
+      "name": "Karl Marx: Materialismo Histórico, Classes Sociais e Exploração",
+      "axisSlug": "soc-eixo-teoria-classica",
+      "level": 2,
+      "inepSlice": "A análise da sociedade burguesa: infraestrutura econômica, exploração da mais-valia e luta de classes",
+      "description": "A determinação material da existência, o antagonismo inconciliável entre burguesia e proletariado, a teoria da mais-valia absoluta e relativa, e o fetiche da mercadoria na reprodução capitalista.",
+      "prerequisites": ["soc-surgimento-sociologia-positivismo"],
+      "related": ["soc-weber-acao-social-compreensao"]
+    },
+    {
+      "slug": "soc-conceito-cultura-etnocentrismo-relativismo",
+      "name": "Cultura Antropológica, Etnocentrismo e Relativismo Cultural",
+      "axisSlug": "soc-eixo-cultura-identidade",
+      "level": 1,
+      "inepSlice": "A cultura como sistema simbólico e a crítica à hierarquização eurocêntrica das sociedades",
+      "description": "A definição antropológica de cultura como teia de significados compartilhados, o perigo do etnocentrismo (julgar a cultura alheia pelos próprios padrões) e a fecundidade metodológica do relativismo cultural e da alteridade.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "soc-identidade-diversidade-multiculturalismo",
+      "name": "Identidade Cultural, Alteridade e Multiculturalismo",
+      "axisSlug": "soc-eixo-cultura-identidade",
+      "level": 2,
+      "inepSlice": "Processos de socialização e a construção identitária em contextos pluriculturais",
+      "description": "A identidade como processo relacional dinâmico, hibridismo cultural, assimilação versus multiculturalismo emancipatório e o direito à diferença em sociedades plurais.",
+      "prerequisites": ["soc-conceito-cultura-etnocentrismo-relativismo"],
+      "related": []
+    },
+    {
+      "slug": "soc-patrimonio-saberes-tradicionais",
+      "name": "Patrimônio Imaterial, Saberes Populares e Modos de Vida Tradicionais",
+      "axisSlug": "soc-eixo-cultura-identidade",
+      "level": 2,
+      "inepSlice": "Saberes/fazeres tradicionais vinculados aos recursos naturais e à reprodução comunitária",
+      "description": "A patrimonialização de bens imateriais (ofícios, ritos e celebrações), a transmissão geracional de saberes orais e manuais (como as paneleiras de Goiabeiras) e a indissociabilidade entre meio natural e preservação dos modos de vida comunitários.",
+      "prerequisites": ["soc-conceito-cultura-etnocentrismo-relativismo"],
+      "related": []
+    },
+    {
+      "slug": "soc-indigenas-etnodiversidade-cosmologia",
+      "name": "Povos Indígenas: Cosmologias, Territorialidade e Direitos Originários",
+      "axisSlug": "soc-eixo-cultura-identidade",
+      "level": 2,
+      "inepSlice": "Diversidade étnica indígena brasileira, cosmologias originárias e a terra como bem coletivo e afetivo",
+      "description": "A riqueza das centenas de etnias indígenas brasileiras (como os Kambeba), suas cosmologias de conexão espiritual e afetiva com os rios e florestas, e a luta constitucional pela demarcação e proteção de suas terras ancestrais.",
+      "prerequisites": ["soc-conceito-cultura-etnocentrismo-relativismo"],
+      "related": ["soc-patrimonio-saberes-tradicionais"]
+    },
+    {
+      "slug": "soc-cultura-massa-industria-cultural",
+      "name": "Indústria Cultural, Cultura Popular e Cultura Erudita",
+      "axisSlug": "soc-eixo-cultura-identidade",
+      "level": 2,
+      "inepSlice": "A padronização das manifestações simbólicas e a mercantilização da produção cultural",
+      "description": "As distinções e tensões entre cultura erudita, popular e de massa; os efeitos da Indústria Cultural na homogeneização estética e no consumo alienado versus a resistência das culturas periféricas e populares.",
+      "prerequisites": ["soc-conceito-cultura-etnocentrismo-relativismo"],
+      "related": []
+    },
+    {
+      "slug": "soc-modelos-producao-taylor-ford-toyota",
+      "name": "Modelos de Organização do Trabalho: Taylorismo, Fordismo e Toyotismo",
+      "axisSlug": "soc-eixo-trabalho-tecnologia",
+      "level": 2,
+      "inepSlice": "A racionalização da produção industrial: linhas de montagem, produção em série e flexibilização just-in-time",
+      "description": "A cronometragem e divisão de tarefas no taylorismo, a produção em massa e esteira de Ford e o pós-fordismo/toyotismo com produção flexível, eliminação de estoques e polivalência dos trabalhadores.",
+      "prerequisites": ["soc-marx-classes-alienacao-capitalismo"],
+      "related": []
+    },
+    {
+      "slug": "soc-sociedade-rede-informacional",
+      "name": "Economia Informacional, Globalização em Rede e Desterritorialização",
+      "axisSlug": "soc-eixo-trabalho-tecnologia",
+      "level": 2,
+      "inepSlice": "A revolução da tecnologia da informação e a emergência da sociedade em rede globalizada",
+      "description": "A tese de Manuel Castells sobre a economia global, informacional e em rede: a base do conhecimento, a integração instantânea dos fluxos de capitais e a desterritorialização dos sistemas produtivos multinacionais.",
+      "prerequisites": ["soc-modelos-producao-taylor-ford-toyota"],
+      "related": []
+    },
+    {
+      "slug": "soc-automacao-desemprego-estrutural",
+      "name": "Automação Tecnológica, Inteligência Artificial e Desemprego Estrutural",
+      "axisSlug": "soc-eixo-trabalho-tecnologia",
+      "level": 3,
+      "inepSlice": "A substituição da força de trabalho por tecnologias inteligentes e a obsolescência de postos laborais",
+      "description": "O impacto da inteligência artificial, robótica e digitalização nas ocupações criativas e industriais (como na dublagem e logística), gerando desemprego estrutural crônico desvinculado de crises econômicas conjunturais.",
+      "prerequisites": ["soc-sociedade-rede-informacional"],
+      "related": []
+    },
+    {
+      "slug": "soc-precarizacao-trabalho-uberizacao",
+      "name": "Precarização do Trabalho, Plataformização e Uberização",
+      "axisSlug": "soc-eixo-trabalho-tecnologia",
+      "level": 3,
+      "inepSlice": "A desregulamentação trabalhista, perda de direitos históricos e o trabalhador subordinado a algoritmos",
+      "description": "A transferência dos riscos do negócio para o trabalhador, o falso estatuto de empreendedor autônomo nas plataformas digitais, jornadas exaustivas e a erosão dos sistemas de proteção social.",
+      "prerequisites": ["soc-sociedade-rede-informacional"],
+      "related": ["soc-automacao-desemprego-estrutural"]
+    },
+    {
+      "slug": "soc-divisao-sexual-racial-trabalho",
+      "name": "Divisão Sexual e Racial do Trabalho e o Cuidado Invisível",
+      "axisSlug": "soc-eixo-trabalho-tecnologia",
+      "level": 2,
+      "inepSlice": "As assimetrias de gênero e raça no mercado de trabalho e o trabalho reprodutivo não remunerado",
+      "description": "A sub-remuneração de mulheres e negros em funções idênticas, a sobrecarga do trabalho doméstico e de cuidado não pago atribuído culturalmente às mulheres e o teto de vidro nas carreiras executivas.",
+      "prerequisites": ["soc-marx-classes-alienacao-capitalismo"],
+      "related": ["soc-interseccionalidade-desigualdades"]
+    },
+    {
+      "slug": "soc-estratificacao-classes-brasil",
+      "name": "Estratificação Social, Classes e Mobilidade no Brasil",
+      "axisSlug": "soc-eixo-desigualdades-genero-raca",
+      "level": 1,
+      "inepSlice": "Hierarquias socioeconômicas, concentração de renda e os limites da mobilidade social ascendente",
+      "description": "A extrema concentração de riqueza e renda no Brasil, a persistência de abismos socioeconômicos entre classes e o papel da educação e do patrimônio familiar nas chances de vida dos indivíduos.",
+      "prerequisites": ["soc-marx-classes-alienacao-capitalismo"],
+      "related": []
+    },
+    {
+      "slug": "soc-racismo-estrutural-violencia",
+      "name": "Racismo Estrutural, Necropolítica e Desigualdades Raciais no Brasil",
+      "axisSlug": "soc-eixo-desigualdades-genero-raca",
+      "level": 2,
+      "inepSlice": "O racismo como componente estruturador das instituições, relações sociais e da violência policial",
+      "description": "A crítica de Silvio Almeida e a denúncia de Carolina Maria de Jesus sobre a herança escravocrata: a violência de Estado seletiva contra corpos negros, o racismo institucional e a naturalização das assimetrias raciais.",
+      "prerequisites": ["soc-estratificacao-classes-brasil"],
+      "related": []
+    },
+    {
+      "slug": "soc-genero-patriarcado-feminismos",
+      "name": "Relações de Gênero, Patriarcado e Movimentos Feministas",
+      "axisSlug": "soc-eixo-desigualdades-genero-raca",
+      "level": 2,
+      "inepSlice": "A construção social dos papéis de gênero e a opressão patriarcal nas instituições e esferas cotidianas",
+      "description": "A desnaturalização das identidades de gênero (Beauvoir), as ondas dos movimentos feministas pela igualdade de direitos e a crítica à heteronormatividade e ao machismo institucional.",
+      "prerequisites": ["soc-estratificacao-classes-brasil"],
+      "related": []
+    },
+    {
+      "slug": "soc-genero-violencia-feminicidio",
+      "name": "Violência de Gênero, Ciclo da Violência e Feminicídio",
+      "axisSlug": "soc-eixo-desigualdades-genero-raca",
+      "level": 3,
+      "inepSlice": "A espiral da violência doméstica (tensão, agressão e reconciliação) e seu desfecho letal no feminicídio",
+      "description": "As raízes estruturais da violência contra a mulher, a escalada progressiva do abuso psicológico e físico até a morte consumada (feminicídio), a Lei Maria da Penha e a responsabilização pública do agressor.",
+      "prerequisites": ["soc-genero-patriarcado-feminismos"],
+      "related": []
+    },
+    {
+      "slug": "soc-interseccionalidade-desigualdades",
+      "name": "Interseccionalidade: Cruzamento de Gênero, Raça e Classe",
+      "axisSlug": "soc-eixo-desigualdades-genero-raca",
+      "level": 3,
+      "inepSlice": "O acúmulo e entrecruzamento de opressões estruturais na experiência de grupos vulnerabilizados",
+      "description": "O conceito cunhado por Kimberlé Crenshaw e desenvolvido pelo feminismo negro (Lélia Gonzalez): a vulnerabilidade de mulheres negras e periféricas no topo das estatísticas de pobreza, violência e desamparo social por efeito conjunto de raça, classe e gênero.",
+      "prerequisites": ["soc-racismo-estrutural-violencia", "soc-genero-patriarcado-feminismos"],
+      "related": []
+    },
+    {
+      "slug": "soc-exclusao-social-pobreza",
+      "name": "Pobreza Estrutural, Segregação Urbana e Exclusão Social e Digital",
+      "axisSlug": "soc-eixo-desigualdades-genero-raca",
+      "level": 2,
+      "inepSlice": "A naturalização da precariedade, periferização e a barreira digital na sociedade contemporânea",
+      "description": "A privação de bens fundamentais (educação de qualidade, saneamento, internet e moradia digna), a marginalização territorial de favelas e periferias e a perpetuação da exclusão social sob o pretexto de fatalidade natural.",
+      "prerequisites": ["soc-estratificacao-classes-brasil"],
+      "related": ["soc-interseccionalidade-desigualdades"]
+    },
+    {
+      "slug": "soc-poder-estado-dominacao-legitimidade",
+      "name": "Estado, Poder Político e Formas de Dominação",
+      "axisSlug": "soc-eixo-poder-estado-cidadania",
+      "level": 2,
+      "inepSlice": "O monopólio do uso legítimo da força física e a burocracia racional no Estado moderno",
+      "description": "O conceito weberiano de Estado, a obediência civil pela crença na legitimidade das normas legais, a burocracia técnica e a separação entre a pessoa do governante e a função pública do cargo.",
+      "prerequisites": ["soc-weber-acao-social-compreensao"],
+      "related": []
+    },
+    {
+      "slug": "soc-cidadania-direitos-brasil",
+      "name": "Cidadania e Direitos Civis, Políticos e Sociais no Brasil",
+      "axisSlug": "soc-eixo-poder-estado-cidadania",
+      "level": 2,
+      "inepSlice": "A marcha dos direitos (T.H. Marshall) e a cidadania regulada e incompleta na história brasileira",
+      "description": "A conquista dos direitos civis (liberdade), políticos (voto) e sociais (previdência, saúde e educação); as teses sobre a cidadania no Brasil (José Murilo de Carvalho, Wanderley Guilherme dos Santos) e a Constituição Cidadã de 1988.",
+      "prerequisites": ["soc-poder-estado-dominacao-legitimidade"],
+      "related": []
+    },
+    {
+      "slug": "soc-movimentos-sociais-acao-coletiva",
+      "name": "Movimentos Sociais, Ação Coletiva e Democracia",
+      "axisSlug": "soc-eixo-poder-estado-cidadania",
+      "level": 2,
+      "inepSlice": "A mobilização social organizada como motor da ampliação de direitos e transformação histórica",
+      "description": "Os movimentos rurais (reforma agrária), urbanos (moradia digna), identitários (negro, indígena, LGBTQIA+) e ambientalistas; os repertórios de confronto, ocupações pacíficas e a pressão popular nas instituições democráticas.",
+      "prerequisites": ["soc-cidadania-direitos-brasil"],
+      "related": []
+    },
+    {
+      "slug": "soc-democracia-participacao-direitos-humanos",
+      "name": "Democracia, Participação Popular e Direitos Humanos",
+      "axisSlug": "soc-eixo-poder-estado-cidadania",
+      "level": 3,
+      "inepSlice": "A Declaração Universal dos Direitos Humanos e as garantias de dignidade contra o autoritarismo",
+      "description": "A universalidade, indivisibilidade e inalienabilidade dos direitos humanos fundamentais; a participação da sociedade civil em conselhos, audiências públicas e plebiscitos como aperfeiçoamento da democracia representativa.",
+      "prerequisites": ["soc-cidadania-direitos-brasil"],
+      "related": []
+    },
+    {
+      "slug": "soc-sociedade-consumo-modernidade-liquida",
+      "name": "Sociedade de Consumo, Efemeridade e Modernidade Líquida",
+      "axisSlug": "soc-eixo-sociedade-redes-consumo",
+      "level": 2,
+      "inepSlice": "A mercantilização das relações humanas, o consumismo desenfreado e a fragilidade dos vínculos",
+      "description": "A teoria da modernidade líquida de Zygmunt Bauman: a passagem da sociedade de produtores para a sociedade de consumidores, a obsolescência planejada, o descarte de mercadorias e afetos, e o individualismo contemporâneo.",
+      "prerequisites": ["soc-cultura-massa-industria-cultural"],
+      "related": []
+    },
+    {
+      "slug": "soc-redes-sociabilidade-digital",
+      "name": "Redes Digitais, Sociabilidade Contemporânea e Cooperação",
+      "axisSlug": "soc-eixo-sociedade-redes-consumo",
+      "level": 3,
+      "inepSlice": "As interações humanas mediadas por dispositivos digitais: cooperação, reciprocidade e novas sociabilidades",
+      "description": "A transformação das formas de solidariedade pelas redes telemáticas; como incentivos coletivos e conexões comunitárias virtuais estimulam a reciprocidade interpessoal e hábitos saudáveis, reconfigurando os laços sociais contemporâneos.",
+      "prerequisites": ["soc-sociedade-rede-informacional"],
+      "related": []
+    },
+    {
+      "slug": "soc-vigilancia-algoritmica-privacidade",
+      "name": "Capitalismo de Vigilância, Algoritmos e Esfera Pública Digital",
+      "axisSlug": "soc-eixo-sociedade-redes-consumo",
+      "level": 3,
+      "inepSlice": "A coleta em massa de dados comportamentais, controle algorítmico e a desinformação em rede",
+      "description": "A mercantilização de dados individuais pelo capitalismo de vigilância (Shoshana Zuboff), bolhas de informação, polarização em redes sociais, monetização de métricas de engajamento e as ameaças à privacidade e à democracia.",
+      "prerequisites": ["soc-sociedade-rede-informacional"],
+      "related": ["soc-redes-sociabilidade-digital"]
+    }
+  ]
+}
