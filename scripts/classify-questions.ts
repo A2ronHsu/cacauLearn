@@ -34,6 +34,7 @@ const TAXONOMY_BY_AREA_DISCIPLINE: Record<string, string> = {
   "CH:Geografia": "data/taxonomy/ch-geografia.json",
   "CH:Filosofia": "data/taxonomy/ch-filosofia.json",
   "CH:Sociologia": "data/taxonomy/ch-sociologia.json",
+  "LC:Língua Estrangeira": "data/taxonomy/lc-lingua-estrangeira.json",
 };
 
 function resolveClassificationFiles(explicitPath?: string): string[] {

@@ -1,0 +1,203 @@
+{
+  "area": "LC",
+  "discipline": "Língua Estrangeira",
+  "source": "Matriz de Referência ENEM / INEP — Linguagens, Códigos e suas Tecnologias (Língua Estrangeira Moderna: Inglês e Espanhol)",
+  "rootNode": {
+    "slug": "lingua-estrangeira-moderna",
+    "name": "Língua Estrangeira Moderna (Inglês e Espanhol)",
+    "level": 1,
+    "description": "Componente de Língua Estrangeira Moderna da área de Linguagens, Códigos e suas Tecnologias do ENEM, abrangendo leitura crítica, compreensão de gêneros textuais diversos, literatura, recursos coesivos, vocabulário contextualizado e a língua como instrumento de acesso a culturas e debates globais."
+  },
+  "axes": [
+    {
+      "slug": "le-eixo-estrategias-leitura",
+      "name": "Estratégias de Leitura e Recursos Coesivos",
+      "level": 1,
+      "inepReference": "Competência de Área 2: Associar vocábulos e expressões de um texto em LEM ao seu tema; identificar mecanismos de coesão e inferir o sentido de palavras pelo contexto.",
+      "description": "Técnicas de leitura instrumental (skimming, scanning), inferência contextual de vocabulário, marcadores de transição, conjunções e operadores argumentativos."
+    },
+    {
+      "slug": "le-eixo-generos-multimodalidade",
+      "name": "Gêneros Textuais, Mídias e Multimodalidade",
+      "level": 1,
+      "inepReference": "Competência de Área 2: Relacionar um texto em LEM, as estruturas linguísticas, sua função e seu uso social; interpretar textos multimodais e midiáticos.",
+      "description": "Compreensão de gêneros jornalísticos, tiras, charges, campanhas publicitárias e textos da cultura digital (redes sociais, posts e fóruns)."
+    },
+    {
+      "slug": "le-eixo-literatura-artes",
+      "name": "Literatura, Lírica e Expressão Cultural",
+      "level": 1,
+      "inepReference": "Competência de Área 2: Reconhecer a importância da produção cultural em LEM como representação da diversidade cultural e linguística.",
+      "description": "Análise de textos literários clássicos e contemporâneos em língua estrangeira, lírica poética, canções e relatos biográficos/memorialísticos."
+    },
+    {
+      "slug": "le-eixo-sociedade-identidade",
+      "name": "Cultura, Sociedade e Temas Globais Contemporâneos",
+      "level": 1,
+      "inepReference": "Competência de Área 2: Utilizar os conhecimentos da LEM como meio de ampliar as possibilidades de acesso a informações e debates contemporâneos sobre sociedade e direitos humanos.",
+      "description": "Debates contemporâneos veiculados em língua estrangeira: migrações e identidades, tecnologia e juventude, meio ambiente, relações de gênero e dinâmicas sociais."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "le-skimming-scanning-inferencia",
+      "name": "Estratégias de Leitura Instrumental: Skimming, Scanning e Inferência",
+      "axisSlug": "le-eixo-estrategias-leitura",
+      "level": 1,
+      "inepSlice": "Localização de informações explícitas e apreensão do sentido global do texto",
+      "description": "Aplicação de leitura rápida para captar a ideia central (skimming), busca pontual de dados e palavras-chave (scanning) e inferência de significados contextuais e atitudes do autor.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "le-conectivos-coesao-marcadores",
+      "name": "Marcadores Discursivos, Conectivos e Relações Coesivas",
+      "axisSlug": "le-eixo-estrategias-leitura",
+      "level": 2,
+      "inepSlice": "Identificação da função lógica de conectivos e articuladores textuais em língua estrangeira",
+      "description": "Operadores de contraste/concessão (however, although, nevertheless, sin embargo, a pesar de), adição, causa, consequência e referência pronominal coesiva.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": []
+    },
+    {
+      "slug": "le-falsos-cognatos-polissemia",
+      "name": "Vocabulário Contextual, Falsos Cognatos e Polissemia",
+      "axisSlug": "le-eixo-estrategias-leitura",
+      "level": 2,
+      "inepSlice": "Associação de termos e expressões idiomáticas ao contexto semântico temático",
+      "description": "Reconhecimento de falsos amigos (false friends / heterosemánticos), palavras com múltiplos sentidos conforme o contexto pragmático e formação de palavras (afixos e compostos).",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": []
+    },
+    {
+      "slug": "le-recursos-persuasao-intencionalidade",
+      "name": "Intencionalidade Discursiva e Recursos de Persuasão",
+      "axisSlug": "le-eixo-estrategias-leitura",
+      "level": 2,
+      "inepSlice": "Identificação do objetivo comunicativo, ponto de vista e público-alvo",
+      "description": "Identificação do propósito do texto (informar, convencer, ironizar, alertar, entreter), modais de certeza e probabilidade, e marcas de posicionamento autoral.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": ["le-conectivos-coesao-marcadores"]
+    },
+    {
+      "slug": "le-artigos-opiniao-jornalismo",
+      "name": "Gêneros Jornalísticos: Notícias, Artigos de Opinião e Editoriais",
+      "axisSlug": "le-eixo-generos-multimodalidade",
+      "level": 2,
+      "inepSlice": "Compreensão de textos jornalísticos e argumentativos de circulação na imprensa internacional",
+      "description": "Estrutura da notícia (lead e corpo), identificação da tese central e contra-argumentos em artigos de opinião, colunas e editoriais da mídia global (jornais, revistas e sites).",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": ["le-recursos-persuasao-intencionalidade"]
+    },
+    {
+      "slug": "le-tiras-charges-humor",
+      "name": "Quadrinhos, Tiras e Charges: Multimodalidade, Ironia e Humor",
+      "axisSlug": "le-eixo-generos-multimodalidade",
+      "level": 2,
+      "inepSlice": "Articulação entre linguagem verbal e não verbal em cartuns, charges e tirinhas cômicas",
+      "description": "Interpretação da interação entre elementos gráficos (expressões faciais, cenário, balões) e diálogos verbais; produção de efeito de humor, quebra de expectativa e ironia social.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": []
+    },
+    {
+      "slug": "le-publicidade-campanhas-sociais",
+      "name": "Anúncios Publicitários e Campanhas de Conscientização Social",
+      "axisSlug": "le-eixo-generos-multimodalidade",
+      "level": 2,
+      "inepSlice": "A linguagem apelativa/conativa e os slogans em campanhas institucionais e anúncios",
+      "description": "Estratégias de engajamento do leitor para mudança de atitude ou adesão a causas públicas (saúde, trânsito, meio ambiente), uso de imperativos e recursos visuais persuasivos.",
+      "prerequisites": ["le-recursos-persuasao-intencionalidade"],
+      "related": ["le-tiras-charges-humor"]
+    },
+    {
+      "slug": "le-discurso-digital-redes",
+      "name": "Linguagem Digital: Redes Sociais, Posts, Fóruns e Comentários",
+      "axisSlug": "le-eixo-generos-multimodalidade",
+      "level": 2,
+      "inepSlice": "Textos da cultura digital e mídias sociais: formatos, abreviações e dinâmicas interativas",
+      "description": "Análise de relatos de jovens em plataformas digitais (Instagram, Twitter/X, blogs), termos específicos da web, o debate sobre o impacto das mídias digitais e padrões de sociabilidade online.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": ["le-artigos-opiniao-jornalismo"]
+    },
+    {
+      "slug": "le-poesia-lirica-recursos",
+      "name": "Poesia, Lírica Moderna e Recursos Estilísticos",
+      "axisSlug": "le-eixo-literatura-artes",
+      "level": 2,
+      "inepSlice": "A expressão poética em língua estrangeira: métrica, imagens líricas e sentimentalidade",
+      "description": "Análise da voz lírica, metáforas, musicalidade, rimas e temas como solidão, incomunicabilidade na modernidade, amor e passagem do tempo (como na poesia de Carol Duffy).",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": []
+    },
+    {
+      "slug": "le-narrativa-literaria-sociedade",
+      "name": "Narrativa Literária: Romance, Conto e Crítica Social",
+      "axisSlug": "le-eixo-literatura-artes",
+      "level": 2,
+      "inepSlice": "Obras e autores clássicos e contemporâneos em língua estrangeira e seus contextos históricos",
+      "description": "Leitura de excertos literários (como Jane Austen, George Orwell, Gabriel García Márquez), caracterização de personagens, conflitos dramáticos e o diálogo entre convenções de época e a contemporaneidade.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": []
+    },
+    {
+      "slug": "le-memorias-biografia-diaspora",
+      "name": "Biografias, Memórias e Relatos de Vida",
+      "axisSlug": "le-eixo-literatura-artes",
+      "level": 2,
+      "inepSlice": "Trajetórias pessoais, narrativas autobiográficas e memórias coletivas",
+      "description": "Relatos em primeira pessoa sobre processos de migração, experiências de exílio, infância e pertencimento comunitário em contextos pluriculturais (como a diáspora cubana nos Estados Unidos).",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": ["le-narrativa-literaria-sociedade"]
+    },
+    {
+      "slug": "le-musica-letras-manifestacoes",
+      "name": "Canções, Letras Musicais e Expressões da Cultura Popular",
+      "axisSlug": "le-eixo-literatura-artes",
+      "level": 2,
+      "inepSlice": "Manifestações musicais e canções em língua estrangeira como crítica social e arte",
+      "description": "Interpretação de letras de canções em inglês e espanhol, engajamento sociopolítico, jogos de palavras, gírias e a representação de movimentos juvenis e culturais.",
+      "prerequisites": ["le-poesia-lirica-recursos"],
+      "related": []
+    },
+    {
+      "slug": "le-identidades-migracoes-interculturalidade",
+      "name": "Identidades Híbridas, Diásporas e Relações Interculturais",
+      "axisSlug": "le-eixo-sociedade-identidade",
+      "level": 2,
+      "inepSlice": "A experiência de comunidades imigrantes, multiculturalismo e convivência entre culturas",
+      "description": "O convívio entre grupos étnicos em sociedades plurais, a formação de identidades bifacetadas ou híbridas em enclaves comunitários, e o combate à xenofobia e à discriminação.",
+      "prerequisites": ["le-memorias-biografia-diaspora"],
+      "related": []
+    },
+    {
+      "slug": "le-tecnologia-comportamento-redes-sociais",
+      "name": "Tecnologia, Juventude e Comportamento na Era Digital",
+      "axisSlug": "le-eixo-sociedade-identidade",
+      "level": 2,
+      "inepSlice": "Reflexão sobre os impactos psicossociais da hiperconexão e das redes no cotidiano juvenil",
+      "description": "A discussão em artigos e ensaios contemporâneos sobre ansiedade, dependência de aprovação por curtidas, cultura da comparação e saúde mental de adolescentes na era das redes sociais.",
+      "prerequisites": ["le-discurso-digital-redes"],
+      "related": []
+    },
+    {
+      "slug": "le-relacoes-interpessoais-costumes-epocas",
+      "name": "Relações Interpessoais, Costumes e Expectativas Sociais",
+      "axisSlug": "le-eixo-sociedade-identidade",
+      "level": 2,
+      "inepSlice": "Comparação de costumes, expectativas românticas e padrões sociais em diferentes épocas",
+      "description": "A permanência e transformação de critérios de seleção de parceiros afetivos (requisitos socioeconômicos, estéticos e culturais) do século XIX aos aplicativos de relacionamento da atualidade.",
+      "prerequisites": ["le-narrativa-literaria-sociedade"],
+      "related": []
+    },
+    {
+      "slug": "le-ingles-espanhol-linguas-francas",
+      "name": "O Inglês e o Espanhol como Línguas Francas Globais",
+      "axisSlug": "le-eixo-sociedade-identidade",
+      "level": 1,
+      "inepSlice": "A presença das línguas estrangeiras na comunicação global, ciência, negócios e cultura",
+      "description": "O papel das línguas hegemônicas no intercâmbio global, variedades linguísticas (World Englishes / Espanhol da América e Europa) e o direito à comunicação sem preconceitos de sotaque.",
+      "prerequisites": [],
+      "related": []
+    }
+  ]
+}

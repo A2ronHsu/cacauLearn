@@ -1,0 +1,53 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "LC",
+  "discipline": "Língua Estrangeira",
+  "items": [
+    {
+      "originalNumber": 1,
+      "primaryTopicSlug": "le-tiras-charges-humor",
+      "secondaryTopicSlugs": ["le-skimming-scanning-inferencia"],
+      "competencyCode": "C2",
+      "skillCode": "H7",
+      "difficulty": "EASY",
+      "rationale": "O efeito cômico da tirinha provém da quebra de expectativa: enquanto o homem-fera lista os horrores fatais do castelo isolado para amedrontar a esposa, a mulher desconsidera as ameaças e comemora com entusiasmo a imensa biblioteca encontrada, evidenciando seu gosto pela prática da leitura. Distratores sugerem medo ou revolta com o casamento, opostos à tranquilidade retratada."
+    },
+    {
+      "originalNumber": 2,
+      "primaryTopicSlug": "le-tecnologia-comportamento-redes-sociais",
+      "secondaryTopicSlugs": ["le-discurso-digital-redes", "le-conectivos-coesao-marcadores"],
+      "competencyCode": "C2",
+      "skillCode": "H5",
+      "difficulty": "EASY",
+      "rationale": "O vocábulo 'downsides' (desvantagens / aspectos negativos) introduz a reflexão crítica sobre os efeitos nocivos do Instagram, explicitando que a busca por validação e a comparação com vidas idealizadas elevam as taxas de ansiedade e depressão entre adolescentes. Distratores citando recursos de foto ou aproximação interpessoal ignoram a carga semântica desfavorável do termo."
+    },
+    {
+      "originalNumber": 3,
+      "primaryTopicSlug": "le-poesia-lirica-recursos",
+      "secondaryTopicSlugs": ["le-tecnologia-comportamento-redes-sociais"],
+      "competencyCode": "C2",
+      "skillCode": "H8",
+      "difficulty": "MEDIUM",
+      "rationale": "As metáforas de distanciamento e falha técnica no poema de Carol Duffy ('broken chord', 'image is blurred', 'nothing my thumbs press will ever be heard') expressam a incapacidade das mensagens de texto telemáticas em transmitir afeto e presença real, gerando profunda insatisfação com a comunicação virtual fragmentada. Distratores que apontam entusiasmo ou contentamento invertem o tom melancólico."
+    },
+    {
+      "originalNumber": 4,
+      "primaryTopicSlug": "le-relacoes-interpessoais-costumes-epocas",
+      "secondaryTopicSlugs": ["le-narrativa-literaria-sociedade", "le-artigos-opiniao-jornalismo"],
+      "competencyCode": "C2",
+      "skillCode": "H6",
+      "difficulty": "MEDIUM",
+      "rationale": "O artigo traça um paralelo explícito entre os requisitos matrimoniais do século XIX descritos nos romances de Jane Austen e os perfis em aplicativos de namoro atuais ('how much has — or hasn’t — changed?'), evidenciando a persistência de exigências financeiras, estéticas e classistas na seleção de parceiros amorosos em épocas distintas. Alternativas com foco unidimensional reduzem o escopo do texto."
+    },
+    {
+      "originalNumber": 5,
+      "primaryTopicSlug": "le-memorias-biografia-diaspora",
+      "secondaryTopicSlugs": ["le-identidades-migracoes-interculturalidade"],
+      "competencyCode": "C2",
+      "skillCode": "H7",
+      "difficulty": "EASY",
+      "rationale": "O autor utiliza suas memórias autobiográficas de infância para retratar o expressivo enclave comunitário cubano estabelecido em Miami nos anos 1970, onde os laços do exílio criaram uma rede de pertencimento e normalidade que acolheu os imigrantes sem que se sentissem marginalizados (cenário de integração de cubanos nos EUA). Distratores sobre qualificação profissional ou educação ignoram o aspecto identitário."
+    }
+  ]
+}
