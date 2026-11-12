@@ -1,0 +1,377 @@
+{
+  "area": "LC",
+  "discipline": "Língua Portuguesa",
+  "source": "Matriz de Referência ENEM / INEP — Linguagens, Códigos e suas Tecnologias (Língua Portuguesa, Literatura, Artes, Educação Física e TICs)",
+  "rootNode": {
+    "slug": "lingua-portuguesa-geral",
+    "name": "Língua Portuguesa, Literatura, Artes e Educação Física",
+    "level": 1,
+    "description": "Componente de Língua Portuguesa da área de Linguagens, Códigos e suas Tecnologias do ENEM, abrangendo gêneros textuais, interpretação, variação linguística, gramática contextualizada, história da literatura brasileira, artes visuais, música, cultura corporal e tecnologias da comunicação."
+  },
+  "axes": [
+    {
+      "slug": "lp-eixo-generos-compreensao",
+      "name": "Gêneros Textuais, Leitura e Estratégias Discursivas",
+      "level": 1,
+      "inepReference": "Competências de Área 6, 7 e 9: Compreender e usar os sistemas de comunicação; aplicar tecnologias da informação nas linguagens; analisar estratégias argumentativas e recursos persuasivos.",
+      "description": "Tipologias textuais, gêneros de circulação social (jornalísticos, publicitários, crônica), coesão, coerência, intencionalidade discursiva e multimodalidade."
+    },
+    {
+      "slug": "lp-eixo-variacao-linguistica-gramatica",
+      "name": "Variação Linguística, Norma e Gramática em Uso",
+      "level": 1,
+      "inepReference": "Competência de Área 8: Compreender e usar a língua portuguesa como língua materna, geradora de significação e integradora da organização do mundo e da própria identidade.",
+      "description": "Variedades regionais, sociais e estilísticas, preconceito linguístico, diversidade das línguas indígenas, classes gramaticais em contexto e figuras de linguagem."
+    },
+    {
+      "slug": "lp-eixo-literatura-brasileira",
+      "name": "Literatura Brasileira, Movimentos Literários e Poéticas",
+      "level": 1,
+      "inepReference": "Competência de Área 5: Analisar, interpretar e aplicar recursos expressivos das linguagens, relacionando textos com seus contextos de produção na literatura brasileira.",
+      "description": "Da literatura colonial ao Romantismo, Realismo machadiano, Naturalismo, Pré-Modernismo, fases do Modernismo brasileiro e a literatura contemporânea periférica."
+    },
+    {
+      "slug": "lp-eixo-artes-visuais-musica",
+      "name": "Artes Visuais, Música e Manifestações Culturais",
+      "level": 1,
+      "inepReference": "Competência de Área 4: Reconhecer a arte como fenômeno cultural e estético gerador de significação e integrador da identidade e da cidadania.",
+      "description": "Patrimônio artístico ocidental e brasileiro, vanguardas europeias modernas, arte contemporânea e intervenções urbanas, e movimentos da música popular brasileira."
+    },
+    {
+      "slug": "lp-eixo-cultura-corporal",
+      "name": "Cultura Corporal, Esporte e Sociedade",
+      "level": 1,
+      "inepReference": "Competência de Área 3: Compreender e usar a linguagem corporal como relevante para a própria vida, integradora social e formadora da identidade.",
+      "description": "O esporte como prática social, representatividade e gênero, ética esportiva, combate ao sedentarismo como saúde pública e modalidades radicais na natureza."
+    },
+    {
+      "slug": "lp-eixo-tics-linguagem-digital",
+      "name": "Tecnologias da Informação e Comunicação e Linguagem Digital",
+      "level": 1,
+      "inepReference": "Competência de Área 1: Aplicar as tecnologias da comunicação e da informação na escola, no trabalho e em outros contextos relevantes para sua vida.",
+      "description": "Impactos das redes sociais na sociabilidade e saúde mental, desigualdade no acesso à internet (fratura digital) e a coexistência entre o livro impresso e o digital."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "lp-generos-jornalisticos-opinativos",
+      "name": "Gêneros Jornalísticos e Textos de Opinião: Notícia, Reportagem e Editorial",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 1,
+      "inepSlice": "Identificação da tese, argumentos e contra-argumentos em textos jornalísticos informativos e opinativos",
+      "description": "A estrutura da notícia, da reportagem investigativa e do artigo de opinião; distinção entre fato e opinião e a intencionalidade discursiva do veículo.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-cronica-narrativa-cotidiano",
+      "name": "A Crônica Brasileira: Narrativa do Cotidiano, Humor e Reflexão",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 2,
+      "inepSlice": "A crônica como gênero híbrido entre jornalismo e literatura na observação do cotidiano",
+      "description": "Características da crônica (brevidade, linguagem coloquial, humor, lirismo e ironia) em autores centrais como Clarice Lispector, Rubem Braga, Fernanda Torres, Martha Medeiros e Antônio Prata.",
+      "prerequisites": ["lp-generos-jornalisticos-opinativos"],
+      "related": []
+    },
+    {
+      "slug": "lp-resenha-critica-divulgacao",
+      "name": "Resenha Crítica, Sinopse e Ensaios Culturais",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 2,
+      "inepSlice": "Avaliação crítica de obras artísticas, literárias e cinematográficas",
+      "description": "A diferença entre resumo informativo e resenha valorativa; a construção da análise crítica sobre produções culturais (como o documentário Elena de Petra Costa).",
+      "prerequisites": ["lp-generos-jornalisticos-opinativos"],
+      "related": []
+    },
+    {
+      "slug": "lp-publicidade-propaganda-persuasao",
+      "name": "Publicidade, Propaganda e Recursos de Persuasão",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 2,
+      "inepSlice": "Função apelativa/conativa da linguagem e estratégias de convencimento em campanhas sociais e comerciais",
+      "description": "O uso de slogans, verbos no imperativo, trocadilhos, argumentos de autoridade e recursos visuais em campanhas de utilidade pública (saúde, trânsito, vacinação).",
+      "prerequisites": ["lp-generos-jornalisticos-opinativos"],
+      "related": []
+    },
+    {
+      "slug": "lp-textos-multimodais-infograficos",
+      "name": "Textos Multimodais: Infográficos, Quadrinhos e Cartuns",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 2,
+      "inepSlice": "Interpretação da complementaridade entre linguagem verbal e não verbal",
+      "description": "Leitura de dados espaciais e gráficos em infográficos explicativos, quebra de expectativa em tirinhas e a síntese visual de charges críticas.",
+      "prerequisites": [],
+      "related": ["lp-publicidade-propaganda-persuasao"]
+    },
+    {
+      "slug": "lp-coesao-coerencia-recursos-expressivos",
+      "name": "Coesão Textual, Coerência e Mecanismos de Encadeamento",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 2,
+      "inepSlice": "Mecanismos gramaticais e semânticos que garantem a unidade e progressão do texto",
+      "description": "Coesão referencial (anáfora, catáfora, elipse), coesão sequencial por conectivos lógicos, paralelismo sintático, justaposição e enumeração de fatos.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-variacao-linguistica-preconceito",
+      "name": "Variação Linguística, Adequação e Preconceito Linguístico",
+      "axisSlug": "lp-eixo-variacao-linguistica-gramatica",
+      "level": 1,
+      "inepSlice": "Variedades regionais, sociais, etárias e estilísticas e a crítica ao purismo excludente",
+      "description": "A língua como patrimônio dinâmico e heterogêneo; o combate ao preconceito linguístico e ao complexo de falar difícil (jargões pedantes); o princípio da adequação discursiva ao contexto.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-diversidade-linguistica-indigenas",
+      "name": "Diversidade Linguística e Políticas de Valorização das Línguas Indígenas",
+      "axisSlug": "lp-eixo-variacao-linguistica-gramatica",
+      "level": 2,
+      "inepSlice": "O plurilinguismo no Brasil e a resistência das línguas indígenas originárias",
+      "description": "A invisibilização das mais de 200 línguas indígenas faladas no Brasil, a luta pelo letramento bilíngue em territórios originários e a importância do patrimônio linguístico nacional.",
+      "prerequisites": ["lp-variacao-linguistica-preconceito"],
+      "related": []
+    },
+    {
+      "slug": "lp-norma-padrao-usos-reais",
+      "name": "Norma-Padrão e Gramática em Uso: Concordância, Regência e Colocação",
+      "axisSlug": "lp-eixo-variacao-linguistica-gramatica",
+      "level": 2,
+      "inepSlice": "A tensão criativa entre a prescrição gramatical tradicional e os usos reais da fala brasileira",
+      "description": "A colocação pronominal em diálogos informais (próclise espontânea versus ênclise prescrita em Luis Fernando Verissimo), regências populares e a vitalidade da linguagem cotidiana.",
+      "prerequisites": ["lp-variacao-linguistica-preconceito"],
+      "related": []
+    },
+    {
+      "slug": "lp-figuras-linguagem-metalinguagem",
+      "name": "Figuras de Linguagem, Funções da Linguagem e Metalinguagem",
+      "axisSlug": "lp-eixo-variacao-linguistica-gramatica",
+      "level": 2,
+      "inepSlice": "Recursos expressivos de estilo e as seis funções da linguagem de Roman Jakobson",
+      "description": "Metáfora, metonímia, antítese, paradoxo, hipérbole, ironia; as funções emotiva, conativa, referencial, fática, poética e metalinguística (a linguagem falando sobre a própria linguagem).",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-lingua-sociedade-signo",
+      "name": "A Língua como Prática Social e o Signo Linguístico",
+      "axisSlug": "lp-eixo-variacao-linguistica-gramatica",
+      "level": 2,
+      "inepSlice": "A linguagem como instrumento de classificação da realidade e reprodução de visões de mundo",
+      "description": "A concepção da língua não como mera nomenclatura passiva, mas como sistema estruturador que categoriza a experiência e reflete ideologias e relações sociais.",
+      "prerequisites": ["lp-variacao-linguistica-preconceito"],
+      "related": []
+    },
+    {
+      "slug": "lp-literatura-colonial-romantismo",
+      "name": "Do Quinhentismo ao Romantismo: A Construção da Identidade Nacional",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 1,
+      "inepSlice": "As primeiras manifestações literárias no Brasil e o projeto romântico nacionalista do século XIX",
+      "description": "Carta de Caminha, Barroco de Gregório de Matos, Arcadismo mineiro e o Romantismo (Gonçalves Dias, José de Alencar, Castro Alves e a poesia condoreira).",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-romantismo-abolicionismo-feminino",
+      "name": "Romantismo Abolicionista e Autoria Feminina Negra: Maria Firmina dos Reis",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 2,
+      "inepSlice": "O protagonismo pioneiro de mulheres e escritores negros na crítica à escravidão colonial",
+      "description": "A obra pioneira de Maria Firmina dos Reis (Úrsula, A escrava) inaugurando a literatura afro-brasileira antiescravista sob perspectiva feminina humanizadora dos cativos.",
+      "prerequisites": ["lp-literatura-colonial-romantismo"],
+      "related": []
+    },
+    {
+      "slug": "lp-realismo-naturalismo-machado",
+      "name": "Realismo e Naturalismo no Brasil: A Ironia de Machado de Assis",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 2,
+      "inepSlice": "A desmistificação das ilusões românticas: o ceticismo machadiano e o determinismo naturalista",
+      "description": "Machado de Assis e a crítica demolidora à hipocrisia burguesa do Segundo Reinado (Memórias Póstumas, Dom Casmurro, Esaú e Jacó); o Naturalismo de Aluísio Azevedo (O Cortiço) e Manuel de Oliveira Paiva (Dona Guidinha do Poço).",
+      "prerequisites": ["lp-literatura-colonial-romantismo"],
+      "related": []
+    },
+    {
+      "slug": "lp-parnasianismo-simbolismo-pre-modernismo",
+      "name": "Parnasianismo, Simbolismo e o Pré-Modernismo Brasileiro",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 2,
+      "inepSlice": "O formalismo estético de fim de século e a literatura de denúncia dos sertões e periferias",
+      "description": "O rigor formal parnasiano (Olavo Bilac, Coelho Netto), a musicalidade simbolista (Cruz e Sousa) e a fratura pré-modernista com Euclides da Cunha (Os Sertões), Lima Barreto (Triste Fim de Policarpo Quaresma) e João do Rio (A alma encantadora das ruas).",
+      "prerequisites": ["lp-realismo-naturalismo-machado"],
+      "related": []
+    },
+    {
+      "slug": "lp-modernismo-primeira-fase-1922",
+      "name": "Modernismo de 1922: Ruptura Estética, Nacionalismo Crítico e Antropofagia",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 2,
+      "inepSlice": "A Semana de Arte Moderna de 1922 e a renovação da linguagem poética e narrativa brasileira",
+      "description": "A destruição do passadismo acadêmico, o verso livre, o humor, a valorização da oralidade brasileira e o Manifesto Antropófago de Oswald de Andrade e Mário de Andrade (Macunaíma).",
+      "prerequisites": ["lp-parnasianismo-simbolismo-pre-modernismo"],
+      "related": []
+    },
+    {
+      "slug": "lp-modernismo-segunda-fase-prosa",
+      "name": "Modernismo de 1930 (Prosa): O Romance Regionalista e Social",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 3,
+      "inepSlice": "A narrativa de denúncia social, o drama dos retirantes da seca e as tensões no campo",
+      "description": "A maturidade do romance social brasileiro em José Américo de Almeida (A Bagaceira), Graciliano Ramos (Vidas Secas), Rachel de Queiroz (O Quinze), Jorge Amado (Capitães da Areia) e a prosa intimista de Cornélio Penna.",
+      "prerequisites": ["lp-modernismo-primeira-fase-1922"],
+      "related": []
+    },
+    {
+      "slug": "lp-modernismo-segunda-fase-poesia",
+      "name": "Modernismo de 1930 (Poesia): Drummond, Vinicius e a Poesia Social",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 3,
+      "inepSlice": "A lírica do sentimento do mundo, a reflexão existencial e o engajamento ético-político",
+      "description": "A poesia maior de Carlos Drummond de Andrade (Sentimento do Mundo, A Rosa do Povo), a espiritualidade de Cecília Meireles e o lirismo de Vinicius de Moraes.",
+      "prerequisites": ["lp-modernismo-primeira-fase-1922"],
+      "related": []
+    },
+    {
+      "slug": "lp-modernismo-terceira-fase-clarice-rosa",
+      "name": "Geração de 45: O Sertão Metafísico de Guimarães Rosa e o Intimismo de Clarice",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 3,
+      "inepSlice": "A reinvenção da linguagem em Grande Sertão: Veredas e o fluxo de consciência clariceano",
+      "description": "A epopeia linguística e ontológica de Guimarães Rosa, a investigação da epifania e da condição humana em Clarice Lispector (A Paixão Segundo G.H., A Hora da Estrela) e a geometria poética de João Cabral de Melo Neto (Morte e Vida Severina).",
+      "prerequisites": ["lp-modernismo-segunda-fase-prosa", "lp-modernismo-segunda-fase-poesia"],
+      "related": []
+    },
+    {
+      "slug": "lp-literatura-contemporanea-marginal-periferica",
+      "name": "Literatura Contemporânea, Vozes Marginais e Poéticas Periféricas",
+      "axisSlug": "lp-eixo-literatura-brasileira",
+      "level": 3,
+      "inepSlice": "A literatura testemunhal das favelas, slams, poesia marginal e a autoria contemporânea",
+      "description": "A potência documental e poética de Carolina Maria de Jesus (Quarto de Despejo), a literatura marginal urbana de Ferréz, os slams e a consagração de vozes contemporâneas que desafiam os cânones tradicionais.",
+      "prerequisites": ["lp-modernismo-terceira-fase-clarice-rosa"],
+      "related": ["lp-romantismo-abolicionismo-feminino"]
+    },
+    {
+      "slug": "lp-arte-classica-academica-patrimonio",
+      "name": "Arte Clássica, Escultura Ocidental e Patrimônio Histórico",
+      "axisSlug": "lp-eixo-artes-visuais-musica",
+      "level": 1,
+      "inepSlice": "O legado estético greco-romano, a expressividade do sofrimento no período helenístico e o cânone acadêmico",
+      "description": "A busca da harmonia, o drama e expressividade da escultura helenística (grupo de Laocoonte e seus filhos), o Barroco e a pintura histórica da Academia Imperial no Brasil.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-vanguardas-europeias-ruptura",
+      "name": "Vanguardas Artísticas Europeias e a Revolução do Ready-Made",
+      "axisSlug": "lp-eixo-artes-visuais-musica",
+      "level": 2,
+      "inepSlice": "O rompimento com o academicismo e o conceito inovador de arte no século XX",
+      "description": "Cubismo, Futurismo, Expressionismo, Surrealismo e o Dadaísmo de Marcel Duchamp: a criação do ready-made (descontextualização do objeto manufaturado como provocação conceitual).",
+      "prerequisites": ["lp-arte-classica-academica-patrimonio"],
+      "related": []
+    },
+    {
+      "slug": "lp-arte-contemporanea-intervencao-urbana",
+      "name": "Arte Contemporânea, Intervenções Urbanas e Instalações",
+      "axisSlug": "lp-eixo-artes-visuais-musica",
+      "level": 3,
+      "inepSlice": "A ocupação estética dos espaços públicos e a arte como denúncia socioambiental",
+      "description": "O concreto e o neoconcretismo (Geraldo de Barros, Hélio Oiticica, Lygia Clark), grafite, street art e intervenções urbanas efêmeras que alertam para a poluição e a vivência na metrópole (como as garrafas gigantes de Eduardo Srur no Tietê).",
+      "prerequisites": ["lp-vanguardas-europeias-ruptura"],
+      "related": []
+    },
+    {
+      "slug": "lp-musica-popular-brasileira-movimentos",
+      "name": "Música Popular Brasileira: Canção Engajada, Tropicália e Manguebeat",
+      "axisSlug": "lp-eixo-artes-visuais-musica",
+      "level": 2,
+      "inepSlice": "A canção popular como crônica social, resistência política e síntese da cultura brasileira",
+      "description": "A canção de protesto dos anos 60 (Chico Buarque e Geraldo Vandré), a antropofagia sonora da Tropicália e a explosão do Manguebeat pernambucano nos anos 90 (Chico Science e Nação Zumbi integrando maracatu, rock e hip-hop).",
+      "prerequisites": [],
+      "related": ["lp-vanguardas-europeias-ruptura"]
+    },
+    {
+      "slug": "lp-esporte-sociedade-inclusao-genero",
+      "name": "Esporte, Representatividade e Quebra de Paradigmas de Gênero",
+      "axisSlug": "lp-eixo-cultura-corporal",
+      "level": 1,
+      "inepSlice": "A inserção da mulher em modalidades historicamente masculinizadas e a representatividade esportiva",
+      "description": "O esporte como arena de afirmação de direitos e superação do machismo; o impacto da conquista olímpica de Rayssa Leal no skate street na desconstrução da noção do skate como espaço exclusivo dos homens.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-violencia-etica-torcidas-futebol",
+      "name": "Violência no Esporte, Torcidas Organizadas e Relações Sociais",
+      "axisSlug": "lp-eixo-cultura-corporal",
+      "level": 2,
+      "inepSlice": "A violência em eventos esportivos como reflexo das contradições e precariedades sociais",
+      "description": "A análise sociológica dos confrontos entre torcedores, vandalismo e arrastões em estádios como sintoma das tensões e da insegurança que atravessam as cidades brasileiras.",
+      "prerequisites": ["lp-esporte-sociedade-inclusao-genero"],
+      "related": []
+    },
+    {
+      "slug": "lp-saude-sedentarismo-qualidade-vida",
+      "name": "Práticas Corporais, Sedentarismo e Políticas Públicas de Saúde e Lazer",
+      "axisSlug": "lp-eixo-cultura-corporal",
+      "level": 2,
+      "inepSlice": "O sedentarismo como problema de saúde coletiva e a necessidade de espaços públicos acessíveis",
+      "description": "As barreiras socioeconômicas para a prática regular de atividade física pela população trabalhadora e a demanda por políticas públicas de democratização de parques, ciclovias e instalações esportivas.",
+      "prerequisites": ["lp-esporte-sociedade-inclusao-genero"],
+      "related": []
+    },
+    {
+      "slug": "lp-esportes-aventura-natureza",
+      "name": "Esportes de Aventura, Práticas Radicais e Adaptação Espacial",
+      "axisSlug": "lp-eixo-cultura-corporal",
+      "level": 2,
+      "inepSlice": "Modalidades alternativas de lazer ativo, risco controlado e reinvenção dos espaços",
+      "description": "A criatividade dos praticantes de esportes radicais e de aventura (como mountainboard, parkour e surf) na adaptação de equipamentos e reaproveitamento de terrenos naturais e urbanos sem regras rígidas predeterminadas.",
+      "prerequisites": ["lp-esporte-sociedade-inclusao-genero"],
+      "related": []
+    },
+    {
+      "slug": "lp-inclusao-digital-fratura-social",
+      "name": "Inclusão Digital, Letramento Tecnológico e Desigualdades de Acesso",
+      "axisSlug": "lp-eixo-tics-linguagem-digital",
+      "level": 1,
+      "inepSlice": "A fratura digital e as disparidades socioeconômicas no acesso às tecnologias da informação",
+      "description": "Os limites do acesso à internet e computadores entre diferentes classes sociais no Brasil, a necessidade de totens e projetos de inclusão digital e a superação da barreira tecnológica para a cidadania plena.",
+      "prerequisites": [],
+      "related": []
+    },
+    {
+      "slug": "lp-redes-sociais-saude-mental-jovens",
+      "name": "Redes Sociais, Cultura do Espetáculo e Saúde Mental dos Jovens",
+      "axisSlug": "lp-eixo-tics-linguagem-digital",
+      "level": 2,
+      "inepSlice": "Os impactos psicossociais da exibição de vidas perfeitas e da busca por curtidas nas plataformas",
+      "description": "A pressão pela visibilidade em redes como o Instagram, a comparação social constante, os efeitos no aumento de ansiedade e depressão na adolescência e a mercantilização da privacidade.",
+      "prerequisites": ["lp-inclusao-digital-fratura-social"],
+      "related": []
+    },
+    {
+      "slug": "lp-suportes-textuais-livro-digital",
+      "name": "História dos Suportes Textuais: Do Livro Impresso ao Suporte Digital",
+      "axisSlug": "lp-eixo-tics-linguagem-digital",
+      "level": 2,
+      "inepSlice": "A perenidade e transformações dos meios de leitura ao longo da história da cultura escrita",
+      "description": "A reflexão de Umberto Eco sobre a durabilidade e perfeição funcional do livro em papel como tecnologia cultural consolidada, que coexiste e se complementa com os suportes eletrônicos sem ser extinta.",
+      "prerequisites": ["lp-inclusao-digital-fratura-social"],
+      "related": []
+    },
+    {
+      "slug": "lp-generos-digitais-memes-posts",
+      "name": "Gêneros da Cultura Digital: Posts, Intertextualidade e Nativos Digitais",
+      "axisSlug": "lp-eixo-tics-linguagem-digital",
+      "level": 2,
+      "inepSlice": "Novas práticas de leitura e compartilhamento social de informações na internet",
+      "description": "A apropriação e hibridização de gêneros tradicionais em posts institucionais de conscientização cidadã, a linguagem dos memes e os desafios formativos na educação dos nativos digitais.",
+      "prerequisites": ["lp-inclusao-digital-fratura-social"],
+      "related": ["lp-textos-multimodais-infograficos"]
+    }
+  ]
+}

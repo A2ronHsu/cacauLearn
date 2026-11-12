@@ -1,0 +1,448 @@
+{
+  "year": 2022,
+  "edition": "REGULAR",
+  "area": "LC",
+  "discipline": "Língua Portuguesa",
+  "items": [
+    {
+      "originalNumber": 6,
+      "primaryTopicSlug": "lp-esporte-sociedade-inclusao-genero",
+      "secondaryTopicSlugs": [
+        "lp-generos-jornalisticos-opinativos"
+      ],
+      "competencyCode": "C3",
+      "skillCode": "H9",
+      "difficulty": "EASY",
+      "rationale": "A consagração de Rayssa Leal no skate street olímpico é apresentada como marco da desconstrução do preconceito de gênero que historicamente rotulava o skate como modalidade estritamente masculina. Distratores focam apenas em dados biográficos ou jornalísticos secundários."
+    },
+    {
+      "originalNumber": 7,
+      "primaryTopicSlug": "lp-violencia-etica-torcidas-futebol",
+      "secondaryTopicSlugs": [
+        "lp-esporte-sociedade-inclusao-genero"
+      ],
+      "competencyCode": "C3",
+      "skillCode": "H11",
+      "difficulty": "MEDIUM",
+      "rationale": "O relato de selvageria, brigas e saques ao redor do estádio evidencia que a violência esportiva não é um fenômeno isolado, mas sintoma e reflexo da precariedade da organização e segurança social no país. Distratores reduzem o problema a limitações pontuais de estádios ou rivalidades de clubes."
+    },
+    {
+      "originalNumber": 8,
+      "primaryTopicSlug": "lp-saude-sedentarismo-qualidade-vida",
+      "secondaryTopicSlugs": [
+        "lp-esporte-sociedade-inclusao-genero"
+      ],
+      "competencyCode": "C3",
+      "skillCode": "H10",
+      "difficulty": "EASY",
+      "rationale": "Os dados sobre 100 milhões de sedentários no Brasil justificam políticas públicas que facilitem a prática de exercícios com intervenções concretas sobre as barreiras (tempo, custo, cansaço) apontadas pela população trabalhadora. Distratores desconsideram as razões socioculturais do sedentarismo."
+    },
+    {
+      "originalNumber": 9,
+      "primaryTopicSlug": "lp-esportes-aventura-natureza",
+      "secondaryTopicSlugs": [
+        "lp-esporte-sociedade-inclusao-genero"
+      ],
+      "competencyCode": "C3",
+      "skillCode": "H10",
+      "difficulty": "EASY",
+      "rationale": "A gênese do mountainboard a partir do skate off-road ilustra a criatividade dos praticantes de esportes radicais para adaptar equipamentos a novos terrenos naturais e declives sem a exigência de pistas pré-padronizadas. Distratores associam erroneamente a modalidade a rígidos padrões técnicos regulamentados."
+    },
+    {
+      "originalNumber": 10,
+      "primaryTopicSlug": "lp-cronica-narrativa-cotidiano",
+      "secondaryTopicSlugs": [
+        "lp-figuras-linguagem-metalinguagem"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H15",
+      "difficulty": "EASY",
+      "rationale": "Ao meditar sobre o ofício de cronista, Clarice Lispector sintetiza a essência do gênero crônica em sua brevidade, leveza no tratamento temático e tom confessional de conversa despretensiosa com o leitor. Distratores apontam distanciamento ou núcleos narrativos complexos, incompatíveis com a crônica."
+    },
+    {
+      "originalNumber": 11,
+      "primaryTopicSlug": "lp-generos-jornalisticos-opinativos",
+      "secondaryTopicSlugs": [
+        "lp-publicidade-propaganda-persuasao"
+      ],
+      "competencyCode": "C7",
+      "skillCode": "H21",
+      "difficulty": "EASY",
+      "rationale": "O texto jornalístico divulga o projeto de lei de vacinação gratuita de cães com o objetivo primordial de alertar e conscientizar a população sobre a gravidade da leishmaniose como problema de saúde pública urbana. Distratores focam em atribuições burocráticas ou disputas partidárias ausentes do texto."
+    },
+    {
+      "originalNumber": 12,
+      "primaryTopicSlug": "lp-resenha-critica-divulgacao",
+      "secondaryTopicSlugs": [
+        "lp-generos-jornalisticos-opinativos"
+      ],
+      "competencyCode": "C7",
+      "skillCode": "H23",
+      "difficulty": "MEDIUM",
+      "rationale": "O texto sobre o documentário Elena de Petra Costa cumpre a função de resenha crítica ao articular dados da narrativa fílmica com julgamentos valorativos sobre a sensibilidade e profundidade da obra. Distratores reduzem o texto a mera sinopse descritiva ou lançamento publicitário."
+    },
+    {
+      "originalNumber": 13,
+      "primaryTopicSlug": "lp-figuras-linguagem-metalinguagem",
+      "secondaryTopicSlugs": [
+        "lp-lingua-sociedade-signo"
+      ],
+      "competencyCode": "C8",
+      "skillCode": "H25",
+      "difficulty": "EASY",
+      "rationale": "O excerto contrapõe a classificação gramatical analítica das palavras à visão poética subjetiva, empregando expressivamente a metáfora para atribuir qualidades orgânicas e sensoriais à linguagem (“As palavras têm corpo e alma”). Distratores afirmam que o texto valoriza a gramática normativa ou estabelece comparações literais."
+    },
+    {
+      "originalNumber": 14,
+      "primaryTopicSlug": "lp-coesao-coerencia-recursos-expressivos",
+      "secondaryTopicSlugs": [
+        "lp-cronica-narrativa-cotidiano"
+      ],
+      "competencyCode": "C6",
+      "skillCode": "H18",
+      "difficulty": "MEDIUM",
+      "rationale": "A crônica de Fernanda Torres constrói sua virulência e indignação cômica por meio da justaposição rápida de sequências nominais e frases curtas sem conectivos formais, conferindo agilidade e ritmo exasperado ao protesto contra a calçada portuguesa. Distratores apontam encadeamento por conectivos lógicos ou sinônimos."
+    },
+    {
+      "originalNumber": 15,
+      "primaryTopicSlug": "lp-musica-popular-brasileira-movimentos",
+      "secondaryTopicSlugs": [
+        "lp-literatura-contemporanea-marginal-periferica"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H16",
+      "difficulty": "EASY",
+      "rationale": "Na canção Assentamento, Chico Buarque utiliza a linguagem poética engajada para denunciar o desamparo dos trabalhadores rurais sem-terra e a luta por moradia digna frente à concentração fundiária no Brasil. Distratores atribuem à canção conformismo, romantização bucólica ou indiferença social."
+    },
+    {
+      "originalNumber": 16,
+      "primaryTopicSlug": "lp-publicidade-propaganda-persuasao",
+      "secondaryTopicSlugs": [
+        "lp-textos-multimodais-infograficos"
+      ],
+      "competencyCode": "C9",
+      "skillCode": "H28",
+      "difficulty": "EASY",
+      "rationale": "A articulação entre a imagem dramática e o texto verbal na campanha de doação visa sensibilizar e persuadir a população sobre a necessidade vital de doações regulares de sangue para salvar vidas. Distratores sugerem finalidades mercadológicas ou burocráticas."
+    },
+    {
+      "originalNumber": 17,
+      "primaryTopicSlug": "lp-diversidade-linguistica-indigenas",
+      "secondaryTopicSlugs": [
+        "lp-variacao-linguistica-preconceito"
+      ],
+      "competencyCode": "C8",
+      "skillCode": "H26",
+      "difficulty": "EASY",
+      "rationale": "O texto celebra a trajetória do professor Txaywamãte para resgatar a língua de seu povo (Ikpeng), defendendo o reconhecimento e preservação das línguas indígenas originárias como patrimônio cultural imaterial inestimável da nação brasileira. Distratores tratam o bilinguismo como entrave à integração."
+    },
+    {
+      "originalNumber": 18,
+      "primaryTopicSlug": "lp-arte-contemporanea-intervencao-urbana",
+      "secondaryTopicSlugs": [
+        "lp-arte-classica-academica-patrimonio"
+      ],
+      "competencyCode": "C4",
+      "skillCode": "H12",
+      "difficulty": "EASY",
+      "rationale": "A intervenção urbana de Eduardo Srur instalando garrafas PET gigantes no leito poluído do Rio Tietê utiliza o impacto visual da arte pública contemporânea para provocar reflexão e choque cívico sobre a degradação ambiental urbana. Distratores sugerem mero embelezamento paisagístico ou valorização comercial do lixo."
+    },
+    {
+      "originalNumber": 19,
+      "primaryTopicSlug": "lp-generos-jornalisticos-opinativos",
+      "secondaryTopicSlugs": [
+        "lp-lingua-sociedade-signo"
+      ],
+      "competencyCode": "C7",
+      "skillCode": "H22",
+      "difficulty": "EASY",
+      "rationale": "A crônica sobre o jogo Cara a Cara analisa a ausência histórica de representatividade de pessoas negras e traços plurais nos brinquedos infantis, defendendo a diversidade como condição fundamental para a autoestima das crianças. Distratores desviam o foco para regras de jogos de tabuleiro."
+    },
+    {
+      "originalNumber": 20,
+      "primaryTopicSlug": "lp-publicidade-propaganda-persuasao",
+      "secondaryTopicSlugs": [
+        "lp-textos-multimodais-infograficos"
+      ],
+      "competencyCode": "C9",
+      "skillCode": "H28",
+      "difficulty": "EASY",
+      "rationale": "A campanha institucional de trânsito conjuga linguagem apelativa e apelo emocional para conscientizar os motoristas sobre a responsabilidade ética de proteger os pedestres e pedestres vulneráveis. Distratores tratam de arrecadação de multas ou aspectos mecânicos de veículos."
+    },
+    {
+      "originalNumber": 21,
+      "primaryTopicSlug": "lp-cronica-narrativa-cotidiano",
+      "secondaryTopicSlugs": [
+        "lp-redes-sociais-saude-mental-jovens"
+      ],
+      "competencyCode": "C7",
+      "skillCode": "H22",
+      "difficulty": "EASY",
+      "rationale": "Em Urgência emocional, Martha Medeiros tece uma reflexão crítica bem-humorada sobre a aceleração desenfreada da rotina e a cobrança por respostas instantâneas na era dos smartphones, propondo desaceleração e cultivo de afetos reais. Distratores elogiam a produtividade acelerada ou a eficiência técnica."
+    },
+    {
+      "originalNumber": 22,
+      "primaryTopicSlug": "lp-variacao-linguistica-preconceito",
+      "secondaryTopicSlugs": [
+        "lp-norma-padrao-usos-reais"
+      ],
+      "competencyCode": "C8",
+      "skillCode": "H27",
+      "difficulty": "EASY",
+      "rationale": "O texto O complexo de falar difícil critica veementemente a afetação pedante e o uso intencional de jargões herméticos para intimidar interlocutores, defendendo que a verdadeira competência comunicativa reside na clareza e na acessibilidade social da linguagem. Distratores elogiam o rebuscamento como sinal de erudição superior."
+    },
+    {
+      "originalNumber": 23,
+      "primaryTopicSlug": "lp-inclusao-digital-fratura-social",
+      "secondaryTopicSlugs": [
+        "lp-arte-contemporanea-intervencao-urbana"
+      ],
+      "competencyCode": "C1",
+      "skillCode": "H1",
+      "difficulty": "MEDIUM",
+      "rationale": "O texto demonstra como a incorporação de recursos tecnológicos digitais amplia o repertório expressivo de artistas visuais e músicos, inaugurando novas poéticas interativas que transformam a experiência estética do espectador. Distratores afirmam que a tecnologia empobrece a autenticidade manual da arte."
+    },
+    {
+      "originalNumber": 24,
+      "primaryTopicSlug": "lp-suportes-textuais-livro-digital",
+      "secondaryTopicSlugs": [
+        "lp-inclusao-digital-fratura-social"
+      ],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "No ensaio Não contem com o fim do livro, Umberto Eco e Jean-Claude Carrière argumentam que o livro impresso é uma invenção perfeita e perene (comparável à roda ou à colher), capaz de coexistir harmoniosamente com os novos suportes digitais sem ser descartada. Distratores profetizam a extinção inevitável do papel."
+    },
+    {
+      "originalNumber": 25,
+      "primaryTopicSlug": "lp-norma-padrao-usos-reais",
+      "secondaryTopicSlugs": [
+        "lp-variacao-linguistica-preconceito"
+      ],
+      "competencyCode": "C8",
+      "skillCode": "H25",
+      "difficulty": "EASY",
+      "rationale": "O fragmento de Papos de Luis Fernando Verissimo constrói seu humor pela quebra de fluidez do diálogo quando um dos interlocutores insiste em corrigir artificialmente a próclise informal consagrada pelo uso espontâneo brasileiro (Me disseram) pela ênclise culta (Disseram-me), ridicularizando o pedantismo normativo. Distratores apoiam a correção gramatical estrita no diálogo oral."
+    },
+    {
+      "originalNumber": 26,
+      "primaryTopicSlug": "lp-redes-sociais-saude-mental-jovens",
+      "secondaryTopicSlugs": [
+        "lp-generos-jornalisticos-opinativos"
+      ],
+      "competencyCode": "C1",
+      "skillCode": "H2",
+      "difficulty": "EASY",
+      "rationale": "A reportagem alerta sobre os malefícios psíquicos decorrentes da exposição incessante a recortes idealizados de vidas perfeitas nas redes sociais, que desencadeiam sentimentos crônicos de inadequação, baixa autoestima e ansiedade na juventude. Distratores destacam benefícios profissionais e comerciais das redes."
+    },
+    {
+      "originalNumber": 27,
+      "primaryTopicSlug": "lp-arte-classica-academica-patrimonio",
+      "secondaryTopicSlugs": [
+        "lp-vanguardas-europeias-ruptura"
+      ],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "MEDIUM",
+      "rationale": "A análise da célebre escultura helenística de Laocoonte e seus filhos enfatiza a maestria escultórica clássica em representar o clímax da angústia, o esforço muscular extremo e a dignidade trágica perante a morte. Distratores associam a obra ao ideal de serenidade estática do período arcaico."
+    },
+    {
+      "originalNumber": 28,
+      "primaryTopicSlug": "lp-arte-contemporanea-intervencao-urbana",
+      "secondaryTopicSlugs": [
+        "lp-vanguardas-europeias-ruptura"
+      ],
+      "competencyCode": "C4",
+      "skillCode": "H13",
+      "difficulty": "MEDIUM",
+      "rationale": "A série Fotoformas de Geraldo de Barros rompe com o registro fotográfico documental tradicional, utilizando sobreposições geométricas, cortes e sombras para converter a fotografia em arte construtivista abstrata autônoma. Distratores reduzem as imagens a registros arquitetônicos utilitários."
+    },
+    {
+      "originalNumber": 29,
+      "primaryTopicSlug": "lp-cronica-narrativa-cotidiano",
+      "secondaryTopicSlugs": [
+        "lp-coesao-coerencia-recursos-expressivos"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H15",
+      "difficulty": "EASY",
+      "rationale": "Em Nu de botas, Antônio Prata resgata com delicadeza lírica e humor a figura de Vanda e as vivências afetivas da infância, demonstrando como a crônica de costumes imortaliza detalhes cotidianos aparentemente triviais. Distratores apontam crítica social agressiva ou pessimismo amargo."
+    },
+    {
+      "originalNumber": 30,
+      "primaryTopicSlug": "lp-vanguardas-europeias-ruptura",
+      "secondaryTopicSlugs": [
+        "lp-arte-contemporanea-intervencao-urbana"
+      ],
+      "competencyCode": "C4",
+      "skillCode": "H12",
+      "difficulty": "EASY",
+      "rationale": "A introdução do ready-made por Marcel Duchamp no movimento dadaísta desafiou radicalmente os cânones tradicionais da arte ocidental ao deslocar objetos industriais banais (como mictórios e rodas de bicicleta) para o espaço expositivo, transferindo a essência da arte da habilidade técnica manual para a provocação conceitual. Distratores defendem a beleza artesanal do objeto."
+    },
+    {
+      "originalNumber": 31,
+      "primaryTopicSlug": "lp-musica-popular-brasileira-movimentos",
+      "secondaryTopicSlugs": [
+        "lp-arte-contemporanea-intervencao-urbana"
+      ],
+      "competencyCode": "C4",
+      "skillCode": "H14",
+      "difficulty": "EASY",
+      "rationale": "O movimento Manguebeat despontou no Recife nos anos 90 como explosão cultural que conectou os ritmos ancestrais da cultura popular pernambucana (maracatu, ciranda) às linguagens da modernidade global (rock, hip-hop e música eletrônica), simbolizado pela antena parabólica cravada na lama do mangue. Distratores sugerem purismo folclórico isolado."
+    },
+    {
+      "originalNumber": 32,
+      "primaryTopicSlug": "lp-romantismo-abolicionismo-feminino",
+      "secondaryTopicSlugs": [
+        "lp-literatura-colonial-romantismo"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H15",
+      "difficulty": "MEDIUM",
+      "rationale": "Em A escrava, a escritora maranhense Maria Firmina dos Reis constrói uma narrativa antiescravista precursora que expõe a crueldade do cativeiro e denuncia a hipocrisia e a passividade cúmplice da sociedade patriarcal perante o sofrimento da mulher negra escravizada. Distratores afirmam que o texto elogia a caridade paternalista senhorial."
+    },
+    {
+      "originalNumber": 33,
+      "primaryTopicSlug": "lp-inclusao-digital-fratura-social",
+      "secondaryTopicSlugs": [
+        "lp-publicidade-propaganda-persuasao"
+      ],
+      "competencyCode": "C1",
+      "skillCode": "H4",
+      "difficulty": "EASY",
+      "rationale": "O desenvolvimento de totens de murais eletrônicos no Instituto Nacional de Tecnologia é apresentado como ferramenta de inclusão cidadã, democratizando o acesso a serviços públicos e informações institucionais para populações sem acesso doméstico à internet. Distratores associam o projeto a finalidades publicitárias privadas."
+    },
+    {
+      "originalNumber": 34,
+      "primaryTopicSlug": "lp-modernismo-segunda-fase-prosa",
+      "secondaryTopicSlugs": [
+        "lp-modernismo-primeira-fase-1922"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H15",
+      "difficulty": "HARD",
+      "rationale": "Em Fronteira, obra-prima do romance intimista brasileiro dos anos 30, Cornélio Penna explora a interioridade perturbada e a atmosfera opressiva dos personagens por meio da sugestão e da tensão psicológica, distanciando-se do regionalismo documental estrito. Distratores apontam realismo sociológico documental ou pitoresco regionalista."
+    },
+    {
+      "originalNumber": 35,
+      "primaryTopicSlug": "lp-realismo-naturalismo-machado",
+      "secondaryTopicSlugs": [
+        "lp-coesao-coerencia-recursos-expressivos"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H16",
+      "difficulty": "MEDIUM",
+      "rationale": "Em Esaú e Jacó, Machado de Assis exercita sua refinada ironia realista ao comparar os embates políticos da Proclamação da República a disputas domésticas e símbolos triviais (o cabo de vassoura), desmistificando o heroísmo cívico oficial da transição monárquico-republicana. Distratores sugerem exaltação patriótica ou partidarismo republicano."
+    },
+    {
+      "originalNumber": 36,
+      "primaryTopicSlug": "lp-realismo-naturalismo-machado",
+      "secondaryTopicSlugs": [
+        "lp-literatura-colonial-romantismo"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H15",
+      "difficulty": "MEDIUM",
+      "rationale": "O romance Dona Guidinha do Poço de Manuel de Oliveira Paiva insere-se no Naturalismo regionalista, retratando a protagonista como mulher impulsionada por paixões brutas e instintos viscerais que escapam ao controle moral, em consonância com o determinismo biológico da estética naturalista. Distratores apontam idealização romântica ou moralismo cristão."
+    },
+    {
+      "originalNumber": 37,
+      "primaryTopicSlug": "lp-modernismo-segunda-fase-prosa",
+      "secondaryTopicSlugs": [
+        "lp-modernismo-primeira-fase-1922"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H16",
+      "difficulty": "EASY",
+      "rationale": "O excerto de A bagaceira de José Américo de Almeida marca a inauguração do Romance de 30 com a descrição plástica e crua do êxodo dos retirantes da seca de 1898 (“esqueletos redivivos com aspecto terroso”), expondo a tragédia social e a precariedade humana no Nordeste. Distratores apontam lirismo contemplativo ou alegorias desvinculadas da denúncia social."
+    },
+    {
+      "originalNumber": 38,
+      "primaryTopicSlug": "lp-parnasianismo-simbolismo-pre-modernismo",
+      "secondaryTopicSlugs": [
+        "lp-realismo-naturalismo-machado"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H15",
+      "difficulty": "MEDIUM",
+      "rationale": "No conto Firmo, o vaqueiro de Coelho Netto, a prosa regionalista de transição pré-modernista equilibra o rebuscamento vocabular com o comovente registro da afetividade sertaneja ao relatar a perda trágica do cantador querido na fazenda. Distratores enfatizam virilidade agressiva ou mera situação de penúria material."
+    },
+    {
+      "originalNumber": 39,
+      "primaryTopicSlug": "lp-parnasianismo-simbolismo-pre-modernismo",
+      "secondaryTopicSlugs": [
+        "lp-cronica-narrativa-cotidiano"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H16",
+      "difficulty": "MEDIUM",
+      "rationale": "No célebre conto O bebê de tarlatana rosa, João do Rio capta o espírito vertiginoso da Belle Époque carioca, narrando a ambivalência do flâneur entre a atração febril pelo carnaval de rua e o asco perverso perante as máscaras e a depravação noturna. Distratores reduzem a narrativa a uma celebração ingênua da alegria popular."
+    },
+    {
+      "originalNumber": 40,
+      "primaryTopicSlug": "lp-literatura-contemporanea-marginal-periferica",
+      "secondaryTopicSlugs": [
+        "lp-lingua-sociedade-signo"
+      ],
+      "competencyCode": "C5",
+      "skillCode": "H17",
+      "difficulty": "EASY",
+      "rationale": "No diário Quarto de despejo, Carolina Maria de Jesus subverte a hierarquia da autoridade policial com fina ironia diante do cinismo do tenente (“Que homem amável! Se eu soubesse que ele era tão amável assim tinha vindo aqui antes”), desvelando a farsa do acolhimento institucional para com os moradores de favela. Distratores ignoram o tom sarcástico e veem lição de vida sincera."
+    },
+    {
+      "originalNumber": 41,
+      "primaryTopicSlug": "lp-inclusao-digital-fratura-social",
+      "secondaryTopicSlugs": [
+        "lp-redes-sociais-saude-mental-jovens"
+      ],
+      "competencyCode": "C1",
+      "skillCode": "H3",
+      "difficulty": "EASY",
+      "rationale": "O texto acadêmico sobre os hábitos de acesso à internet problematiza e questiona a ilusão ingênua de que a rede mundial proporciona acesso equitativo e democrático à informação, evidenciando como disparidades de escolaridade, renda e território reproduzem a exclusão cultural no ciberespaço. Distratores defendem a igualdade natural no ambiente virtual."
+    },
+    {
+      "originalNumber": 42,
+      "primaryTopicSlug": "lp-lingua-sociedade-signo",
+      "secondaryTopicSlugs": [
+        "lp-variacao-linguistica-preconceito"
+      ],
+      "competencyCode": "C8",
+      "skillCode": "H26",
+      "difficulty": "MEDIUM",
+      "rationale": "Ao afirmar que a língua classifica a realidade e não funciona como simples catálogo passivo, o texto linguístico evidencia como o léxico absorve, reflete e reproduz preconceitos sociais e hierarquias arraigadas na cultura dos falantes. Distratores tratam a linguagem como nomenclatura puramente objetiva ou técnica neutra."
+    },
+    {
+      "originalNumber": 43,
+      "primaryTopicSlug": "lp-generos-digitais-memes-posts",
+      "secondaryTopicSlugs": [
+        "lp-publicidade-propaganda-persuasao"
+      ],
+      "competencyCode": "C9",
+      "skillCode": "H29",
+      "difficulty": "EASY",
+      "rationale": "A apropriação do formato de post e infográfico em redes sociais por órgãos públicos visa ampliar a transparência da administração e facilitar o engajamento cidadão na fiscalização e acompanhamento dos gastos e projetos públicos. Distratores desviam a finalidade para delegar atribuições legislativas ao internauta."
+    },
+    {
+      "originalNumber": 44,
+      "primaryTopicSlug": "lp-textos-multimodais-infograficos",
+      "secondaryTopicSlugs": [
+        "lp-redes-sociais-saude-mental-jovens"
+      ],
+      "competencyCode": "C6",
+      "skillCode": "H19",
+      "difficulty": "EASY",
+      "rationale": "O infográfico sobre nativos digitais organiza orientações pedagógicas por faixas etárias específicas, cumprindo a função informativa e propositiva de orientar pais e educadores sobre os limites e cuidados no uso precoce de telas na infância. Distratores falam em imposição de regras cegas ou foco puramente médico."
+    },
+    {
+      "originalNumber": 45,
+      "primaryTopicSlug": "lp-coesao-coerencia-recursos-expressivos",
+      "secondaryTopicSlugs": [
+        "lp-realismo-naturalismo-machado"
+      ],
+      "competencyCode": "C6",
+      "skillCode": "H18",
+      "difficulty": "MEDIUM",
+      "rationale": "No conto Notas, Machado de Assis recorre à rápida enumeração de substantivos e fatos fúnebres justapostos (“Soluços, lágrimas, casa armada, veludo preto nos portais...”) para criar um efeito de ritmo acelerado e distanciamento cético perante o ritual do enterro. Distratores apontam predominância de período subordinado longo ou verbos no presente."
+    }
+  ]
+}
