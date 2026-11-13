@@ -118,13 +118,27 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
             badgeClass = "bg-amber-700 text-white font-bold";
           }
 
+          const isOptionDisabled = isSubmitted || isSubmitting;
+
           return (
-            <button
+            <div
               key={alt.id}
-              type="button"
-              disabled={isSubmitted || isSubmitting}
-              onClick={() => setSelectedId(alt.id)}
-              className={`w-full text-left p-3.5 rounded-lg border transition-all flex items-start gap-3.5 cursor-pointer disabled:cursor-default ${borderClass}`}
+              role="button"
+              tabIndex={isOptionDisabled ? -1 : 0}
+              aria-disabled={isOptionDisabled}
+              aria-pressed={isSelected}
+              onClick={() => {
+                if (!isOptionDisabled) setSelectedId(alt.id);
+              }}
+              onKeyDown={(e) => {
+                if (!isOptionDisabled && (e.key === "Enter" || e.key === " ")) {
+                  e.preventDefault();
+                  setSelectedId(alt.id);
+                }
+              }}
+              className={`w-full text-left p-3.5 rounded-lg border transition-all flex items-start gap-3.5 ${
+                isOptionDisabled ? "cursor-default" : "cursor-pointer"
+              } ${borderClass}`}
             >
               <span
                 className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-sm font-semibold transition-colors ${badgeClass}`}
@@ -138,7 +152,7 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
                   allowInteractiveDisclosure={false}
                 />
               </div>
-            </button>
+            </div>
           );
         })}
 

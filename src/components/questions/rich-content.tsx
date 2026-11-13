@@ -1,7 +1,9 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
+import { ZoomIn } from "lucide-react";
 import { FormattedText } from "@/components/math/formatted-text";
+import { ImageLightbox } from "@/components/ui/image-lightbox";
 import type { Image } from "@/types/domain";
 
 interface RichContentProps {
@@ -28,6 +30,8 @@ export function RichContent({
   allowInteractiveDisclosure = true,
   className = "",
 }: RichContentProps) {
+  const [lightboxImage, setLightboxImage] = useState<Image | null>(null);
+
   if (!content) return null;
 
   const segments = content.split(IMAGE_TOKEN_REGEX);
@@ -48,8 +52,14 @@ export function RichContent({
           const descId = `img-desc-${image.id}`;
 
           if (!allowInteractiveDisclosure) {
+            const handleAltZoom = (e: React.MouseEvent | React.KeyboardEvent) => {
+              e.preventDefault();
+              e.stopPropagation();
+              setLightboxImage(image);
+            };
+
             return (
-              <span key={image.id || idx} className="my-1 block">
+              <span key={image.id || idx} className="my-1 relative inline-block group max-w-full">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={image.url}
@@ -58,6 +68,21 @@ export function RichContent({
                   className="max-h-56 object-contain rounded-md bg-white p-1.5 border border-slate-100"
                   loading="lazy"
                 />
+                <span
+                  role="button"
+                  tabIndex={0}
+                  aria-label="Ampliar imagem"
+                  title="Ampliar imagem"
+                  onClick={handleAltZoom}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      handleAltZoom(e);
+                    }
+                  }}
+                  className="absolute top-2 right-2 p-1.5 rounded-md bg-slate-900/70 text-white hover:bg-slate-900 shadow-sm opacity-90 sm:opacity-0 sm:group-hover:opacity-100 focus:opacity-100 transition-opacity cursor-zoom-in"
+                >
+                  <ZoomIn className="w-3.5 h-3.5" />
+                </span>
                 {image.description && (
                   <span id={descId} className="sr-only">
                     {image.description}
@@ -72,14 +97,26 @@ export function RichContent({
               key={image.id || idx}
               className="my-4 p-3 bg-slate-50 border border-slate-200 rounded-lg flex flex-col items-center"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={image.url}
-                alt={image.altText}
-                aria-describedby={image.description ? descId : undefined}
-                className="max-h-96 object-contain rounded-md"
-                loading="lazy"
-              />
+              <div className="relative group inline-flex justify-center max-w-full">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={image.url}
+                  alt={image.altText}
+                  aria-describedby={image.description ? descId : undefined}
+                  onClick={() => setLightboxImage(image)}
+                  className="max-h-96 object-contain rounded-md cursor-zoom-in"
+                  loading="lazy"
+                />
+                <button
+                  type="button"
+                  onClick={() => setLightboxImage(image)}
+                  aria-label="Ampliar imagem"
+                  title="Ampliar imagem"
+                  className="absolute top-2 right-2 p-2 rounded-lg bg-slate-900/75 text-white hover:bg-slate-900 shadow-md opacity-90 sm:opacity-0 sm:group-hover:opacity-100 focus:opacity-100 transition-opacity cursor-zoom-in"
+                >
+                  <ZoomIn className="w-4 h-4" />
+                </button>
+              </div>
               {image.description && (
                 <>
                   <span id={descId} className="sr-only">
@@ -106,6 +143,15 @@ export function RichContent({
 
         return <FormattedText key={idx} content={segment} />;
       })}
+      {lightboxImage && (
+        <ImageLightbox
+          isOpen={Boolean(lightboxImage)}
+          onClose={() => setLightboxImage(null)}
+          src={lightboxImage.url}
+          alt={lightboxImage.altText}
+          description={lightboxImage.description}
+        />
+      )}
     </div>
   );
 }

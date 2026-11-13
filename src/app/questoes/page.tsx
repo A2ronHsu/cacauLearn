@@ -89,6 +89,7 @@ export default function QuestoesPage() {
   // Keyboard navigation (ArrowLeft / ArrowRight) for quick focus-mode stepping
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      if (document.querySelector('[role="dialog"]')) return;
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
 
