@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { FormattedText } from "@/components/math/formatted-text";
 import { RichContent } from "@/components/questions/rich-content";
 import type { Question, AlternativeLetter } from "@/types/domain";
-import { CheckCircle2, XCircle, HelpCircle, Loader2 } from "lucide-react";
+import { CheckCircle2, XCircle, HelpCircle, Loader2, Eye } from "lucide-react";
 
 interface QuestionCardProps {
   question: Question;
@@ -27,12 +27,16 @@ const AREA_LABELS: Record<string, string> = {
 
 export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [wrongAttemptIds, setWrongAttemptIds] = useState<string[]>([]);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [result, setResult] = useState<AnswerResponse | null>(null);
+  const [showAnswer, setShowAnswer] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  const isAnswerRevealed = Boolean(result && (result.isCorrect || showAnswer));
+
   const handleSubmit = async () => {
-    if (!selectedId || isSubmitting) return;
+    if (!selectedId || isSubmitting || wrongAttemptIds.includes(selectedId)) return;
 
     setIsSubmitting(true);
     setError(null);
@@ -50,7 +54,13 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
         throw new Error(json.error || "Falha ao enviar resposta");
       }
 
+      setShowAnswer(false);
       setResult(json.data);
+      if (!json.data.isCorrect) {
+        setWrongAttemptIds((prev) =>
+          prev.includes(selectedId) ? prev : [...prev, selectedId]
+        );
+      }
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Erro desconhecido");
     } finally {
@@ -95,30 +105,27 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
       <div className="space-y-3 mb-6">
         {question.alternatives.map((alt) => {
           const isSelected = selectedId === alt.id;
-          const isSubmitted = !!result;
-          const isThisCorrect = result && alt.letter === result.correctLetter;
-          const isThisWrongSelection =
-            result && isSelected && !result.isCorrect;
+          const isWrongTried = wrongAttemptIds.includes(alt.id);
+          const isThisCorrect =
+            isAnswerRevealed && result && alt.letter === result.correctLetter;
 
           let borderClass = "border-slate-200 hover:border-slate-300 hover:bg-slate-50";
           let badgeClass = "bg-slate-100 text-slate-700";
 
-          if (isSubmitted) {
-            if (isThisCorrect) {
-              borderClass = "border-emerald-500 bg-emerald-50/50";
-              badgeClass = "bg-emerald-600 text-white font-bold";
-            } else if (isThisWrongSelection) {
-              borderClass = "border-rose-400 bg-rose-50/50";
-              badgeClass = "bg-rose-600 text-white font-bold";
-            } else {
-              borderClass = "border-slate-100 opacity-60";
-            }
+          if (isThisCorrect) {
+            borderClass = "border-emerald-500 bg-emerald-50/50";
+            badgeClass = "bg-emerald-600 text-white font-bold";
+          } else if (isWrongTried) {
+            borderClass = "border-rose-400 bg-rose-50/50";
+            badgeClass = "bg-rose-600 text-white font-bold";
+          } else if (isAnswerRevealed) {
+            borderClass = "border-slate-100 opacity-60";
           } else if (isSelected) {
             borderClass = "border-amber-600 bg-amber-50/40 ring-1 ring-amber-600";
             badgeClass = "bg-amber-700 text-white font-bold";
           }
 
-          const isOptionDisabled = isSubmitted || isSubmitting;
+          const isOptionDisabled = isAnswerRevealed || isSubmitting || isWrongTried;
 
           return (
             <div
@@ -185,43 +192,78 @@ export function QuestionCard({ question, indexNumber }: QuestionCardProps) {
 
       {/* Submission Action & Feedback */}
       <div className="pt-2 border-t border-slate-100">
-        {!result ? (
-          <div className="flex items-center justify-between">
-            <span className="text-xs text-slate-500">
-              {selectedId ? "Opção selecionada" : "Selecione uma alternativa"}
-            </span>
-            <button
-              type="button"
-              disabled={!selectedId || isSubmitting}
-              onClick={handleSubmit}
-              className="px-5 py-2.5 rounded-lg font-semibold text-sm bg-amber-700 hover:bg-amber-800 disabled:opacity-50 disabled:hover:bg-amber-700 text-white shadow-sm transition-all flex items-center gap-2 cursor-pointer disabled:cursor-not-allowed"
-            >
-              {isSubmitting ? (
-                <>
-                  <Loader2 className="w-4 h-4 animate-spin" /> Verificando...
-                </>
-              ) : (
-                "Responder"
-              )}
-            </button>
+        {!isAnswerRevealed ? (
+          <div className="space-y-3">
+            {result && !result.isCorrect && (
+              <div className="flex items-center gap-2 font-bold text-rose-700 text-sm">
+                <XCircle className="w-5 h-5 shrink-0" />
+                <span>
+                  Você errou. Selecione outra alternativa para tentar novamente ou veja a resposta.
+                </span>
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <span className="text-xs text-slate-500">
+                {selectedId && !wrongAttemptIds.includes(selectedId)
+                  ? "Opção selecionada"
+                  : "Selecione uma alternativa"}
+              </span>
+
+              <div className="flex items-center gap-2">
+                {result && !result.isCorrect && (
+                  <button
+                    type="button"
+                    onClick={() => setShowAnswer(true)}
+                    className="px-4 py-2.5 rounded-lg font-semibold text-xs border border-amber-700 text-amber-800 hover:bg-amber-50 transition-all inline-flex items-center gap-1.5 cursor-pointer"
+                  >
+                    <Eye className="w-3.5 h-3.5" />
+                    Mostrar Resposta
+                  </button>
+                )}
+
+                <button
+                  type="button"
+                  disabled={
+                    !selectedId ||
+                    wrongAttemptIds.includes(selectedId) ||
+                    isSubmitting
+                  }
+                  onClick={handleSubmit}
+                  className="px-5 py-2.5 rounded-lg font-semibold text-sm bg-amber-700 hover:bg-amber-800 disabled:opacity-50 disabled:hover:bg-amber-700 text-white shadow-sm transition-all flex items-center gap-2 cursor-pointer disabled:cursor-not-allowed"
+                >
+                  {isSubmitting ? (
+                    <>
+                      <Loader2 className="w-4 h-4 animate-spin" /> Verificando...
+                    </>
+                  ) : (
+                    "Responder"
+                  )}
+                </button>
+              </div>
+            </div>
           </div>
         ) : (
           <div className="rounded-lg p-4 transition-all">
-            <div className="flex items-center gap-2 font-bold mb-2">
-              {result.isCorrect ? (
-                <div className="flex items-center gap-2 text-emerald-700">
-                  <CheckCircle2 className="w-5 h-5" />
-                  <span>Parabéns, você acertou! (Gabarito: {result.correctLetter})</span>
-                </div>
-              ) : (
-                <div className="flex items-center gap-2 text-rose-700">
-                  <XCircle className="w-5 h-5" />
-                  <span>Você errou. A alternativa correta é a {result.correctLetter}.</span>
-                </div>
-              )}
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
+              <div className="flex items-center gap-2 font-bold">
+                {result?.isCorrect ? (
+                  <div className="flex items-center gap-2 text-emerald-700">
+                    <CheckCircle2 className="w-5 h-5 shrink-0" />
+                    <span>Parabéns, você acertou! (Gabarito: {result.correctLetter})</span>
+                  </div>
+                ) : (
+                  <div className="flex items-center gap-2 text-rose-700">
+                    <XCircle className="w-5 h-5 shrink-0" />
+                    <span>
+                      Você errou. A alternativa correta é a {result?.correctLetter}.
+                    </span>
+                  </div>
+                )}
+              </div>
             </div>
 
-            {result.explanation && (
+            {result?.explanation && (
               <div className="mt-3 p-3 bg-slate-50 rounded-md border border-slate-200 text-xs text-slate-700">
                 <div className="flex items-center gap-1.5 font-semibold text-slate-900 mb-1">
                   <HelpCircle className="w-4 h-4 text-amber-700" />
