@@ -80,6 +80,16 @@
       "related": ["le-conectivos-coesao-marcadores"]
     },
     {
+      "slug": "le-referenciacao-tempos-modais",
+      "name": "Referenciação Pronominal, Tempos Verbais e Modais em Contexto",
+      "axisSlug": "le-eixo-estrategias-leitura",
+      "level": 2,
+      "inepSlice": "Reconhecimento de referentes pronominais, modalizadores e tempos verbais na construção do sentido",
+      "description": "Identificação de antecedentes de pronomes (it, they, which, lo, le, cuyo), valor semântico de verbos modais (must, should, might, poder, deber) e distinção temporal entre fatos, hábitos, hipóteses e opiniões.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": ["le-conectivos-coesao-marcadores"]
+    },
+    {
       "slug": "le-artigos-opiniao-jornalismo",
       "name": "Gêneros Jornalísticos: Notícias, Artigos de Opinião e Editoriais",
       "axisSlug": "le-eixo-generos-multimodalidade",
@@ -115,7 +125,7 @@
       "axisSlug": "le-eixo-generos-multimodalidade",
       "level": 2,
       "inepSlice": "Textos da cultura digital e mídias sociais: formatos, abreviações e dinâmicas interativas",
-      "description": "Análise de relatos de jovens em plataformas digitais (Instagram, Twitter/X, blogs), termos específicos da web, o debate sobre o impacto das mídias digitais e padrões de sociabilidade online.",
+      "description": "Análise de gêneros e registros próprios de ambientes digitais (posts, comentários, fóruns, blogs), abreviações, gírias da web e marcas de interação online.",
       "prerequisites": ["le-skimming-scanning-inferencia"],
       "related": ["le-artigos-opiniao-jornalismo"]
     },
@@ -125,7 +135,7 @@
       "axisSlug": "le-eixo-literatura-artes",
       "level": 2,
       "inepSlice": "A expressão poética em língua estrangeira: métrica, imagens líricas e sentimentalidade",
-      "description": "Análise da voz lírica, metáforas, musicalidade, rimas e temas como solidão, incomunicabilidade na modernidade, amor e passagem do tempo (como na poesia de Carol Duffy).",
+      "description": "Análise da voz lírica (eu lírico), metáforas, musicalidade, rimas, quebra de verso e construção de sentido figurado em poemas modernos e clássicos.",
       "prerequisites": ["le-skimming-scanning-inferencia"],
       "related": []
     },
@@ -145,7 +155,7 @@
       "axisSlug": "le-eixo-literatura-artes",
       "level": 2,
       "inepSlice": "Trajetórias pessoais, narrativas autobiográficas e memórias coletivas",
-      "description": "Relatos em primeira pessoa sobre processos de migração, experiências de exílio, infância e pertencimento comunitário em contextos pluriculturais (como a diáspora cubana nos Estados Unidos).",
+      "description": "Leitura de relatos em primeira pessoa, diários e textos memorialísticos, identificando foco narrativo, marcação temporal e construção da experiência pessoal ou comunitária.",
       "prerequisites": ["le-skimming-scanning-inferencia"],
       "related": ["le-narrativa-literaria-sociedade"]
     },
@@ -161,33 +171,13 @@
     },
     {
       "slug": "le-identidades-migracoes-interculturalidade",
-      "name": "Identidades Híbridas, Diásporas e Relações Interculturais",
+      "name": "Diversidade Cultural, Migrações e Relações Interculturais",
       "axisSlug": "le-eixo-sociedade-identidade",
       "level": 2,
-      "inepSlice": "A experiência de comunidades imigrantes, multiculturalismo e convivência entre culturas",
-      "description": "O convívio entre grupos étnicos em sociedades plurais, a formação de identidades bifacetadas ou híbridas em enclaves comunitários, e o combate à xenofobia e à discriminação.",
-      "prerequisites": ["le-memorias-biografia-diaspora"],
-      "related": []
-    },
-    {
-      "slug": "le-tecnologia-comportamento-redes-sociais",
-      "name": "Tecnologia, Juventude e Comportamento na Era Digital",
-      "axisSlug": "le-eixo-sociedade-identidade",
-      "level": 2,
-      "inepSlice": "Reflexão sobre os impactos psicossociais da hiperconexão e das redes no cotidiano juvenil",
-      "description": "A discussão em artigos e ensaios contemporâneos sobre ansiedade, dependência de aprovação por curtidas, cultura da comparação e saúde mental de adolescentes na era das redes sociais.",
-      "prerequisites": ["le-discurso-digital-redes"],
-      "related": []
-    },
-    {
-      "slug": "le-relacoes-interpessoais-costumes-epocas",
-      "name": "Relações Interpessoais, Costumes e Expectativas Sociais",
-      "axisSlug": "le-eixo-sociedade-identidade",
-      "level": 2,
-      "inepSlice": "Comparação de costumes, expectativas românticas e padrões sociais em diferentes épocas",
-      "description": "A permanência e transformação de critérios de seleção de parceiros afetivos (requisitos socioeconômicos, estéticos e culturais) do século XIX aos aplicativos de relacionamento da atualidade.",
-      "prerequisites": ["le-narrativa-literaria-sociedade"],
-      "related": []
+      "inepSlice": "A experiência de comunidades pluriculturais, multiculturalismo e convivência entre culturas",
+      "description": "O diálogo entre diferentes culturas em textos em língua estrangeira: formação de identidades plurais, fluxos migratórios, patrimônio cultural e combate à xenofobia e à discriminação.",
+      "prerequisites": ["le-skimming-scanning-inferencia"],
+      "related": ["le-memorias-biografia-diaspora"]
     },
     {
       "slug": "le-ingles-espanhol-linguas-francas",

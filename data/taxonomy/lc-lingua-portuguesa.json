@@ -54,6 +54,16 @@
   ],
   "concepts": [
     {
+      "slug": "lp-tese-argumentacao-inferencia",
+      "name": "Identificação de Tese, Estratégias Argumentativas e Inferência",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 1,
+      "inepSlice": "Reconhecimento da tese central, tipos de argumento, pressupostos e inferências em textos diversos",
+      "description": "Distinção entre tese e argumentos de apoio; análise de estratégias argumentativas (dados estatísticos, argumento de autoridade, exemplificação, comparação, causa e consequência) e leitura de informações implícitas.",
+      "prerequisites": [],
+      "related": ["lp-coesao-coerencia-recursos-expressivos"]
+    },
+    {
       "slug": "lp-generos-jornalisticos-opinativos",
       "name": "Gêneros Jornalísticos e Textos de Opinião: Notícia, Reportagem e Editorial",
       "axisSlug": "lp-eixo-generos-compreensao",
@@ -79,7 +89,7 @@
       "axisSlug": "lp-eixo-generos-compreensao",
       "level": 2,
       "inepSlice": "Avaliação crítica de obras artísticas, literárias e cinematográficas",
-      "description": "A diferença entre resumo informativo e resenha valorativa; a construção da análise crítica sobre produções culturais (como o documentário Elena de Petra Costa).",
+      "description": "A diferença entre resumo informativo, sinopse e resenha crítica valorativa; identificação de critérios de apreciação estética e argumentação cultural.",
       "prerequisites": ["lp-generos-jornalisticos-opinativos"],
       "related": []
     },
@@ -112,6 +122,16 @@
       "description": "Coesão referencial (anáfora, catáfora, elipse), coesão sequencial por conectivos lógicos, paralelismo sintático, justaposição e enumeração de fatos.",
       "prerequisites": [],
       "related": []
+    },
+    {
+      "slug": "lp-intertextualidade-efeitos-sentido",
+      "name": "Intertextualidade, Polifonia e Efeitos de Sentido",
+      "axisSlug": "lp-eixo-generos-compreensao",
+      "level": 2,
+      "inepSlice": "Diálogo entre textos e vozes discursivas: paráfrase, paródia, citação e ironia",
+      "description": "Reconhecimento de relações intertextuais explícitas e implícitas (paráfrase, paródia, alusão, epígrafe), polifonia discursiva e construção de ironia ou crítica por contraste de vozes.",
+      "prerequisites": ["lp-tese-argumentacao-inferencia"],
+      "related": ["lp-figuras-linguagem-metalinguagem"]
     },
     {
       "slug": "lp-variacao-linguistica-preconceito",
@@ -294,82 +314,52 @@
       "related": ["lp-vanguardas-europeias-ruptura"]
     },
     {
-      "slug": "lp-esporte-sociedade-inclusao-genero",
-      "name": "Esporte, Representatividade e Quebra de Paradigmas de Gênero",
+      "slug": "lp-cultura-corporal-esporte-sociedade",
+      "name": "Cultura Corporal, Esporte e Sociedade",
       "axisSlug": "lp-eixo-cultura-corporal",
       "level": 1,
-      "inepSlice": "A inserção da mulher em modalidades historicamente masculinizadas e a representatividade esportiva",
-      "description": "O esporte como arena de afirmação de direitos e superação do machismo; o impacto da conquista olímpica de Rayssa Leal no skate street na desconstrução da noção do skate como espaço exclusivo dos homens.",
+      "inepSlice": "O esporte e as práticas corporais como fenômenos sociais, culturais e de inclusão",
+      "description": "O esporte como prática social e espaço de diversidade, inclusão, ética e cidadania; contrastes entre esporte de rendimento, esporte-espetáculo e lazer; adaptação de modalidades e ocupação dos espaços urbanos.",
       "prerequisites": [],
       "related": []
     },
     {
-      "slug": "lp-violencia-etica-torcidas-futebol",
-      "name": "Violência no Esporte, Torcidas Organizadas e Relações Sociais",
+      "slug": "lp-praticas-corporais-saude-padroes",
+      "name": "Práticas Corporais, Saúde Coletiva e Padrões Estéticos",
       "axisSlug": "lp-eixo-cultura-corporal",
       "level": 2,
-      "inepSlice": "A violência em eventos esportivos como reflexo das contradições e precariedades sociais",
-      "description": "A análise sociológica dos confrontos entre torcedores, vandalismo e arrastões em estádios como sintoma das tensões e da insegurança que atravessam as cidades brasileiras.",
-      "prerequisites": ["lp-esporte-sociedade-inclusao-genero"],
-      "related": []
-    },
-    {
-      "slug": "lp-saude-sedentarismo-qualidade-vida",
-      "name": "Práticas Corporais, Sedentarismo e Políticas Públicas de Saúde e Lazer",
-      "axisSlug": "lp-eixo-cultura-corporal",
-      "level": 2,
-      "inepSlice": "O sedentarismo como problema de saúde coletiva e a necessidade de espaços públicos acessíveis",
-      "description": "As barreiras socioeconômicas para a prática regular de atividade física pela população trabalhadora e a demanda por políticas públicas de democratização de parques, ciclovias e instalações esportivas.",
-      "prerequisites": ["lp-esporte-sociedade-inclusao-genero"],
-      "related": []
-    },
-    {
-      "slug": "lp-esportes-aventura-natureza",
-      "name": "Esportes de Aventura, Práticas Radicais e Adaptação Espacial",
-      "axisSlug": "lp-eixo-cultura-corporal",
-      "level": 2,
-      "inepSlice": "Modalidades alternativas de lazer ativo, risco controlado e reinvenção dos espaços",
-      "description": "A criatividade dos praticantes de esportes radicais e de aventura (como mountainboard, parkour e surf) na adaptação de equipamentos e reaproveitamento de terrenos naturais e urbanos sem regras rígidas predeterminadas.",
-      "prerequisites": ["lp-esporte-sociedade-inclusao-genero"],
+      "inepSlice": "Atividade física, qualidade de vida, políticas públicas de lazer e crítica a padrões corporais",
+      "description": "Relação entre práticas corporais, combate ao sedentarismo e acesso democrático a espaços de lazer; análise crítica da indústria fitness e dos padrões estéticos veiculados pela mídia.",
+      "prerequisites": ["lp-cultura-corporal-esporte-sociedade"],
       "related": []
     },
     {
       "slug": "lp-inclusao-digital-fratura-social",
-      "name": "Inclusão Digital, Letramento Tecnológico e Desigualdades de Acesso",
+      "name": "Letramento Digital, Acesso à Informação e Cidadania",
       "axisSlug": "lp-eixo-tics-linguagem-digital",
       "level": 1,
-      "inepSlice": "A fratura digital e as disparidades socioeconômicas no acesso às tecnologias da informação",
-      "description": "Os limites do acesso à internet e computadores entre diferentes classes sociais no Brasil, a necessidade de totens e projetos de inclusão digital e a superação da barreira tecnológica para a cidadania plena.",
+      "inepSlice": "Desigualdades no acesso às tecnologias da informação e competências de letramento digital",
+      "description": "A fratura digital e as disparidades socioeconômicas no acesso à internet e dispositivos; o desenvolvimento do letramento digital crítico como condição para a participação social e cidadã.",
       "prerequisites": [],
       "related": []
     },
     {
-      "slug": "lp-redes-sociais-saude-mental-jovens",
-      "name": "Redes Sociais, Cultura do Espetáculo e Saúde Mental dos Jovens",
+      "slug": "lp-impacto-midias-algoritmos-sociedade",
+      "name": "Mídias Digitais, Algoritmos e Cultura da Informação",
       "axisSlug": "lp-eixo-tics-linguagem-digital",
       "level": 2,
-      "inepSlice": "Os impactos psicossociais da exibição de vidas perfeitas e da busca por curtidas nas plataformas",
-      "description": "A pressão pela visibilidade em redes como o Instagram, a comparação social constante, os efeitos no aumento de ansiedade e depressão na adolescência e a mercantilização da privacidade.",
+      "inepSlice": "Circulação da informação em plataformas digitais, algoritmos e impactos sociocomportamentais",
+      "description": "Funcionamento de algoritmos de recomendação, bolhas informacionais, desinformação (fake news), curadoria e convivência entre diferentes suportes de leitura e comunicação na era digital.",
       "prerequisites": ["lp-inclusao-digital-fratura-social"],
-      "related": []
-    },
-    {
-      "slug": "lp-suportes-textuais-livro-digital",
-      "name": "História dos Suportes Textuais: Do Livro Impresso ao Suporte Digital",
-      "axisSlug": "lp-eixo-tics-linguagem-digital",
-      "level": 2,
-      "inepSlice": "A perenidade e transformações dos meios de leitura ao longo da história da cultura escrita",
-      "description": "A reflexão de Umberto Eco sobre a durabilidade e perfeição funcional do livro em papel como tecnologia cultural consolidada, que coexiste e se complementa com os suportes eletrônicos sem ser extinta.",
-      "prerequisites": ["lp-inclusao-digital-fratura-social"],
-      "related": []
+      "related": ["lp-tese-argumentacao-inferencia"]
     },
     {
       "slug": "lp-generos-digitais-memes-posts",
-      "name": "Gêneros da Cultura Digital: Posts, Intertextualidade e Nativos Digitais",
+      "name": "Gêneros Digitais, Hipertexto e Interatividade",
       "axisSlug": "lp-eixo-tics-linguagem-digital",
       "level": 2,
-      "inepSlice": "Novas práticas de leitura e compartilhamento social de informações na internet",
-      "description": "A apropriação e hibridização de gêneros tradicionais em posts institucionais de conscientização cidadã, a linguagem dos memes e os desafios formativos na educação dos nativos digitais.",
+      "inepSlice": "Novas práticas de leitura, escrita e multimodalidade em ambientes digitais",
+      "description": "Características dos gêneros emergentes da cultura digital (posts, memes, podcasts, fóruns e comentários), uso de hiperlinks, hibridização de linguagens e engajamento interativo.",
       "prerequisites": ["lp-inclusao-digital-fratura-social"],
       "related": ["lp-textos-multimodais-infograficos"]
     }

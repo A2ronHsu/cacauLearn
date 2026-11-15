@@ -6,7 +6,7 @@
   "items": [
     {
       "originalNumber": 6,
-      "primaryTopicSlug": "lp-esporte-sociedade-inclusao-genero",
+      "primaryTopicSlug": "lp-cultura-corporal-esporte-sociedade",
       "secondaryTopicSlugs": [
         "lp-generos-jornalisticos-opinativos"
       ],
@@ -17,9 +17,9 @@
     },
     {
       "originalNumber": 7,
-      "primaryTopicSlug": "lp-violencia-etica-torcidas-futebol",
+      "primaryTopicSlug": "lp-cultura-corporal-esporte-sociedade",
       "secondaryTopicSlugs": [
-        "lp-esporte-sociedade-inclusao-genero"
+        "lp-tese-argumentacao-inferencia"
       ],
       "competencyCode": "C3",
       "skillCode": "H11",
@@ -28,9 +28,9 @@
     },
     {
       "originalNumber": 8,
-      "primaryTopicSlug": "lp-saude-sedentarismo-qualidade-vida",
+      "primaryTopicSlug": "lp-praticas-corporais-saude-padroes",
       "secondaryTopicSlugs": [
-        "lp-esporte-sociedade-inclusao-genero"
+        "lp-tese-argumentacao-inferencia"
       ],
       "competencyCode": "C3",
       "skillCode": "H10",
@@ -39,9 +39,9 @@
     },
     {
       "originalNumber": 9,
-      "primaryTopicSlug": "lp-esportes-aventura-natureza",
+      "primaryTopicSlug": "lp-cultura-corporal-esporte-sociedade",
       "secondaryTopicSlugs": [
-        "lp-esporte-sociedade-inclusao-genero"
+        "lp-generos-jornalisticos-opinativos"
       ],
       "competencyCode": "C3",
       "skillCode": "H10",
@@ -173,7 +173,7 @@
       "originalNumber": 21,
       "primaryTopicSlug": "lp-cronica-narrativa-cotidiano",
       "secondaryTopicSlugs": [
-        "lp-redes-sociais-saude-mental-jovens"
+        "lp-impacto-midias-algoritmos-sociedade"
       ],
       "competencyCode": "C7",
       "skillCode": "H22",
@@ -204,9 +204,9 @@
     },
     {
       "originalNumber": 24,
-      "primaryTopicSlug": "lp-suportes-textuais-livro-digital",
+      "primaryTopicSlug": "lp-tese-argumentacao-inferencia",
       "secondaryTopicSlugs": [
-        "lp-inclusao-digital-fratura-social"
+        "lp-impacto-midias-algoritmos-sociedade"
       ],
       "competencyCode": "C1",
       "skillCode": "H3",
@@ -226,9 +226,9 @@
     },
     {
       "originalNumber": 26,
-      "primaryTopicSlug": "lp-redes-sociais-saude-mental-jovens",
+      "primaryTopicSlug": "lp-impacto-midias-algoritmos-sociedade",
       "secondaryTopicSlugs": [
-        "lp-generos-jornalisticos-opinativos"
+        "lp-tese-argumentacao-inferencia"
       ],
       "competencyCode": "C1",
       "skillCode": "H2",
@@ -393,7 +393,7 @@
       "originalNumber": 41,
       "primaryTopicSlug": "lp-inclusao-digital-fratura-social",
       "secondaryTopicSlugs": [
-        "lp-redes-sociais-saude-mental-jovens"
+        "lp-impacto-midias-algoritmos-sociedade"
       ],
       "competencyCode": "C1",
       "skillCode": "H3",
@@ -426,7 +426,7 @@
       "originalNumber": 44,
       "primaryTopicSlug": "lp-textos-multimodais-infograficos",
       "secondaryTopicSlugs": [
-        "lp-redes-sociais-saude-mental-jovens"
+        "lp-generos-digitais-memes-posts"
       ],
       "competencyCode": "C6",
       "skillCode": "H19",
