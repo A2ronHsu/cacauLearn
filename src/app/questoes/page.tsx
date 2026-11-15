@@ -33,6 +33,7 @@ export default function QuestoesPage() {
 
   // 0-based index of the single focused question across the filtered set
   const [currentIndex, setCurrentIndex] = useState<number>(0);
+  const [questionNumberInput, setQuestionNumberInput] = useState<string>("1");
   const [conceptsRevealed, setConceptsRevealed] = useState<boolean>(false);
 
   const [batch, setBatch] = useState<{ start: number; items: Question[] }>({
@@ -85,6 +86,23 @@ export default function QuestoesPage() {
     },
     [total]
   );
+
+  useEffect(() => {
+    setQuestionNumberInput(String(currentIndex + 1));
+  }, [currentIndex]);
+
+  const commitQuestionJump = () => {
+    const parsed = Number.parseInt(questionNumberInput.trim(), 10);
+    if (Number.isNaN(parsed) || total <= 0) {
+      setQuestionNumberInput(String(currentIndex + 1));
+      return;
+    }
+    const clamped = Math.min(Math.max(parsed, 1), total);
+    setQuestionNumberInput(String(clamped));
+    if (clamped - 1 !== currentIndex) {
+      goToIndex(clamped - 1);
+    }
+  };
 
   // Keyboard navigation (ArrowLeft / ArrowRight) for quick focus-mode stepping
   useEffect(() => {
@@ -227,10 +245,42 @@ export default function QuestoesPage() {
               Anterior
             </button>
 
-            <span className="text-xs text-slate-600 font-medium">
-              Questão <strong className="text-slate-900">{currentIndex + 1}</strong> de{" "}
-              <strong className="text-slate-900">{total}</strong>
-            </span>
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                commitQuestionJump();
+                const input = e.currentTarget.querySelector("input");
+                input?.blur();
+              }}
+              className="flex items-center gap-1.5 text-xs text-slate-600 font-medium"
+            >
+              <label htmlFor="question-number-input" className="hidden sm:inline">
+                Questão
+              </label>
+              <input
+                id="question-number-input"
+                type="text"
+                inputMode="numeric"
+                pattern="[0-9]*"
+                aria-label="Ir para o número da questão"
+                value={questionNumberInput}
+                onChange={(e) =>
+                  setQuestionNumberInput(e.target.value.replace(/\D/g, ""))
+                }
+                onFocus={(e) => e.currentTarget.select()}
+                onBlur={commitQuestionJump}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") {
+                    setQuestionNumberInput(String(currentIndex + 1));
+                    e.currentTarget.blur();
+                  }
+                }}
+                className="w-14 px-2 py-1 text-center font-bold text-slate-900 tabular-nums bg-slate-50 border border-slate-200 rounded-lg outline-none focus:bg-white focus:border-amber-600 focus:ring-1 focus:ring-amber-600 transition-colors"
+              />
+              <span>
+                de <strong className="text-slate-900 tabular-nums">{total}</strong>
+              </span>
+            </form>
 
             <button
               type="button"
